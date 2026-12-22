@@ -1,0 +1,2428 @@
+
+===== PÁGINA 1 =====
+MAURO MARINHO DA SILVA
+TELMO ANTÓNIO RIBEIRO DO CARMO
+===== PÁGINA 2 =====
+© Primeira publicação em 2023
+Atualizada em março de 2024
+Material produzido a partir de um Projeto de Extensão intitulado Inglês
+Instrumental, supervisionado pela Coordenação de Extensão sob orientação do
+Coordenador Prof. Me. Heden Salomão S. Costa e pela Coodenação do Centro de
+Idiomas do Campus Santarém.
+Autores:
+Mauro Marinho da Silva
+Telmo António Ribeiro do Carmo
+Organização: Eliana Amoedo
+Capista: Railene Martins
+Dados Internacionais de Catalogação na Publicação (CIP)
+C1
+S237i Silva, Mauro Marinho
+Ingles instrumental: apostila. / Mauro Marinho Silva, Telmo Antonio Ribeiro do Carmo
+Santarém, 2024.
+81 f. : il. color. ; PDF.
+Centro de Idiomas do Instituto Federal do Pará - Campus Santarém, PA, 2024.
+Inclui bibliografia.
+1. Lingua inglesa – estudo e ensino. 2. Inglês instrumental. 3.Lingua inglesa
+I. Carmo, Telmo Antonio Ribeiro do. II. Centro de Idiomas - IFPA. III.Título
+CDD: 420.7
+Biblioteca Tapajós / Instituto Federal de Educação Ciência e Tecnologia / Campus Santarém – PA
+Bibliotecária Eliana Amoedo de S. Brasil – CRB-2/1121
+1
+===== PÁGINA 3 =====
+APRESENTAÇÃO
+Seja bem-vindo à apostila de Inglês Instrumental do IFPA Campus Santarém! Este
+material foi cuidadosamente elaborado para auxiliar você no desenvolvimento das
+habilidades necessárias para compreender e utilizar o idioma inglês em contextos
+acadêmicos, profissionais e cotidianos.
+O Inglês Instrumental difere da abordagem tradicional do ensino do idioma, uma vez
+que se concentra na leitura e na compreensão de textos específicos,
+independentemente do nível de proficiência geral do aluno. Essa modalidade de
+ensino destina-se a fornecer ferramentas linguísticas e estratégias de compreensão
+textual que permitam ao aprendiz extrair informações precisas e relevantes de
+diversos tipos de textos, tais como artigos acadêmicos, manuais técnicos,
+documentos legais, entre outros.
+Nossa apostila foi estruturada de forma progressiva, apresentando desde os
+conceitos básicos até técnicas avançadas de leitura e interpretação. Ao longo do
+material, você encontrará uma variedade de exercícios práticos e atividades que
+visam consolidar o seu domínio da língua inglesa de maneira contextualizada e
+significativa.
+É importante ressaltar que o Inglês Instrumental não se limita apenas à
+compreensão textual, mas também engloba o desenvolvimento do vocabulário
+específico e a familiarização com estruturas linguísticas próprias de determinados
+tipos de texto. Portanto, esteja preparado para expandir não apenas o seu
+conhecimento do idioma, mas também a sua capacidade de análise e interpretação.
+Esperamos que esta apostila seja uma ferramenta útil e enriquecedora em sua
+jornada de aprendizado do inglês instrumental. Não hesite em explorar cada seção
+com dedicação e persistência, pois o domínio dessa habilidade abrirá portas para
+inúmeras oportunidades acadêmicas e profissionais.
+Boa jornada de estudos!
+AGRADECIMENTOS
+Os autores congratulam com a mais profunda satisfação e os mais sinceros
+agradecimentos, à Coordenação da Licenciatura em Educação no Campo do IFPA
+Campus Santarém, por contribuir com recursos para a impressão das Apostilas de
+Inglês Instrumental que serão disponibilizadas para os acadêmicos do referido
+curso, e farão parte também do acervo da Biblioteca do Campus. Ressaltamos a
+importância dessas Iniciativas que servem para reforçar o engajamento das várias
+Coordenações do Campus, reforçando a proposta de um ensino de qualidade.
+2
+===== PÁGINA 4 =====
+SUMÁRIO
+1 O QUE É INGLÊS INSTRUMENTAL? .............................................................................................. 6
+2 QUAL O SEU NÍVEL DE CONTATO COM O INGLÊS? ................................................................... 6
+3 INTRODUCTORY ACTIVITY: Text about computers + Comprehension questions ..................... 6
+4 READING STRATEGIES .................................................................................................................. 9
+4.1 READING FOR GENERAL IDEAS ................................................................................................ 9
+4.1.1 Short texts ................................................................................................................................... 9
+4.1.2 Long Texts .................................................................................................................................. 9
+4.2 Dictionary ................................................................................................................................... 10
+4.2.1 Verbos....................................................................................................................................... 11
+4.2.2 Símbolos Comuns ..................................................................................................................... 13
+4.2.3 Símbolos fonéticos: Formas de pronúncia ................................................................................. 13
+4.3 Repeated Words ......................................................................................................................... 13
+5 ESTRATÉGIAS DE LEITURA ........................................................................................................ 14
+5.1 SKIMMING ................................................................................................................................... 14
+5.1.1 Example .................................................................................................................................... 14
+5.1.2 Como fazer uso do skimming? .................................................................................................. 15
+5.2 Scanning ..................................................................................................................................... 15
+5.3 Prediction ................................................................................................................................... 16
+5.3.1 Examples .................................................................................................................................. 17
+For Her Players, Dawn Staley Is a Basketball Coach and Much More................................................ 17
+5.4 ELEMENTOS TIPOGRÁFICOS ................................................................................................... 18
+5.4.1 Let’s practice ............................................................................................................................. 19
+5.4.1.1 Texto 1: the internet ............................................................................................................... 19
+5.4.1.2 Texto 2: are you ready to wi-fi? .............................................................................................. 23
+6 GRAMMAR FOCUS........................................................................................................................ 25
+6.1 Simple present ........................................................................................................................... 26
+6.2 Present continuous tense.......................................................................................................... 27
+6.3 Past continuous tense ............................................................................................................... 27
+6.4 Simple past ................................................................................................................................. 28
+6.4.1 Regular verbs ............................................................................................................................ 28
+6.4.2 Irregular verbs ........................................................................................................................... 28
+6.4.3 List of irregular verbs ................................................................................................................. 29
+3
+===== PÁGINA 5 =====
+7 COGNATOS ................................................................................................................................... 35
+8 FALSOS COGNATOS (FALSE FRIENDS) ..................................................................................... 37
+8.1 Let’s practice .............................................................................................................................. 41
+9 REFERENTES CONTEXTUAIS ...................................................................................................... 43
+9.1 Referentes mais comuns ........................................................................................................... 43
+9.1.2 Pronouns ................................................................................................................................... 43
+9.1.2.1 Demonstrative pronouns ........................................................................................................ 44
+9.1.2.2 Subjective, objective, possessive adjectives and pronouns, reflexive pronouns ..................... 44
+9.2.3 Let’s practice ............................................................................................................................. 46
+10 O USO DE -ING EM INGLÊS ........................................................................................................ 48
+11 CONECTORES: Palavras que ligam palavras ........................................................................... 49
+12 AMBIGUIDADE LEXICAL ............................................................................................................ 54
+12.1 Exercises .................................................................................................................................. 65
+13 FORMAÇÃO DE PALAVRAS ....................................................................................................... 66
+13.1 Prefixos ..................................................................................................................................... 66
+13.1.1 Prefixos que expressam tamanho ou grau .............................................................................. 67
+13.1.2 Prefixos Locativos ................................................................................................................... 67
+13.1.3 Prefixos de tempo e ordem ..................................................................................................... 67
+13.1.4 Outros Prefixos ....................................................................................................................... 67
+13.2 Sufixos ...................................................................................................................................... 68
+13.2.1 Sufixos que formam substantivos ............................................................................................ 68
+13.2.2 Sufixos que formam verbos ..................................................................................................... 68
+13.2.3 Sufixos que formam advérbios ................................................................................................ 68
+13.2.4 Sufixos que formam adjetivos.................................................................................................. 68
+13.3 Important hint about prefixes and sufixes ................................................................................... 69
+13.4 Exercises .................................................................................................................................. 69
+14 FUTURE WITH “WILL” AND WITH “GOING TO ......................................................................... 70
+15 ORGANIZING THE IDEAS IN ENGLISH ...................................................................................... 71
+15.1 Exercises .................................................................................................................................. 71
+16 ADJECTIVES – COMPARATIVES & SUPERLATIVES ................................................................ 72
+4
+===== PÁGINA 6 =====
+16.1 Comparativo ............................................................................................................................. 72
+16.2 Superlativo................................................................................................................................ 72
+16.3 Regras Ortográficas ................................................................................................................. 73
+16.4.1 Exceções ................................................................................................................................ 73
+16.5 Let’s practice ............................................................................................................................ 73
+16.5.1 Exercises................................................................................................................................. 74
+17 ANOMALOUS VERBS ................................................................................................................. 75
+17.1 EXERCISE ................................................................................................................................. 75
+18 THERE TO BE .............................................................................................................................. 76
+19 SENTENÇAS CONDICIONAIS (I)................................................................................................. 76
+19.1 If + Simple Present …. Will + verbo principal ......................................................................... 76
+19.1.2 Exercise .................................................................................................................................. 76
+19.2 Sentenças Condicionais II ....................................................................................................... 77
+19.2.1 Exercises................................................................................................................................. 77
+MENSAGEM FINAL............................................................................................................................. 80
+REFERÊNCIAS ................................................................................................................................. 81
+5
+===== PÁGINA 7 =====
+1 O QUE É INGLÊS INSTRUMENTAL?
+Pesquisas demonstram que o ensino de uma língua estrangeira orientada
+para o desenvolvimento de habilidades específicas tem apresentado excelentes
+resultados. Aumenta a motivação do aluno pelo rápido aprendizado, tornando-o
+autossuficiente para o desempenho de suas funções e incentivando-o a buscar o
+seu próprio desenvolvimento e aperfeiçoamento.
+A finalidade do Inglês Instrumental, AQUI, é auxiliá-lo a LER em Inglês.
+Embora você possa ter pouco ou nenhum conhecimento desta língua, você já detém
+um número razoável de elementos facilitadores de compreensão de um texto escrito
+em qualquer língua, considerando que você já é um profundo conhecedor de, pelo
+menos uma: a materna. Em função disto você domina, ou tem condições de
+dominar, procedimentos que o auxiliarão na compreensão de um texto escrito. A
+estes procedimentos chamamos de READING STRATEGIES (ESTRATÉGIAS DE
+LEITURA).
+Por que ao lermos certos textos somos capazes de entendê-los com
+facilidade, enquanto que ao lermos outros nossa compreensão é apenas parcial e
+ainda, em outros casos, os textos se afiguram como incompreensíveis? Seria a
+compreensão, ou a falta de compreensão, inerente às informações contidas nos
+textos? Ou seria isso relacionado unicamente à habilidade, ou à falta de habilidade,
+dos leitores?
+2 QUAL O SEU NÍVEL DE CONTATO COM O INGLÊS?
+COMPARTILHE COM A TURMA DE QUE MANEIRA (LEITURA, CONVERSAÇÃO,
+MÚSICA, DOCUMENTÁRIO, FILMES, SÉRIES ETC.) E COM QUE FREQÊNCIA
+VOCÊ MANTÉM CONTATO COM A LÍNGUA INGLESA.
+3 INTRODUCTORY ACTIVITY: TEXT ABOUT COMPUTERS + COMPREHENSION
+QUESTIONS
+Leia atentamente o texto e assinale a opção correta para cada questão.
+6
+===== PÁGINA 8 =====
+A computer is an electronic device that manipulates information, or data. It has
+the ability to store, retrieve and process data. However, it is not able to think. It
+accepts data and instructions as input, and after processing them, it outputs the
+results.
+You may already know that you can use a computer to type documents, send
+e-mail, play games, and browse the web. You can also use it to edit or create
+spreadsheets, presentations, and even videos.
+Before we talk about different types of computers, we have to consider the
+hardware and the software. The hardware consists of all the electronic and
+mechanical parts that make up the physical structure of a computer, such as the
+keyboard and the mouse, and the software is any set of instructions that tells the
+hardware what to do and how to do it. Examples of software include web browsers,
+games and word processors.
+Disponível em: https://edu.gcfglobal.org/en/computerbasics/what-is-a-computer/1/. Acesso em
+28.02.2024
+1. O melhor título para o texto seria:
+a. The History of Computers.
+b. What is a Computer?
+c. Hardware X Software
+2. É uma ideia presente no texto:
+a. o computador resolve problemas através do seu próprio raciocínio.
+b. o hardware é mais importante para o computador do que o software.
+c. o processamento de dados é composto de três etapas.
+3. Do texto, podemos inferir que:
+a. o computador se presta a diversas aplicações por causa da sua versatilidade.
+b. o computador está se tornando cada dia menor e mais barato.
+c. o computador é a invenção humana que mais evoluiu nas últimas décadas.
+7
+===== PÁGINA 9 =====
+4. No trecho selecionado “the software is any set of instructions that tells the
+hardware what to do and how to do it”, a palavra “instructions” pode ser
+entendida como:
+a. canais
+b. jogos
+c. programas
+5. A pergunta que pode ser respondida com base nas informações contidas no
+Texto é:
+a. Quem inventou o computador?
+b. O que significa software?
+c. O que é um dispositivo de entrada?
+6. A opção na qual a palavra computer exerce a função de modificador é:
+a. computer is
+b. about computers
+c. computer system
+7. O melhor parágrafo para finalizar o texto seria:
+a. Fourth-generation computers are rather faster than third-generation computers
+and can complete thousands of instructions at a time.
+b. On the backside of the computer, there are several slots into which we can
+connect a wide range of peripherals.
+c. In only a short time, the computer has changed the way in which many jobs
+are done and has become part of our everyday lives.
+8. De acordo com o Texto e com as informações abaixo, faça a
+correspondência entre as palavras (à esquerda) e as definições (à direita).
+(1) Computer games ( ) A- The study and development of computer systems,
+hardware and software.
+(2) Computer graphics ( ) B- All of the hardware and software that can interact
+with a particular computer.
+(3) Computer science ( ) C- Charts, graphs, diagrams, or pictures produced
+with the aid of a computer.
+8
+===== PÁGINA 10 =====
+(4) Computer security ( ) D- A computer program designed for amusement or
+instruction.
+(5) Computer system ( ) E- The process of protecting a computer system form
+access by virus or unauthorized person.
+4 READING STRATEGIES
+4.1 Reading for general ideas
+A técnica de “Reading for General Ideas” (Leitura por ideias gerais) tem objetivo de,
+simplesmente, identificar o assunto do texto.
+4.1.1 Short Texts
+ Título/subtítulo
+ Informação não verbal
+ Conhecimento Anterior
+ Marcar as cognatas
+ Escrever uma frase contendo um assunto de cada parágrafo ao lado do
+mesmo (ideia geral do parágrafo).
+ Junte as frases que você fez para fazer um resumo em nível das ideias gerais
+do texto.
+4.1.2 Long Texts
+ Título/subtítulo
+ Informação não verbal
+ Conhecimento Anterior
+ Marcar as cognatas dos dois primeiros parágrafos, dos dois parágrafos do
+meio e os dois dos últimos parágrafos.
+ Escrever uma frase contendo um assunto de cada parágrafo ao lado do
+mesmo (ideia geral do parágrafo).
+ Juntar as frases que você fez para fazer um resumo em nível das ideias
+gerais do texto.
+9
+===== PÁGINA 11 =====
+4.2 Dictionary
+O uso de um dicionário ajuda muito na compreensão de um texto. Contudo,
+devemos evitar algumas coisas. Primeiro, não se faz tradução literal, por não ser o
+nosso objetivo. Segundo, deve ser utilizado caso se desconheça totalmente a
+palavra e não se consiga usar as técnicas apresentadas acima, devendo
+contextualizar a palavra.
+Exemplo:
+“A fallacy is a kind of error in reasoning. The list of fallacies below contains
+231 names of the most common fallacies, and it provides brief explanations and
+examples of each of them. Fallacious reasoning should not be persuasive, but it
+often is. […] Fallacies always need to be justified. The burden of proof is on your
+shoulders when you claim someone’s reasoning is fallacious. Even if you do not
+explicitly give your reasons, it is your responsibility to give them if challenged.”
+Fonte: https://iep.utm.edu/fallacy/.
+Se fossemos, por exemplo, pesquisar a definição da palavra “be”, segundo o
+dicionário Michaelis, teríamos:
+Be [bi:] v aux (ps was, pl were, pp been). 1 ser, existir, viver, ser realidade. it
+is mine, his / é meu, seu. it is my father’s / pertence a meu pai. she is everything to
+me / ela é tudo para mim. 2 ter lugar, acontecer, realizar-se. when is it to be? /
+quando será? 3 permanecer, ficar, continuar. 4 igualar, representar, significar. 5
+estar, encontrar-se. to be at work / estar no trabalho. to be busy / estar ocupado. to
+be careful / ser cuidadoso. to be in a hurry / estar com pressa. he is at the advanced
+group / ele é do grupo dos adiantados. 6 visitar. • interj. be! seja!
+Você pode notar que podemos encontrar:
+10
+===== PÁGINA 12 =====
+- A representação fonética das palavras
+- Abreviaturas
+- Significado das palavras
+- Classe gramatical das palavras
+Excluindo algumas expressões, como saber o sentido correto dessa palavra?
+Lendo atentamente, com um pouco de calma, chega-se ao verbo “ser” e completa-
+se o sentido. Isso ressalta a importância do contexto em toda e qualquer leitura de
+inglês instrumental, pois é através dela, na maioria das vezes, que se chega ao
+significado de palavras que desconhecemos e que nos deixaria em dúvidas quando
+formos atrás dela no dicionário.
+MAURO MARINHO DA SILVA
+TELMO ANTÓNIO RIBEIRO DO CARMO
+Veja o exemplo seguinte e responda:
+1. Qual é a representação fonética da palavra “look”?
+_______________________________________________________________
+_______________________________________________________________
+2. Quantos significados ela pode ter como substantivo? E como verbo?
+_______________________________________________________________
+_______________________________________________________________
+3. Qual é a primeira expressão mencionada?
+_______________________________________________________________
+_______________________________________________________________
+4. Qual é o significado de “to look for”?
+_______________________________________________________________
+_______________________________________________________________
+4.2.1 Verbos
+Quando você procura um verbo no dicionário geralmente encontra a base do
+verbo, por exemplo: look, work, teach. Mas, quando lemos textos encontramos os
+verbos sob diferentes formas: looking, worked, teaches. Quando o verbo é irregular
+encontramos a seguinte explicação no dicionário: Fell/fel/ v. passado de fall. Assim,
+11
+===== PÁGINA 13 =====
+terá que procurar o verbo na sua forma base (fall), para encontrar a definição da
+palavra.
+Observe os seguintes exemplos em Português e Inglês. Quais as
+semelhanças na forma de utilização das palavras no Português e no Inglês?
+1. Ele apagou as velas.
+2. Tenho que limpar as velas do carro.
+3. O marinheiro levantou as velas do barco.
+4. Eu não vou ao cinema com eles porque detesto segurar vela.
+É claro que o contexto é sempre importante para a compreensão das palavras
+que têm vários significados diferentes. Em Inglês também o contexto é muito
+importante para a interpretação adequada dos vocábulos.
+1. The waiter fills their glasses with champagne.
+2. She went to the optician for a new pair of glasses.
+3. This window is made of glass.
+4. I like computers.
+5. OS2 operating system is like Ms DOS
+Você precisa ter em mente que na leitura de textos técnicos você encontrará
+várias palavras em inglês que talvez já façam parte de seu vocabulário, mas que
+nesse contexto irão adquirir novos significados.
+Abreviaturas mais comuns encontradas nos dicionários:
+f. feminino
+m. masculino
+m. pl = masculino plural
+p.p. = particípio passado
+pl = plural
+pop. = popular
+pref. = prefixo
+12
+===== PÁGINA 14 =====
+prep. = preposição
+pret. = pretérito
+pron. = pronome
+s. substantivo
+s.pl = plural
+sg. = singular
+sup. = superlativo
+v. = verbo
+var. = variante de
+4.2.2 Símbolos Comuns
+( ║ ) separação da categoria morfológica
+( ~ ) substitui a palavra de entrada (ou seja, a palavra que se está consultando)
+4.2.3 Símbolos fonéticos: Formas de pronúncia
+Vogais / Ditongos / Semivogais / Consoantes
+Sinal ( ‘ ) que significa acentuação (sílaba forte), pois em inglês o acento gráfico não
+existe.
+Sinal ( : ) que significa prolongação do som.
+4.3 Repeated Words
+Uma última técnica, muito importante, é o uso das palavras repetidas.
+Analisando qualquer texto em língua inglesa, é possível notar que algumas palavras
+se repetem e é importante notar isso.
+É preciso também verificar se a palavra tem o mesmo significado dentro do
+texto, mesmo que ela se repita diversas vezes. Mas é uma pista de que ela,
+possivelmente, se trata de algum termo importante para o texto.
+Em inglês costumam repetir muito os pronomes pessoais, por conta das
+estruturas subject+verb+complements (sujeito+verbo+complementos), sendo que
+toda oração deve ter um sujeito declarado.
+13
+===== PÁGINA 15 =====
+5 ESTRATÉGIAS DE LEITURA
+Além das técnicas apresentadas no capítulo anterior, existem duas
+estratégias principais que você precisa conhecer: o skimming e o scanning.
+5.1 Skimming
+Consiste numa estratégia na qual se faz uma leitura superficializada do texto.
+Analisa-se tão somente um sentido geral, sem se limitar a uma informação
+específica. São levantados apenas os aspectos gerais do texto e de sua leitura, para
+que com isso se tenha uma base para uma leitura mais aprofundada.
+Leia então o texto que segue:
+5.1.1 Example
+Poems for funerals
+If Death is Kind By Sara Teasdale (1884 - 1933)
+Perhaps if Death is kind, and there can be returning,
+We will come back to earth some fragrant night,
+And take these lanes to find the sea, and bending
+Breathe the same honeysuckle, low and white.
+We will come down at night to these resounding beaches
+And the long gentle thunder of the sea,
+Here for a single hour in the wide starlight
+We shall be happy, for the dead are free.
+Fonte: https://www.whiteballoon.co.uk/directory/funeral-written-content/if-death-is-kind/
+Primeiro, dando uma olhada, pode-se dizer que se trata de um poema, por
+conta da palavra “poem”, que abre o texto. Há alguma coisa que parecem versos,
+14
+===== PÁGINA 16 =====
+com orações incompletas em cada linha. Existem vírgulas ao final de cada verso, o
+que indica que não segue uma ordem sintática padrão.
+Analisando os verdadeiros cognatos, tem a palavra “returning”, que é
+parecida com retornar, retorno, dando a ideia de alguma coisa que está voltando.
+Tem a palavra “fragrant”, que é parecida com fragrante, indicando alguma coisa
+que possui cheiro, possivelmente bom. Tem a palavra “gentle”, que é parecida com
+gentil e a palavra “hour”, que é parecida com hora. Dando uma lida rápida, a
+palavra “death” se repete duas vezes no texto, mostrando que é importante, de
+alguma forma, inclusive aparecendo no título.
+Indo ao dicionário, encontra-se como definição a palavra morte, então
+certamente esse poema fala de morte. Fala de tempo também, uma vez que tem
+uma imagem de um relógio. Podemos então dizer com isso que esse é um poema
+que fala sobre a morte e sobre o tempo. E isso tudo sem ao menos ter lido esse
+poema a fundo, pegando apenas algumas palavras e fazendo uma previsão do seu
+conteúdo.
+É nisso que o “skimming” vai se pautar. Muitas vezes temos diversos textos
+a nossa disposição e saber exatamente do que eles tratam vai nos auxiliar para que
+saibamos exatamente onde procurar uma determinada informação.
+Como é possível perceber, essa é a forma onde se usa muitas das técnicas
+aprendidas anteriormente. Não existe uma preocupação em saber exatamente os
+detalhes, apenas as generalidades do texto.
+5.1.2 Como fazer uso do skimming?
+A técnica requer que você use pequenos fragmentos do texto apresentado
+para uma leitura superficial, sem se prender a detalhes. Então comece lendo sempre
+os títulos, cabeçalhos, índices, sumários e ilustrações. Procure ler também o
+primeiro parágrafo de cada ponto do texto, depois do título, além de prestar atenção
+em números, datas, gráficos, esquemas e palavras que de alguma forma estejam
+em destaque. Se o texto contiver alguma introdução, procure lê-la, pois ela costuma
+resumir todo o assunto relativo ao texto ao qual ela apresenta.
+5.2 Scanning
+15
+===== PÁGINA 17 =====
+É a técnica empregada quando se procura uma informação mais específica e
+menos geral acerca de um texto. Ao contrário do skimming, aqui se visa a busca de
+alguma informação mais detalhada, como uma data, o significado de uma sigla, o
+nome de um local, características, distâncias, profundidades, alturas etc.
+É como se você fosse ler com atenção a primeira página de um jornal, fosse
+procurar uma palavra no dicionário ou pesquisar na internet um determinado assunto
+em busca de informações específicas, necessárias naquele momento, entre outros.
+Para tanto, existem alguns passos que devem ser seguidos para se fazer um
+scanning de forma eficiente como tal você deve ignorar partes do texto que não
+contêm a informação que você procura, tais como:
+a) o restante do texto, que não é relevante para o seu objetivo de leitura;
+b) as informações que não respondem à sua pergunta ou que não se
+relacionam com o seu tópico;
+c) as informações que são repetidas, redundantes ou irrelevantes;
+d) as informações que são falsas, repetidas ou contraditórias.
+Em suma, o scanning é uma técnica útil para:
+a) responder a questões específicas do texto, como em testes, provas e
+exercícios;
+b) encontrar dados, fatos ou evidências que apoiem ou refutem uma ideia ou
+opinião;
+c) comparar, contrastar ou analisar informações relevantes para fazer um
+resumo, uma síntese ou uma paráfrase do texto.
+5.3 Prediction
+Significa inferir o conteúdo de um texto através de seu conhecimento prévio
+sobre o tema “background”; através do contexto semântico (palavras de um
+mesmo grupo, por exemplo: hospital, nurse, doctor, ambulance); contexto linguístico
+(pistas gramaticais); contexto não-linguístico (gravuras, gráficos, tabelas, números,
+etc.); conhecimento sobre estrutura do texto (layout, título, subtítulo, divisão de
+parágrafos, etc.).
+16
+===== PÁGINA 18 =====
+5.3.1 Examples
+SUBSCRIBE FOR $0.25/WEEKLOG IN
+SPORTS|For Her Players, Dawn Staley Is a Basketball Coach and Much More
+For Her Players, Dawn Staley Is a Basketball Coach and Much More
+For the veteran women’s coach at the college and Olympic levels, honesty and discipline are
+central to leadership.
+Dawn Staley says her approach with her players, including Raven Johnson
+(25), is to meet them “where they are at.”Credit...Nell Redmond/Associated Press
+By Liz Robbins March 6, 2024
+This article is part of our Women and Leadership special report that coincides with global
+events in March celebrating the accomplishments of women. This conversation has been
+edited and condensed.
+As coach of the University of South Carolina women’s top-ranked basketball team, Dawn
+Staley is a dynamic leader at a time of surging global popularity in women’s sports. At 53,
+she is a Hall of Fame point guard who guided the United States to three Olympic gold medals
+as a player and one as a coach. And in her 16th year at South Carolina, Coach Staley just led
+the team to its second straight undefeated regular season. Now she seeks her third national
+collegiate title. A proud Philadelphia native, Coach Staley is an outspoken advocate for
+gender and racial equity in sports and beyond.
+Her secret to guiding young people today? Honesty and discipline, lessons she learned from
+her mother.
+You make statements with your coaching wardrobe, and a hoodie you recently wore
+declared, “Everyone watches women’s sports.” What’s different now?
+I just feel like there’s more access to our game. There’s more demand. I think it’s OK to tell
+the stories of our game and people in our game. I hope it’s not a fad. I don’t think it is.
+Because the fabric of our game is strong. It’s bursting at the seams right now on all levels,
+not just collegiately, but the W.N.B.A., even high school. Younger girls have grown up on
+the W.N.B.A., and during my time in college, we didn’t have that. We’ll get a big bump
+when the Olympics roll around.
+Fonte: https://www.nytimes.com/2024/03/06/sports/dawn-staley-south-carolina-basketball.html.
+17
+===== PÁGINA 19 =====
+Primeiramente, olhando a estrutura, temos um título grande, seguido por uma
+breve introdução, uma imagem, e pelo nome de alguém, possivelmente o autor e a
+data. Então deve ser algum artigo de jornal. A imagem de uma jogadora nos remete
+a ideia de que deve ser da coluna de esportes, possivelmente de um jogo, pois há,
+antes do título, algo que parece nos informar que o texto foi retirado da coluna de
+esportes de um jornal.
+Então conseguem perceber como só observando o texto é possível extrair
+dele algumas informações que podem vir a ser úteis na sua leitura? Se você
+conhecer a respeito de basquete, vai saber que a imagem retrata a conversa entre
+uma treinadora e uma jogadora de basquete, uma vez que nos EUA o esporte é
+muito famoso. Vai reconhecer o esporte olhando meramente para a ilustração. Em
+outros casos, uma pesquisa básica revelaria essas informações ou mesmo uma
+leitura rápida em algumas linhas.
+5.4 Elementos tipográficos
+Um segundo passo importante é analisar a tipografia do texto, seus pontos e
+como as palavras estão dispostas. Também envolve palavras em negrito, itálico,
+sublinhadas e símbolos utilizados. É parecido com a técnica anterior, contudo,
+requer uma análise mais voltada a forma escrita.
+CHIP: in-Depth
+The Chemicals (Hazard Information and Packaging for Supply).
+Regulations 2009 (known as CHIP4 or CHIP), as amended, have been revoked by
+the EC Regulation 1272/2008 on classification, labelling and packaging of
+substances and mixtures that came into force on 20 January 2009 in all EU Member
+States. They no longer apply, however as CHIP labelling may still be seen in the
+supply chain for a number of years to come this topic remains here for reference.
+Fonte: https://app.croneri.co.uk/topics/chip/indepth.
+18
+===== PÁGINA 20 =====
+Pelo exemplo acima, usando a evidência tipográfica, conseguimos ver que o
+nome maior se trata do título do texto, por estar com fonte diferenciada, maior e em
+negrito.
+Abaixo vem a explicação, uma vez que repete parte do que foi colocado no
+título acima e os parêntesis ajudam a explicar alguma coisa relativa ao período.
+“CHIP” aparece em maiúscula, então possivelmente é importante para a
+compreensão do texto que seguirá.
+5.4.1 Let’s practice
+Leia os textos abaixo e, utilizando das técnicas de leitura e que você
+aprendeu, responda às questões que seguem.
+5.4.1.1 Texto 1: the internet
+Not long ago, it would have been hard to get an Internet article published
+outside the confines of the specialized computer pages. Today editors are
+commissioning Internet articles, which means they are planning publication before
+they have even read them. To some extent, of course, journalism is a fashion
+industry. Previously, the focus has been on microcomputers, virtual reality, computer
+viruses and video games. Now it is the Internet that is fashionable.
+A popular questions is: “who is on the Internet? Apart from the White House,
+the American Library of Congress and the Science Museum, computer hardware and
+software suppliers are significant users, partly because they have the plethora PCs,
+modems and communication programs required to exploit on-line access. Most of the
+world’s universities and research institutes are on the Internet because linking them
+was, after all, the reason the Internet was invented.
+The Internet grew out of the ARPAnet, sponsored by the US Defense
+Department’s Advanced Research Projects Agency: to start with, this linked four
+university campuses in California and the University of Utah. The real Internet came
+into being when the ARPAnet was connected to the Computer Science Research
+Network.
+.
+Fonte: https://brainly.com.br/tarefa/38929112.
+Adapted from an article by Jack Schofield
+19
+===== PÁGINA 21 =====
+QUESTIONS
+1. These are the main topics in the text. Which paragraph does each topic refer
+to?
+( ) Who uses the Internet.
+( ) The purpose of the Internet.
+( ) The Internet is now a popular subject.
+2. Choose the correct alternative. According to the writer, the Internet was
+invented to:
+a) defend the United States of America.
+b) communicate with other countries.
+c) promote worldwide academic and scientific exchange.
+d) promote computer hardware and software sales
+3. Write in English.
+a) Os fornecedores de hardware e software possuem um grande número de PCs,
+modems e programas de comunicação.
+___________________________________________________________________
+___________________________________________________________________
+b) A verdadeira Internet começou a existir em 1980.
+___________________________________________________________________
+___________________________________________________________________
+4. Match the two columns. Look for the explanation:
+(a) confines ( ) a printed piece of writing.
+(b) fashion ( ) investigation undertaken in order to discover new facts.
+(c) plethora ( ) limits, borders.
+(d) research ( ) which is admired and imitated during a period or at a place.
+(e) publication ( ) over-abundance of something.
+20
+===== PÁGINA 22 =====
+5. Find in the text the sentences which correspond to the ones below. Write
+them down.
+a) Computer hardware and software suppliers have a large number of PCs, modems
+and communications programs that required on-line access.
+___________________________________________________________________
+___________________________________________________________________
+b) The actual Internet came into existence in 1980.
+___________________________________________________________________
+c) The Internet, originally ARPAnet, was financially supported by the US Defense
+Department’s Advanced Research Project Agency.
+___________________________________________________________________
+___________________________________________________________________
+6. Now write your translation of the statements in exercise 5.
+a) _________________________________________________________________
+b) _________________________________________________________________
+c) _________________________________________________________________
+7. Write in English what is written in Portuguese. (SCANNING)
+a) Not long ago ______________________________ to get an Internet article. (teria
+sido difícil)
+b) Today editors _________________________________ articles on the Internet.
+(estão recomendando)
+c) The Internet ____________________________________ ARPAnet. (originou-se)
+d) The area Internet _________________________________ in 1980. (começou a
+existir)
+21
+===== PÁGINA 23 =====
+8. Read the first paragraph and say if these statements are true (T) or false (F).
+a) It was always easy to find texts about the Internet. ( )
+b) Nowadays editors read these texts before publishing them. ( )
+c) Texts about microcomputers are in fashion. ( )
+d) The Internet is much more in fashion than video games. ( )
+9. Complete these sentences.
+a) The Internet grew out of _____________________________________
+b) The real Internet came into being______________________________
+c) The ARPAnet was connected to ______________________________
+10. Which is the best (but not necessarily literal) translation for:
+“The US Defense Department’s Advanced Research Projects Agency”.
+a) Centro de Pesquisas Adiantadas do Departamento de Defesa Americano.
+b) Centro Avançado de Pesquisas do Departamento Americano de Defesa.
+c) Agência de Pesquisas Avançadas do Departamento de Defesa dos EUA.
+d) Agência Avançada de Projetos de Pesquisa do Departamento de Defesa dos
+EUA.
+11. Escreva com poucas palavras, em português, qual a ideia geral do texto
+The Internet.
+___________________________________________________________________
+___________________________________________________________________
+___________________________________________________________________
+___________________________________________________________________
+___________________________________________________________________
+___________________________________________________________________
+22
+===== PÁGINA 24 =====
+5.4.1.2 Texto 2: are you ready to wi-fi?
+What a tangled mess we weave, when we practice to, uh... set up a computer
+network. Fear not, say the arbiters of technology. Wires, at least the ones that
+connect your computer to the Internet, may soon be as obsolete as dial-up modems.
+"Once you get wireless, you never want to go back to being tethered to a
+connection," says Julie Ask, a senior analyst at Jupiter Research. "It's very addictive."
+Although wireless technologies encompass everything from cell phones to
+remote controls, "Wi-Fi" refers to a specific industry standard. Known as 802.11 in
+geek talk, it operates at unprecedented speeds by beaming data from a Wi-Fi radio
+hooked up to the Internet. The radio waves travel over a finite area, ranging from a
+couple of hundred to a couple of thousand feet. Inside that range, a properly
+equipped computer or PDA can pick up the signals. Wi-Fi "cuts the cord between
+your desktop unit or your laptop unit and the network," says Michael Disabato, a
+senior analyst at the Burton Group who specializes in wireless technologies.
+According to Gartner, a research firm, Wi-Fi is catching on – it estimates the
+number of users in North America will grow nearly tenfold between 2003 and 2007,
+reaching 31 million. Europe is expected to follow suit, and IDC Research predicts 110
+percent worldwide growth in the number of "hot spots" – public places where you can
+use Wi-Fi – over the next five years. In Asia, Wi-Fi growth is starting to pick up speed
+after struggling to get off the ground last year.
+More important, the technology is getting easier to use. The industry learned
+from the problem that plagued the first bout of wireless products in the mid-'90s:
+incompatibility. To avoid that pitfall, a group of industry players started the Wireless
+Fidelity Alliance (or Wi-Fi) in 1999 to set an industry standard. Most new PDAs now
+have Wi-Fi connectivity, which means they can communicate with all Wi-Fi-certified
+equipment and networks. "The technology is just now starting to hit its stride," says
+Disabato.
+So, how do you get Wi-Fied? There are two components – the wireless card
+and the wireless base station. The card gives your device, whether it's a laptop, a
+desktop or a PDA, wireless capability. If your computer didn't come with an internal
+Wi-Fi card, you can insert one into its PC card slot, or into its USB port via an
+23
+===== PÁGINA 25 =====
+adapter. Most cards now run about $50. Some favorites are Netgear's wireless PC
+card, the Apple AirPort card and the Intel Pro/Wireless adapter. Base stations, which
+provide the access points or gateways to the wireless networks, are available from
+the same companies that sell the cards and cost $100 to $350.
+Access points are popping up everywhere – in offices, restaurants, hotels,
+airports and even parks. Companies like Verizon Wireless, France Telecom and
+British Telecom are putting their muscle behind a broader rollout. T-Mobile has
+started adding hot spots to Starbucks; a partnership among IBM, AT&T and Intel will
+help Wi-Fi 300 McDonald's outlets by the end of the year. In Asia, Korea Telecom
+wants to have 16,000 hot spots in Seoul, Singapore, Hong Kong, Tokyo and
+Melbourne by December. Last month Lufthansa announced plans to offer Wi-Fi
+access in-flight. The Hilton, Marriott, Sheraton, Westin and W hotel chains now boast
+Wi-Fi access points, too. (To find your nearest hot spot, go to wi-fizone.org.)
+One lingering hurdle is that many hot spots require "authentication," which
+means you have to pay each time you log on to a different network. But some
+providers, led by Boingo (boingo.com), offer monthly subscription services that allow
+the subscriber to operate almost anywhere. So, technophobes be warned: the ease
+and convenience of Wi-Fi might finally entice you into the 21st century.
+Fonte: https://www.newsweek.com/are-you-ready-wi-fi-137239.
+QUESTIONS
+1. Levando em consideração o título, sobre o que você acha que é o texto?
+___________________________________________________________________
+___________________________________________________________
+2. O que você já sabe sobre o assunto?
+_______________________________________________________________
+_______________________________________________________________
+3. Agora utilize a técnica “skimming”, faça uma leitura rápida do texto e
+responda:
+a. Qual é o objetivo do texto?
+_______________________________________________________________
+_______________________________________________________________
+24
+===== PÁGINA 26 =====
+b. Para quem você acha que esse texto foi escrito?
+_______________________________________________________________
+_______________________________________________________________
+4. Utilizando a estratégia “scanning”, encontre no texto as seguintes
+informações:
+a. Qual o significado do acrônimo WI-FI?
+_______________________________________________________________
+_______________________________________________________________
+b. Qual informação você associa com os números:
+802.01 _________________________________________________________
+31 _____________________________________________________________
+5. Encontre no texto o vocabulário equivalente a:
+Lugares públicos onde você pode usar WI-FI
+Estar acorrentado
+Conectado
+Tornar-se popular, ficar na moda
+Cilada, armadilha
+Acertar o passo
+Obstáculo, barreira
+Seguir exemplo de alguém
+6 GRAMMAR FOCUS
+Para ler e entender um texto escrito é necessário que você seja capaz de
+reconhecer os tempos verbais ingleses, que são muito mais simples que os
+portugueses. Iremos relembrar alguns tempos verbais:
+Preste atenção nas seguintes frases:
+The hardware consists of several units.
+The computer performs billions of operations and....
+What does the computer do with the results?
+25
+===== PÁGINA 27 =====
+6.1 Simple present
+Expressões mais comuns no simple present: “every day”, “every week”,
+“every month”, “every year”, advérbios de frequência como: “usually”,
+“generally”, “sometimes”, “hardly”, “ever”, etc, são frequentemente usados neste
+tempo.
+As três frases acima estão no presente simples, que é conjugado
+diferentemente da nossa língua materna que é o português, que ao contrário da
+língua inglesa os verbos são conjugados em formas a saber: afirmativa,
+interrogativa e negativa.
+Forma afirmativa – leva s nas 3ªs pessoas do singular he, she, it. (AS
+OUTRAS PESSOAS SÃO IGUAIS – NADA ACRESCENTA)
+Exemplo: The computer performs billions of operations......
+(The computer está no lugar do pronome pessoal It)
+Exceções:
+a) - Verbos terminados por s, sh, ch, x, z, o, levam es nas 3ª pessoas do
+singular he, she, it.
+Exemplos:
+She guesses my name.
+He brushes his teeth after every meal.
+He touches me with love.
+She fixes all of her electronic radios.
+It buzzes in my ear all the time.
+He goes with me.
+b) – Verbos terminados por Y precedido de consoantes, troca o y por ies.
+26
+===== PÁGINA 28 =====
+Exemplos:
+To fly - He flies over Manaus every day.
+To cry – She cries every night.
+Porém, se o verbo terminar por y e for precedido de vogal, apenas
+acrescentamos o s.
+Exemplo:
+To pay - He pays all of my bills every month.
+Interrogativa e Negativa: Usamos do para todas as pessoas, exceto para
+he, she, it que usamos Does.
+Exemplos:
+Do you go to shopping? No, I don’t. or No, I don’t go. (ou do not)
+Does he fly over Manaus? No he doesn’t. – No, he doesn’t fly over Manaus.
+What does the computer accept as input?
+Note: É importante observer que quando does ou doesn’t são utilizados,
+o verbo principal perde sua variação na terceira pessoa do singular.
+6.2 Present continuous tense
+Forma Afirmativa
+Usamos verbo “to be” no presente (am – is – are) mais o verbo que se quer
+conjugar com terminação -ing.
+Exemplo: The software is changing everyday.
+Forma Interrogativa: Is the software changing everyday?
+Forma negativa: The software is not (isn’t) changing everyday.
+6.3 Past continuous tense
+Usamos o verbo “to be” no passado (was – were), mais (+) o verbo que se
+quer conjugar com terminação -ing.
+27
+===== PÁGINA 29 =====
+Exemplo: The computer was failing when I connected it.
+Interrogativa e negativa – tanto o presente quanto o passado contínuo
+seguem a mesma estrutura interrogativa do verbo to be.
+6.4 Simple past
+O simple past é usado para expressar eventos e situações que ocorreram no
+passado e que não tem nenhuma relevância para o momento presente. Há dois
+tipos de passado na língua inglesa, dos verbos regulares e dos verbos irregulares.
+Estes tempos verbais são a base da conjugação de alguns tempos verbais em
+inglês, pois a partir deles, todos os outros tempos verbais podem ser formados. Por
+isso, dominar os verbos regulares e irregulares é essencial para o desenvolvimento
+da habilidade de leitura.
+6.4.1 Regular verbs
+São aqueles que formam o SIMPLE PAST e o PAST PARTICIPLE
+acrescentando o sufixo ed.
+Exemplo.: to work – worked – worked
+Se o verbo já terminar em e, acrescenta-se somente o d.
+Exemplo.: to dance – danced – danced.
+Se ele terminar em consoante precedida por uma vogal e uma consoante,
+dobra-se a consoante final e acrescenta-se ed.
+Exemplo: to clip – clipped – clipped.
+Se ele terminar em y precedido de consoante, troca-se o y por i e acrescenta-
+se ed.
+Exemplo.: to study – studied – studied.
+6.4.2 Irregular verbs
+Como o próprio nome diz, esses verbos não seguem uma regra na formação
+do seu passado e particípio. Eles existem em um número reduzido – sendo cerca de
+28
+===== PÁGINA 30 =====
+150, os mais comuns. Complete a tabela abaixo com o infinitivo, passado ou
+particípio dos verbos fornecidos. Descubra se eles são regulares ou irregulares.
+INIFINITIVE SIMPLE PAST PAST PARTICIPLE TRANSLATION
+To remark
+Told
+Dizer
+Conversar
+To mean
+To answer
+Falar
+Asked
+Claimed
+Commented
+To suggest
+Reported
+To explain
+To complain
+Showed
+6.4.3 List of irregular verbs
+Passado Particípio
+Infinitivo Significado
+simples passado
+to arise Arose Arisen erguer, levantar
+to awake awoke awoken acordar, despertar
+to be was / were Been ser, estar, ficar
+to bear bore Borne suportar, aguentar
+29
+===== PÁGINA 31 =====
+bater, espancar, superar, vibrar,
+to beat beat beaten
+palpitar
+to become became become tornar-se
+to begin began Begun começar, iniciar
+curvar, entortar, franzir, dirigir,
+to bend bent Bent
+desistir
+to bet bet Bet apostar
+oferecer, convidar, ordenar,
+to bid bade bidden
+desejar, leiloar
+to bind bound Bound atar, amarrar, obrigar
+to bite bit Bitten morder, engolir a isca
+to bleed bled Bled sangrar, perder sangue;
+to blow blew Blown soprar, assobiar, fazer soar
+to break broke broken quebrar, romper, violar
+procriar, gerar, fazer criação,
+to breed bred Bred
+educar, ensinar
+trazer, servir, causar, executar,
+to bring brought brought
+induzir
+to build built Built construir, edificar, fabricar
+to burn burnt burnt queimar, incendiar, carbonizar
+arrebentar, explodir, brotar,
+to burst burst burst
+exclamar
+to buy bought bought comprar
+to cast cast Cast arremessar, jogar, derrubar, moldar
+to catch caught caught pegar, capturar, entender, adquirir
+to choose chose chosen escolher, selecionar, preferir
+to cling clung clung pegar-se, unir-se, aderir
+to clothe clothed clothed vestir, cobrir
+to come came come vir, chegar
+to cost cost Cost custar
+engatinhar, arrastar-se no chão,
+to creep crept crept
+andar de rasto
+to crow crew crowed cacarejar
+to cut cut Cut cortar, partir, reduzir, recortar,
+30
+===== PÁGINA 32 =====
+castrar
+dar, distribuir, repartir, dividir,
+to deal dealt dealt
+espalhar, negociar
+to dig dug Dug cavar, escavar
+to do did done fazer
+to draw drew drawn desenhar, extrair, sair
+to drink drank drunk beber
+to drive drove driven dirigir, guiar
+residir, ficar por um tempo,
+to dwell dwelt dwelt
+enfatizar, insistir em
+to eat ate eaten comer
+cair, desaguar, abater-se,
+to fall fell fallen
+decrescer, diminuir
+to feed fed Fed alimentar, nutrir
+to feel felt Felt sentir, notar
+to fight fought fought lutar, brigar
+to find found found achar, encontrar
+to flee fled Fled fugir, escapar, evitar, correr
+to fling flung Flung lançar, arremessar
+to fly flew flown voar
+to forbid forbade forbidden proibir
+to forget forgot forgotten esquecer(-se)
+to forgive forgave forgiven perdoar
+abandonar, desertar, largar; abrir
+to forsake forsook forsaken
+mão de
+to freeze froze frozen congelar, gelar
+to get got got obter, conseguir
+to give gave given dar
+to go went gone ir
+to grow grew grown crescer, florescer, germinar
+to hang hung hung pendurar, suspender
+to have had had ter, possuir
+to hear heard heard ouvir, escutar, ter notícias
+31
+===== PÁGINA 33 =====
+to heave hove hove puxar
+to hew hewed hewn reduzir, talhar
+to hide hid hidden esconder(-se), ocultar
+to hit hit hit bater, chocar-se
+to hold held held segurar, agarrar
+to hurt hurt hurt ferir(-se), machucar
+to keep kept kept manter, conservar, preservar
+to kneel knelt knelt ajoelhar-se
+to knit knit knit tricotar
+to know knew known saber, conhecer
+to lay laid laid pôr, colocar, derrubar, deitar
+to lead led led conduzir, liderar, dirigir, comandar
+saltar, pular, transportar, cobrir (os
+to leap leapt leapt
+animais)
+to learn learnt learnt aprender, ficar sabendo
+to leave left left partir, deixar, sair
+to lend lent lent emprestar
+to let let let permitir, deixar
+to lie lay lain deitar, jazer
+to light lit lit acender, iluminar
+to lose lost lost perder
+to make made made fazer, criar, elaborar
+to mean meant meant significar, querer dizer
+to meet met met encontrar(-se), reunir(-se)
+to partake partook partaken participar
+to pay paid paid pagar
+to put put put pôr, colocar
+to quit quit quit desistir, abandonar
+to read read read ler, interpretar
+cavalgar, andar de bibicleta ou
+to ride rode ridden
+carro
+to ring rang rung soar, tocar (campainha, telefone)
+32
+===== PÁGINA 34 =====
+to rise rose risen erguer-se, levantar-se
+to run ran run correr, apressar-se
+to saw sawed sawn serrar
+to say said said dizer, afirmar, declarar
+to see saw seen ver, perceber
+to seek sought sought procurar, pedir, almejar
+to sell sold sold vender
+to send sent sent enviar, mandar
+to set set set pôr, dispor, ajustar
+to sew sewed sewn costurar, coser
+sacudir, agitar, apertar a mão (em
+to shake shook shaken
+cumprimento)
+to shed shed shed derramar, vazar
+to shine shone shone brilhar
+to shoot shot shot atirar, ferir com tiro
+to show showed shown mostrar, apresentar
+to shred shred shred cortar em pedaços, picar, retalhar
+to shrink shrank shrunk contrair, encolher, recuar
+to shut shut shut fechar, cerrar; tampar
+to sing sang sung cantar
+to sink sank sunk afundar
+to sit sat sat sentar(-se)
+to slay slew slain matar, assassinar, destruir, arruinar
+to sleep slept slept dormir
+to slide slid slid escorregar, deslizar
+to sling slung slung atirar, arremessar
+to smell smelt smelt cheirar
+to smite smote smitten bater, espancar
+to sow sowed sown semear
+to speak spoke spoken falar
+to spell spelt spelt soletrar
+to spend spent spent gastar (dinheiro), passar (tempo)
+33
+===== PÁGINA 35 =====
+to spill spilt spilt derramar
+to spin spun spun girar
+to spit spat spit cuspir
+to spoil spoilt spoilt estragar, destruir
+to spread spread spread espalhar, estender
+to spring sprang sprung saltar, lançar-se, libertar-se
+to stand stood stood ficar ou pôr-se de pé
+to steal stole stolen roubar, furtar
+to stick stuck stuck cravar, fincar
+to sting stung stung picar, ferroar
+to stink stank stunk feder; enojar
+to strew strewed strewn espalhar, polvilhar, aspergir
+to stride strode stridden caminhar, cavalgar
+to strike struck struck bater, golpear
+to string strung strung amarrar, pendurar, enfiar, esticar
+to strive strove striven aspirar, tentar, esforçar-se
+to swear swore sworn jurar
+to sweat sweat sweat suar
+to sweep swept swept varrer
+inchar (-se), crescer, encher (os
+to swell swelled swollen
+pneus)
+to swim swam swum nadar
+to swing swung swung balançar
+to take took taken tomar, pegar, levar
+to teach taught taught ensinar
+to tear tore torn chorar, lacrimejar; rasgar, rachar
+to tell told told dizer, contar
+to think thought thought pensar, achar
+to thrive throve thriven ter sucesso
+to throw threw thrown lançar, atirar
+to thrust thrust thrust Empurrar
+to tread trod trodden pisar, andar, pôr os pés
+34
+===== PÁGINA 36 =====
+to
+understood understood entender, compreender
+understand
+to wake woke woken Acordar
+to wear wore worn vestir, usar, trajar
+to weave wove woven tecer, trançar
+to weep wept wept Chorar
+to wet wet wet molhar, umedecer
+to win won won ganhar, vencer
+to wind wound wound girar, enrolar-se
+to wring wrung wrung Torcer
+7 COGNATOS
+Uma estratégia que muitos estudantes brasileiros usam, para tornar mais fácil
+a tarefa de entender um texto em inglês, é reportar-se ao sistema linguístico do
+português para encontrar semelhanças entre as duas línguas no nível lexical. A título
+de exemplificação, dê uma olhada nas palavras abaixo e diga o que você acha que
+elas significam.
+Accidental Example Musician
+Angel Explanation Music
+Casual Future Name
+Chocolate Garage Normal
+Coffee Giraffe Object
+Comedy Honest Offensive
+Comic Hour Other
+Competition Human Pages
+Connect Idea Passport
+Correct Innocent Patient
+Dance Item Positive
+Different Material Potential
+Economy Minute Present
+Elephant Mission Reaction
+35
+===== PÁGINA 37 =====
+Emotion Moment Regular
+Você pode perceber claramente a semelhança entre essas palavras e
+palavras em português. E elas realmente têm o mesmo significado. Tais palavras
+são chamadas de cognatos (cognatas) e facilitam o seu entendimento de um texto.
+Já existem, inclusive, palavras e expressões inglesas muito utilizadas pelos
+brasileiros. Confira, por exemplo:
+Air bag Fashion Like Reality show
+Baby doll Fast food Link Relax
+Backup Feedback Login Scanner
+Bad boy Fitness Look Shopping
+Bike Flash Lycra Shorts
+Blazer Freelance Marketing Show
+Botox Freezer Match Software
+Business Funk Merchandising Site
+Check-in Gospel Milkshake Slide
+Checkout Hacker Mouse Smartphone
+Chip Hamburger News Spoiler
+Coffee break Handball Notebook Stop
+Crush Haters On Stress
+Delivery Hobby Off Ticket
+Design Hot dog OK Topless
+Diesel Hotel Online Top model
+Download Internet Outdoor Video game
+Drinks Jeans Outlet VIP (Very Important Person)
+Drive-thru Job Pen drive Workshop
+DVD Ketchup Pit stop Zoom
+Email/e-mail Kit Play
+Facebook Laser Popstar
+Fake Light Poker
+36
+===== PÁGINA 38 =====
+Contudo, há palavras em inglês que se parecem com palavras em português,
+mas possuem significados diferentes. São os chamados “false friends” ou “false
+cognates” (falsos cognatos).
+Vejamos abaixo:
+8 FALSOS COGNATOS (FALSE FRIENDS)
+Falsos conhecidos, também chamados de falsos amigos ou falsos cognatos,
+são palavras normalmente derivadas do latim que aparecem em diferentes idiomas
+com ortografia semelhante, e que têm portanto, a mesma origem, mas que ao longo
+dos tempos acabaram adquirindo significados diferentes.
+No caso de palavras com sentido múltiplo, esta não-equivalência pode ocorrer
+em apenas alguns sentidos da palavra, e nem sempre no sentido principal. Aqui
+neste trabalho são considerados falsos cognatos apenas aquelas palavras que
+predominantemente ocorrem como tal no inglês moderno. Longe de ser exaustiva,
+esta lista de falsos cognatos serve apenas para exemplificar o problema com
+ocorrências comuns e frequentes. Vejam também nossas páginas sobre
+ambiguidade léxica (português-inglês e inglês-português), onde muitos falsos
+sentidos também são apresentados.
+É importante também lembrar que é forte a presença de vocábulos de origem
+latina no inglês, sendo que a porcentagem de ocorrência dessas palavras como
+falsos cognatos em relação ao português é insignificante - menos de 0,1%. Portanto,
+o iniciante no aprendizado de inglês não deve preocupar-se com qualquer
+probabilidade de erro ao interpretar palavras do inglês parecidas com palavras do
+português.
+INGLÊS - PORTUGUÊS PORTUGUÊS - INGLÊS
+Actually (adv) - na verdade ...o fato é que Atualmente - nowadays, today
+Adept (n) - especialista, profundo conhecedor Adepto - supporter
+Agenda (n) - pauta do dia, pauta para Agenda - appointment book; agenda
+discussões
+Amass (v) - acumular, juntar Amassar - crush
+Anticipate (v) - prever; aguardar, ficar na Antecipar - to bring forward, to move forward
+37
+===== PÁGINA 39 =====
+expectativa
+Apology (n) - pedido de desculpas Apologia - elogio, enaltecimento
+Application (n) - inscrição, registro, uso Aplicação(financeira) - investment
+Appointment (n) - hora marcada, compromisso Apontamento – note
+profissional
+Appreciation (n) - gratidão, reconhecimento Apreciação - judgement
+Argument (n) - discussão, bate boca Argumento - reasoning, point
+Assist (v) - ajudar, dar suporte Assistir - to attend, to watch
+Assume (v) - presumir, aceitar como Assumir - to take over
+verdadeiro
+Attend (v) - assistir, participar de Atender - to help; to answer; to see, examine
+Audience (n) - platéia, público Audiência - court appearance; interview
+Balcony (n) - sacada Balcão - counter
+Baton (n) - batuta (música), cacetete Batom - lipstick
+Beef (n) - carne de gado Bife - steak
+Cafeteria (n) - refeitório tipo universitário ou Cafeteria - coffee shop, snack bar
+industrial
+Carton (n) - caixa de papelão, pacote de Cartão - card
+cigarros (200)
+Casualty (n) - baixa (morte por acidente), Casualidade - chance, fortuity
+fatalidade
+Cigar (n) - charuto Cigarro - cigarette
+Collar (n) - gola, colarinho, coleira Colar - necklace
+College (n) - faculdade, ensino superior Colégio (2º grau) - high school
+Commodity (n) - artigo, mercadoria Comodidade - comfort
+Competition (n) - concorrência Competição - contest
+Comprehensive (adj) - abrangente, amplo, Compreensivo - understanding
+extenso
+Compromise - (v) entrar em acordo, fazer Compromisso - appointment; date
+concessão; (n) acordo, conciliação
+Confident (adj) - confiante Confidente - confidant
+Contest (n) - competição, concurso Contexto - context
+Convenient (adj) - prático Conveniente - appropriate
+38
+===== PÁGINA 40 =====
+Costume (n) - fantasia (roupa) Costume - custom, habit
+Data (n) - dados (números, informações) Data - date
+Defendant (n) - réu, acusado Advogado de defesa – defense attorney
+Dent (n) - amassão (carro batido) Dente - tooth
+Design (v, n) - projetar, criar; projeto, estilo Designar - to appoint
+Diversion (n) - desvio Diversão - amusement, fun
+Editor (n) - redator Editor - publisher
+Educated (adj) - instruído, com alto grau de Educado - well-mannered, polite
+escolaridade
+Emission (n) - descarga (de gases, etc.) Emissão - issuing (of a document, etc.)
+Enroll (v) - inscrever-se, alistar-se, registrar-se Enrolar - to roll; to wind; to curl
+Eventually (adv) - finalmente, Eventualmente - occasionally
+consequentemente
+Exciting (adj) - empolgante Excitante - thrilling
+Exit (n, v) - saída, sair Êxito - success
+Expert (n) - especialista, perito Esperto - smart, clever
+Exquisite (adj.) - belo, refinado Esquisito - strange, odd
+Fabric (n) - tecido Fábrica - plant, factory
+Genial (adj) - afável, aprazível Genial - brilliant
+Graduate program (n) - Curso de pós- Curso de graduação - undergraduate program
+graduação
+Gratuity (n) - gratificação, gorjeta Gratuidade - the quality of being free of charge
+Grip (v) - agarrar firme Gripe - cold, flu, influenza
+Hazard (n,v) - risco, arriscar Azar - bad luck
+Idiom (n) - expressão idiomática, linguajar Idioma - language
+Income tax return (n) - declaração de imposto Devolução imposto de renda - income tax
+de renda refund
+Ingenuity (n) - engenhosidade Ingenuidade - naiveté / naivety
+Injury (n) - ferimento Injúria - insult
+Inscription (n) - gravação em relevo (sobre Inscrição - registration, application
+pedra, metal)
+Intend (v) - pretender, ter intenção Entender - understand
+39
+===== PÁGINA 41 =====
+Intoxication (n) - embriaguez, efeito de drogas Intoxicação - poisoning
+Jar (n) - pote Jarra - pitcher
+Journal (n) - periódico, revista especializada Jornal - newspaper
+Lamp (n) - luminária Lâmpada - light bulb
+Large (adj) - grande, espaçoso Largo - wide
+Lecture (n) - palestra, aula Leitura - reading
+Legend (n) - lenda Legenda - subtitle
+Library (n) - biblioteca Livraria - book shop
+Location (n) - localização Locação - rental
+Lunch (n) - almoço Lanche - snack
+Magazine (n) - revista Magazine - department store
+Mayor (n) - prefeito Maior - bigger
+Medicine (n) - remédio, medicina Medicina - medicine
+Moisture (n) - umidade Mistura - mix, mixture, blend
+Motel (n) - hotel de beira de estrada Motel - love motel, hot-pillow joint, no-tell
+motel
+Notice (v) - notar, aperceber-se; aviso, Notícia - news
+comunicação
+Novel (n) - romance Novela - soap opera
+Office (n) - escritório Oficial - official
+Parents (n) - pais Parentes - relatives
+Particular (adj) - específico, exato Particular - personal, private
+Pasta (n) - massa (alimento) Pasta - paste; folder; briefcase
+Policy (n) - política (diretrizes) Polícia - police
+Port (n) - porto Porta - door
+Prejudice (n) - preconceito Prejuízo - damage, loss
+Prescribe (v) - receitar Prescrever - expire
+Preservative (n) - conservante Preservativo - condom
+Pretend (v) - fingir Pretender - to intend, to plan
+Private (adj) - particular Privado - private
+Procure (v) - conseguir, adquirir Procurar - to look for
+Propaganda (n) - divulgação de ideias/fatos Propaganda - advertisement, commercial
+com intuito de manipular
+40
+===== PÁGINA 42 =====
+Pull (v) - puxar Pular - to jump
+Push (v) - empurrar Puxar - to pull
+Range (v) - variar, cobrir Ranger - to creak, to grind
+Realize (v) - notar, perceber, dar-se conta, Realizar - to carry out, make come true, to
+conceber uma idéia accomplish
+Recipient (n) - recebedor, agraciado Recipiente - container
+Record (v, n) - gravar, disco, gravação, Recordar - to remember, to recall
+registro
+Refrigerant (n) - substância refrigerante usada Refrigerante - soft drink, soda, pop, coke
+em aparelhos
+Requirement (n) - requisito Requerimento - request, petition
+Resume (v) - retomar, reiniciar Resumir - summarize
+Résumé (n) - curriculum vitae, currículo Resumo - summary
+Retired (adj) - aposentado Retirado - removed, secluded
+Senior (n) - idoso Senhor - gentleman, sir
+Service (n) - atendimento Serviço - job
+Stranger (n) - desconhecido Estrangeiro - foreigner
+Stupid (adj) - burro Estúpido - impolite, rude (Rio Grande do Sul)
+Support (v) - apoiar Suportar (tolerar) - tolerate, can stand
+Tax (n) - imposto Taxa - rate; fee
+Trainer (n) - preparador físico Treinador - coach
+Turn (n, v) - vez, volta, curva; virar, girar Turno - shift; round
+Vegetables (n) - verduras, legumes Vegetais – plants
+8.1 Let’s practice
+Exercite no texto abaixo alguns falsos cognatos. Faça apenas uma leitura silenciosa
+e uma tradução mental.
+41
+===== PÁGINA 43 =====
+A DAY AT WORK
+In the morning I attended a meeting between management and union
+representatives. The discussion was very comprehensive, covering topics like
+working hours, days off, retirement age, etc. Both sides were interested in an
+agreement and ready to compromise. The secretary recorded everything in the
+notes. Eventually, they decided to set a new meeting to sign the final draft of the
+agreement.
+Back at the office, a colleague of mine asked me if I had realized that the
+proposed agreement would be partially against the company policy not to accept
+workers that have already retired. I pretended to be really busy and late for an
+appointment and left for the cafeteria. Actually, I didn't want to discuss the matter
+at that particular moment because there were some strangers in the office.
+After lunch I attended a lecture given by the mayor, who is an expert in tax
+legislation and has a graduate degree in political science. He said his government
+intends to assist welfare programs and senior citizens, raise funds to improve
+college education and build a public library, and establish tougher limits on vehicle
+emissions because he assumes this is what the people expect from the
+government.
+Fonte: https://brainly.com.br/tarefa/39272761.
+2. Leia o seguinte diálogo e responda:
+One Brazilian and one American are meeting in a coffee shop.
+AMERICAN – Hello, my friend!
+BRAZILIAN – Good afternoon.
+AMERICAN – How are you, man?
+BRAZILIAN – I’m disgust with my girlfriend.
+AMERICAN – So what? Can you repeat? I don’t understand.
+42
+===== PÁGINA 44 =====
+Por que o americano não entendeu o que o brasileiro disse?
+_______________________________________________________________
+_______________________________________________________________
+_______________________________________________________________
+_______________________________________________________________
+_______________________________________________________________
+9 REFERENTES CONTEXTUAIS
+Com o intuito de tornar a leitura mais agradável e sem muita repetição de
+palavras, o autor de um texto sempre recorre ao uso de REFERENTES
+CONTEXTUAIS, dentre os quais se destacam os pronomes pessoais, possessivos,
+relativos e demonstrativos, além de verbos e advérbios. Veja os exemplos abaixo:
+ Adriano studied at USP. Marcos studied there too.
+ Eva bought a lot of chocolate. She gave me some.
+ After the test, Cláudio went home. So, did Helen.
+Para que o leitor não se perca durante a leitura, ele precisa recuperar todos
+os termos a que os referentes estejam relacionados. Sem esta referência, o leitor
+perde elementos importantes indispensáveis a sua compreensão.
+O exemplo abaixo ilustra o uso de referentes que, sem um contexto anterior
+definido, dificultam o raciocínio do leitor.
+[...] He got there only then. But it was too late.
+Como saber quem é he, que lugar é there e que horas é then? A menos que
+se leia a parte anterior a este desfecho, não haverá como compreendê-lo.
+9.1 Referentes mais comuns
+9.1.2 Pronouns
+Os pronomes são usados para fazer referência a elementos já mencionados
+em um texto. Portanto, sempre que encontrar um pronome, procure descobrir a que
+43
+===== PÁGINA 45 =====
+elemento do texto ele está se referindo. Use a gramática como mais uma estratégia
+para facilitar a reconstrução do texto.
+9.1.2.1 Demonstrative pronouns
+DEMONSTRATIVE PRONOUNS
+SINGULAR PLURAL
+THIS THESE
+THAT THOSE
+This = este, esta, isto => refere-se a pessoas ou coisas que estão próximas do
+falante.
+That = aquele, aquela, aquilo => refere-se a pessoas ou coisas que estão distantes
+do falante.
+These = plural de this.
+Those = plural de that
+9.1.2.2 Subjective, objective, possessive adjectives and pronouns, reflexive
+pronouns
+SUBJECTIVE OBJECTIVE POSSESSIVE POSSESSIVE REFLEXIVE
+PRONOUNS PRONOUNS ADJECTIVES PRONOUNS PRONOUNS
+I ME MY MINE MYSELF
+YOU YOU YOUR YOURS YOURSELF
+HE HIM HIS HIS HIMSELF
+SHE HER HER HERS HERSELF
+IT IT ITS ITS ITSELF
+WE US OUR OURS OURSELVES
+YOU YOU YOUR YOURS YOURSELVES
+SUBJECTIVE PRONOUNS só podem ocupar a posição de sujeito (sempre
+antes do verbo)
+Exemplo: Mary (she) visited Alex yesterday.
+44
+===== PÁGINA 46 =====
+OBJECTIVE PRONOUNS ocupam a posição de objeto direto/indireto, além
+de serem usados depois de preposições.
+Exemplo. Paul (he)gave Jane (her) (indirect object) a book (it) (direct object)
+for her birthday.
+POSSESSIVE ADJECTIVES & POSSESSIVE PRONOUNS ambos indicam
+posse e concordam sempre com o possuidor.
+POSSESSIVE ADJECTIVES funcionam como adjetivos, logo, devem sempre
+vir acompanhados de um substantivo.
+Exemplo.: my car
+POSSESSIVE PRONOUNS como pronomes que são, substituem um
+substantivo. Logo, nunca vêm acompanhados de substantivo. Ocorrem sempre
+sozinhos.
+Exemplo: It is mine.
+REFLEXIVE PRONOUNS São usados com verbos pronominais (sujeito e
+objeto são a mesma pessoa)
+Exemplo: I cut myself last week.
+Dão ênfase ao sujeito ou ao objeto.
+Exemplo: I myself made the cake
+Quando precedidos da preposição by indicam que a pessoa fez a ação
+sozinha ou sem ajuda.
+Exemplo: I went to the party by myself.
+EXERCISES
+1. Choose the correct pronoun and fill in the blanks.
+__________________(I/ My) sisters do not live in Belo Horizonte.
+__________________(We/Our) are teachers.
+__________________ (It/Its) is very cold today
+45
+===== PÁGINA 47 =====
+__________________ (My/Mine) class is here, __________ (your/yours) is on the
+second floor.
+__________________(He/His) is from Japan.
+That new BMW is _________________(their/theirs).
+Karen likes ___________________ (his/him) very much
+Laura is a good friend of _______________(mine/him).
+My mother usually cuts ____________ (herself/her) finger when she cooks.
+Are ______________(they/them) __________(your/you) parents.
+When ____________(I/me) hurt ___________ (my/myself), _________ (his/he)
+helped (me/myself).
+____________(him/his) t-shirt is white ___________ (her/hers) is black.
+Let’s practice
+TEXTO 1
+MADONNA
+Madonna Louise Veronica Ciccone is an American pop singer and actress.
+________ was born in 1958 in Bay City Michigan, USA. __________ started acting
+and dancing when ______________ was a child. __________ created a provocative
+image of _____________. This contributed to the success of ___________ cereer.
+______________ dresses ___________ in an unconventional way.
+__________________ first album Madonna (1983) was a great success. The MTV
+channel had an important role in ___________________ career. __________
+showed her music videos. ____________ successful recordings and concert tours
+were Like a Virgin (1984) True Blue (1986), Like a Prayer (1989), Bedtime Stories
+(1994) and the 1990 Blonde Ambition concert tour. ___________ wrote a book in
+1992 – Sex. ___________ contains controversial erotic photographs and had a first
+printing of more than one million copies. In 1991 Madonna released the documentary
+Truth or Dare. __________ is an explicit behind – the – scenes account of her global
+concert tour.
+Fonte: https://en.wikipedia.org/wiki/Madonna.
+46
+===== PÁGINA 48 =====
+TEXTO 2
+Descubra qual é o produto de que trata o texto abaixo.
+In 1886, Dr John Pemberton produced a syrup in an old pot in the backyard of his
+store in Atlanta, USA. The syrup contained a very small quantity of an addictive drug to
+which gave it its name.
+The first ad for the drink claimed it was delicious and refreshing. As Dr. Pemberton
+did not advertise enough, it did not sell well.
+Just before he died, in 1888, Dr Pemberton sold the rights to produce the drink to Asa
+Candler for a few hundred dollars.
+Willing to invest a lot of money in advertising, Candler gave away thousands of
+coupons offering free drinks. He also carried out a large promotion campaign giving away
+calendars, clocks and many other items for daily use with the name of the product clearly
+displayed on them.
+Because of this advertising campaign, its fame gradually spread through the USA,
+the UK and eventually all over the world. As the product grew in popularity, the company had
+to fight off imitators.
+One way of doing this was the introduction of a unique bottle, which was registered
+as a trademark in 1960. However, in 1985, the company changed the flavor of the drink, but
+the new product failed and it lost millions of dollars. Nowadays, sales average more than 800
+million drinks a day and the company is one of the most admired in the United States.
+(Adaptado do texto The Real Thing, de Diane Spiller)
+Fonte: https://guides.loc.gov/this-month-in-business-history/may/first-coca-cola-served.
+Preencha o quadro de referentes na página seguinte:
+LINHA PARAG. REFERENTE TERMO/EXPRESSÃO UTILIZADA
+02 I His
+03 I Which
+03 I It
+03 I Its
+47
+===== PÁGINA 49 =====
+04 II It
+05 II It
+06 III He
+09 IV He
+11 IV Them
+12 V Its
+15 VI This
+15 VI Which
+17 VI It
+10 O USO DE -ING EM INGLÊS
+O uso do sufixo -ING em Inglês está longe de ser apenas o Present Continuous.
+Lembrando que o Present Continuous menciona a ação em andamento no presente
+e é formado pelo verbo to be (am, is e are) e um verbo qualquer no gerúndio, ou
+seja, com o acréscimo do sufixo -ING.
+She is working at the moment.
+They are watching TV now.
+Temos muitos outros casos. Vamos a eles:
+Present Perfect Continuous - É a tal ação em andamento de cima que envolve um
+tempo decorrido, geralmente usando SINCE e FOR.
+I have been waiting for you for 2 hours (since 7 o'clock)
+I've been keeping this secret since I was a child.
+Past Perfect Continuous - É uma ação em andamento no passado antes de outra
+ação no passado.
+She had been studying for 2 hours when they got home.
+Past Continuous - É simplesmente uma ação em andamento no passado.
+I didn't go there because it was raining.
+Temos então acima os casos que representam as ações em andamento.
+Há ainda outros casos relacionados a verbos e até a outras classes gramaticais:
+48
+===== PÁGINA 50 =====
+Verbos:
+Usamos o verbo com -ING depois de uma preposição. Mas o sentido, ou uma
+eventual tradução, continuam no infinitivo:
+She is tired of walking.
+I am interested in studying French.
+Usamos após alguns verbos
+They avoid talking to her when he is near.
+She stopped reading when he got home.
+I can't stand watching this!
+Como sujeito de frase:
+Learning English is wonderful.
+Smoking is not good for your health.
+Outros:
+Adjetivo
+The movie was frightening!
+I had a tiring day yesterday.
+Substantivo
+What a wonderful building!
+‘’
+11 CONECTORES: Palavras que ligam palavras
+As palavras que ligam palavras ou grupos são os conectores. De um modo
+geral, conectores não respondem a perguntas, pois não são informações em si, e
+sim indicam uma relação entre as informações.
+Os conectores expressam uma soma de informações, como e – and, ou uma
+alternativa como ou – or, ou ainda hipóteses, como se – if, e assim por diante.
+Veja abaixo os mais comuns conectores do inglês.
+49
+===== PÁGINA 51 =====
+INGLÊS PORTUGUÊS EXEMPLO TRADUZIDO
+I will go to the movies after I have lunch. Eu irei ao
+After Depois que
+cinema depois que eu almoçar.
+Although they have no timem they will come to the
+Although Embora graduation party. Embora eles não tenham tempo, eles
+virão para a festa de formatura.
+He and the other members went to the party. Ele e os
+And E
+outros membros foram na festa.
+As you know, we have a lot of work to do. Como você
+Como / À sabe, nós temos muito trabalho a fazer. / As time
+As
+medida que passes, we get older. À medida que o tempo passa,
+nós ficamos mais velhos.
+Curitiba is as big as Porto Alegre. Curitiba é tão grande
+As – as Tão – quanto
+quanto Porto Alegre.
+You give me advice as if you had all the answers. Você
+As if Como se me dá conselho como se você soubesse todas as
+respostas.
+You can use the kitchen as long as you clean everything
+As long as Desde que you use. Você pode usar a cozinha desde que você
+limpe tudo o que você usar.
+Give me a call as soon as you arrive home. Me ligue
+As soon as Assim que
+assim que você chegar em casa.
+Because the sky is cloudy, it will probably rain. Porque o
+Because Porque, pois
+céu está nublado, provavelmente choverá.
+Please talk to me before you go. Por favor, converse
+Before Antes de
+comigo antes de você ir.
+Tanto – Both me and my friend will go to the party. Tanto eu
+Both – and
+quanto quanto o meu amigo iremos à festa.
+The cake tastes fine, but it looks ugly. O gosto do bolo
+But Mas
+está bom, mas ele parece feio.
+I think he plays the piano very well, considering that he is
+Considering Tendo em
+just a child. Eu acho que ele toca o piano bem, tendo
+that vista que
+em vista que ele é só uma criança.
+50
+===== PÁGINA 52 =====
+You can choose either one or the other. Você pode
+Either – or Ou – ou
+escolher ou um, ou outro.
+I wouldn’t go there even if I wanted to. Eu não iria lá
+Even if Mesmo que
+nem que eu quisesse.
+Even though they paid him everything, he wants more
+Even though Mesmo que money. Mesmo que eles tivessem lhe pago tudo, ele
+quer mais dinheiro.
+I don’t know how this machine works. Eu não sei como
+How Como
+essa máquina funciona.
+She is not beautiful. However, he loves her. Ela não é
+However No entanto
+bonita. No entanto, ele a ama.
+If you have money, you can buy a new house. Se você
+If Se
+tiver dinheiro, você pode comprar uma casa nova.
+If only I had money, I could buy you a presente. Se ao
+If only Se ao menos menos eu tivesse dinheiro, eu poderia comprar um
+presente para você.
+In case you need to call me, here’s my number. No caso
+In case No caso de de você precisar me ligar, aqui está meu número.
+Instead of going to the movies, we decided to stay at
+Instead of Em vez de home. Em vez de irmos ao cinema, nós decidimos
+ficar em casa.
+I can’t cook like my mother. Eu não consigo cozinhar
+Like Como
+como a minha mãe.
+Neither my friend nor I will go to the park. Nem meu
+Neither – nor Nem – nem
+amigo nem eu iremos ao parque.
+I don’t like fish, nor does my dad. Eu não gosto de
+Nor Nem
+peixe, nem o meu pai.
+Not only – Não apenas, Not only is she beautiful, but also intelligent. Ela não
+but also mas também apenas é bonita, mas também inteligente.
+Now that we are here, we can start the meeting. Agora
+Now that Agora que
+que você está aqui, podemos começar a reunião.
+51
+===== PÁGINA 53 =====
+Once you finish using the kitchen, clean everything. Uma
+Once Uma vez que
+vez que você termine de usar a cozinha, limpe tudo.
+Do you like to go to the beach or you prefer the
+Or Ou mountains? Você prefere ir à praia ou prefere as
+montanhas?
+You can use the kitchen, provided that you clean
+Provided
+Desde que everything you use. Você pode usar a cozinha, desde
+(that)
+que você limpe tudo o que você usar.
+Since Since you want to go with me, I’ll go alone. Já que você
+Já que
+(hipótese) não quer ir comigo, eu irei sozinho.
+Open the window so we can breathe some fresh air. Abra
+a janela de modo que possamos respirar um pouco
+So De modo que
+de ar fresco.
+Write down his telephone number so as to remember it.
+So as to De modo a Tome nota do número de telefone dele, de modo que
+possa lembrá-lo.
+Write down my telefone number so that you won’t forget
+So that De modo que it. Anote o meu número de telefone para que você
+não esqueça.
+I speak Portuguese better than I speak English. Eu falo
+Than Do que
+português melhor do que eu falo inglês.
+The book that you lent me is excellent. O livro que você
+That Que
+me emprestou é excelente.
+They have no time. They will come to the graduation
+Though Embora party, though. Embora eles não tenham tempo, eles
+virão à festa de formatura.
+I work everyday till I get tired. Eu trabalho todos os dias
+Till Até que
+até eu ficar cansado.
+Unless you clean everything you use, you can’t use the
+Unless A menos que kitchen. A menos que limpe tudo o que utiliza, não
+pode utilizar a cozinha
+Until Até que I will stay here unitl you sleep. Eu vou ficar aqui até
+52
+===== PÁGINA 54 =====
+você dormir.
+I know what you are thinking. Eu sei o que você está
+What O que
+pensando.
+They come home when their work is done. Eles vêm
+When Quando
+para casa quando o seu trabalho estiver feito.
+I don’t know where the movie theater is. Eu não sei onde
+Where Onde
+fica o cinema.
+I wrote a list of the words which everyone has to learn. Eu
+Which Qual escrevi uma lista de palavras as quais todos devem
+aprender.
+They talk while I work. Eles conversam enquanto eu
+While Enquanto
+trabalho.
+I don’t know who phoned me. Eu não sei quem me
+Who Quem
+ligou.
+The man whose sister is my mother is my uncle. O
+Whose Cujo
+homem cuja mãe é minha irmã é meu tio.
+I don’t know why you are here. Eu não sei porque você
+Why Por que
+está aqui.
+She told me her name, yet I don’t remember it. Ela me
+Yet No entanto
+disse o nome dela, no entanto eu não me lembro.
+EXERCISES
+Leia os textos e complete com as linking words sugeridas abaixo:
+If–but–moreover–as–besides–although–then–or–and– that is why
+a) _____________ the U.s. is entering into a new era, as you suggest, _______
+perhaps the rest of the world can also look forward to a better future.
+b) The solution to the trade deficit with Japan is not to pressure the Japanese to
+work less an play more_________ spend less.
+53
+===== PÁGINA 55 =====
+c) This is a practical, convenient arrangement, particularly ____________ you
+reside outside of Switzerland.
+d) His love affair with the camera may have developed gradually __________ in
+a flash.
+e) Most illegal immigrants live along the margins of society, working cheaply,
+anonymously and without complaint so as to avoid detection by authorities
+_________ they have become part of the texture of American life, they have
+remained anxious fugitives.
+f) Advertisers must believe in the integrity of circulation information. _______ we
+subject our circulation records to independent verification by the Audit.
+12 AMBIGUIDADE LEXICAL
+A ambiguidade lexical acontece quando uma palavra possui mais de um
+significado possível. Esses significados são todos contextuais, que variam de
+situação para situação. Não há como listar todas as ambiguidades lexicais, devendo
+o leitor estar muito atento a esse detalhe quando efetuar a leitura do texto escrito.
+Abaixo alguns exemplos dessa ambiguidade:
+Making an argument – expressing a point of view and supporting it
+with facts and evidence – is often the aim of academic writing. -
+Apresentar um argumento – expressar um ponto de vista e defendê-
+Argument
+lo com fatos e evidências – é normalmente o objetivo de um texto
+(n)
+acadêmico.
+I'm tired of having arguments with my wife. - Estou cansado das
+brigas com minha mulher.
+Arm I have a pain in my arm. - Estou com dor no braço.
+54
+===== PÁGINA 56 =====
+(n) Policemen in Japan do not carry any arms. - Policiais no Japão não
+carregam armas.
+You should ask your teacher. - Você deve perguntar ao seu professor.
+Ask (v)
+May I ask you a favor? - Posso te pedir um favor?
+As a wealthy bachelor, he should have no problem finding someone
+to marry him. - Sendo ele um solteirão rico, não terá dificuldade em
+Bachelor
+encontrar alguém com quem casar.
+(n)
+It normally takes 4 years to get a bachelor's degree. - Normalmente
+leva 4 anos para se obter um título de bacharel.
+A soccer ball is 28 inches in circumference. - Uma bola de futebol tem
+28 polegadas de circunferência.
+Ball
+(n)
+Everyone had a good time at the ball. - Todos se divertiram muito no
+baile.
+He works for a bank (financial institution). - Ele trabalha num banco.
+Bank
+Flooding has caused repeated damage to the river bank. (edge of a
+(n)
+river) - As enchentes causaram danos às margens do rio.
+The car battery needs to be recharged. - A bateria do carro precisa
+ser recarregada.
+Battery
+(n)
+I need to get new batteries for my discman. - Preciso de pilhas novas
+para meu discman.
+55
+===== PÁGINA 57 =====
+I am a doctor. - Eu sou médico.
+Be (v)
+I am visiting Brazil. - Estou visitando o Brasil.
+You have to clean the floor with a brush. - Você deve limpar o chão com
+uma escova.
+Brush
+(n)
+Retouch the painting with a fine brush. - Retoque a pintura com um
+pincel fino.
+Can I smoke here? - Posso fumar aqui?
+Can
+I can speak English but I can't speak French. - Sei falar inglês, mas não
+(v)
+sei falar francês.
+We'll make an exception in your case. - Vamos abrir uma exceção, no
+seu caso.
+Case
+(n)
+I'm afraid I lost my camera case. - Receio ter perdido o estojo de minha
+máquina fotográfica.
+Chains are usually made of metal. - Correntes são normalmente feitas
+de metal.
+Chain
+A restaurant chain is a set of restaurants with the same name, serving
+(n)
+the same type of food, in different locations. - Um restaurante em cadeia
+é um grupo de restaurantes com o mesmo nome, que servem o mesmo
+tipo de comida, em diferentes localidades.
+56
+===== PÁGINA 58 =====
+Running away from difficulties was not part of his character. - Fugir
+de dificuldades não fazia parte de seu caráter.
+Characters are an essential element of fictional works, especially
+Character novels and plays. - Personagens são elementos essenciais em
+(n) trabalhos de ficção, especialmente romances e peças teatrais.
+Young people think it's cool to have a tattoo with Japanese
+characters. - Os jovens acham legal ter uma tatuagem com
+caracteres japoneses.
+You have to charge the battery. - Você tem que carregar a bateria.
+Charge
+(v) How much are you going to charge for the job? - Quanto você vai
+cobrar pelo serviço?
+China is the most populous country in the world. - A China é o país
+mais populoso do mundo.
+China
+(n)
+This dinnerware is made from very high quality china. - Este conjunto de
+mesa é feito de louça de alta qualidade.
+The doctor told me I have an ear infection . - O médico disse que eu
+tenho uma infecção no ouvido.
+Ear (n)
+I was constantly teased about my big ears when I was a kid. - Quando
+eu era menino, sempre implicavam comigo por causa de minhas
+orelhas grandes.
+I prefer metal frames for my glasses. - Prefiro armação de metal para
+Frame
+meus óculos.
+(n)
+This picture deserves a nice frame. – Esta fotografia merece uma
+57
+===== PÁGINA 59 =====
+moldura bonita.
+The price of gas is going up as a result of the instability in the Middle
+East. - O preço da gasolina está aumentando por causa da
+Gas
+instabilidade no Oriente Médio.
+(n)
+Oxygen is the gas that supports life. - Oxigênio é o gás que mantém a
+vida.
+In general, foreign languages are difficult to be learned. - Línguas
+estrangeiras em geral são difíceis de serem aprendidas.
+General
+(n)
+He was appointed general of the army. - Ele foi escolhido para ser
+general de exército.
+The glass of the window is broken. - O vidro da janela está quebrado.
+Glass I'd like to have a glass of water please. - Gostaria de beber um copo
+(n) d'água, por favor.
+I don't like to wear glasses. - Não gosto de usar óculos.
+He has a brand new car. - Ele tem um carro novo em folha.
+Have
+I had a sandwich for lunch. - Comi um sanduíche no almoço.
+(v)
+I'm going to have a glass of milk. - Vou tomar um copo de leite.
+This is a nice set of kitchen knives. - Este é um bonito conjunto de
+facas de cozinha.
+Knife
+(n)
+A Swiss army knife is always a nice present. - Um canivete suíço é
+sempre um bom presente.
+58
+===== PÁGINA 60 =====
+I got a letter from my friend. - Recebi uma carta de meu amigo.
+Letter
+(n)
+"A" is the first letter of the alphabet. - "A" é a primeira letra do alfabeto.
+My backpack is small and light. - Minha mochila é pequena e leve.
+I prefer the light brown shirt. - Eu prefiro a camisa marrom clara.
+Light
+(adj)
+Smokers today prefer light cigarettes. - As pessoas hoje preferem
+cigarros suaves.
+I missed de bus because I got up late. - Perdi o ônibus porque me
+levantei tarde.
+Miss
+(v)
+I miss my family when I'm away from home. - Sinto saudades de
+minha família quando estou longe de casa.
+Wine of good quality leaves a good flavor in the mouth. - Vinho de boa
+qualidade deixa um aroma bom na boca.
+Mouth
+(n)
+A river mouth is where the river meets the ocean. - A foz de um rio é o
+lugar onde o rio desemboca no oceano.
+Don't move. - Não te mexe.
+Move
+We are going to move to our new house tomorrow. - Nós vamos nos
+(v)
+mudar para nossa casa nova amanhã.
+I'm cutting my nails. - Estou cortando as unhas.
+Nail
+(n)
+You need steel nails to hang the pictures on the wall. - Você precisa de
+59
+===== PÁGINA 61 =====
+pregos de aço para pendurar os quadros na parede.
+Cessna airplanes have a nice control panel and cockpit layout.. - Os
+aviões da Cessna possuem um painel e uma cabine com bom layout.
+The World Meteorological Organization (WMO) and the United Nations
+Panel
+Environment Programme (UNEP) have established an
+(n)
+intergovernmental panel on climate change. - A Organização Mundial
+para Meteorologia e o Programa das Nações Unidas para o meio-
+ambiente criaram uma comissão para estudar as mudanças climáticas.
+I've been invited to a birthday party. - Fui convidado para uma festa de
+aniversário.
+Party
+I'm going to join the liberal party. - Vou me associar ao partido liberal.
+(n)
+The contract needs to be signed by the two parties. - O contrato deve
+ser assinado pelas duas partes.
+She drew a picture of a tree. - Ela fez um desenho de uma árvore.
+Visitors are not allowed to take any pictures in the factory. - Visitantes
+Picture
+não têm permissão para tirar fotografias na fábrica.
+(n)
+I need steel nails to hang the pictures on the wall. - Preciso de pregos
+de aço para pendurar os quadros na parede.
+Water pipes today are made of plastic. - Canos d'água hoje em dia são
+feitos de plástico.
+Pipe
+(n)
+There are many ways to smoke a pipe. - Existem muitas maneiras de se
+fumar cachimbo.
+60
+===== PÁGINA 62 =====
+Plants absorb water and inorganic substances through their roots. - As
+plantas absorvem água e substâncias inorgânicas através de suas
+raízes.
+Plant
+(n)
+Toyota is building a giant car plant. - A Toyota está construindo uma
+fábrica gigantesca.
+She likes to play the piano. - Ela gosta de tocar piano.
+Play
+The children are playing in the garden. - As crianças estão brincando
+(v)
+no jardim.
+Race is not a good way to describe human variation. - Raça não é um
+bom critério para analisar diferenças entre seres humanos.
+Race
+(n)
+Brazilians like to watch car races on TV. - Os brasileiros gostam de
+assistira a corridas de carro pela TV.
+I'm exhausted; I need a rest. - Estou esgotado; preciso de um
+descanso.
+Rest
+(n)
+What are you going to do for the rest of your life? - O que você pretende
+fazer durante o resto de sua vida?
+Room Is there room for another social network? - Haverá espaço para outra
+(n) rede social?
+61
+===== PÁGINA 63 =====
+The Housing Office helps students to find a room to rent. - O Housing
+Office ajuda os estudantes a encontrar quarto para alugar.
+The magnitude of earthquakes is measured on the Richter scale. - A
+magnitude dos terremotos é medida pela escala Richter.
+A scale is an instrument for measuring the weight of an object. - A
+Scale
+balança é um instrumento para medir o peso de um objeto.
+(n)
+Many species of fishes lack scales. - Peixes de muitas espécies não
+possuem escamas.
+There are signs of discontent in the military. - Há sinais de
+descontentamento entre os militares.
+Sign
+(n)
+The zodiac is divided in twelve signs. - O zodíaco é dividido em doze
+signos.
+Today's speaker is a famous politician. - O palestrante de hoje é um
+político famoso.
+Speaker
+He's a native speaker of English. - Ele é falante nativo de inglês.
+(n)
+I've got new speakers for my stereo. - Comprei alto-falantes novos
+para meu aparelho de som.
+Spring in the southern hemisphere is from September to November. - A
+primavera no hemisfério sul vai de setembro a novembro.
+Spring
+(n)
+There are many hot springs in Japan. - Há muitas fontes de águas
+termais no Japão.
+62
+===== PÁGINA 64 =====
+The first clocks in the 15th century were driven by springs. - Os
+primeiros relógios, no século 15, funcionavam a mola.
+I prefer straight whiskey. - Prefiro uísque puro.
+Straight Go straight ahead. - Vai em frente, sempre reto.
+(adj)
+He was the only straight in that gay party. - Ele era o único
+heterossexual naquela festa gay.
+There is plenty of food on the table. - Tem bastante comida na mesa.
+Table
+Table I shows the total CO2 emissions per country. - A tabela I mostra o
+(n)
+total de emissões de CO2 por país.
+A thin layer of paint. - Uma camada fina de tinta.
+Thin
+He's very thin. He weighs less than 55 kilos. - Ele é muito magro. Pesa
+(adj)
+menos de 55 kilos.
+I don't like to wear a tie in summer. - Não gosto de usar gravata no
+verão.
+Tie (n)
+The game ended in a tie. - O jogo terminou num empate.
+Roof tiles in Brazil are normally made of clay. - No Brasil, telhas são
+normalmente feitas de barro.
+Tile (n)
+The only disadvantage of ceramic floor tiles is the cold feel. - A única
+desvantagem de lajotas de cerâmica é a sensação de frio.
+63
+===== PÁGINA 65 =====
+They have a nice selection of decorated wall tiles. - Eles possuem uma
+bela coleção de azulejos decorativos.
+It takes a long time to learn a foreign language. - Leva tempo para se
+Time
+aprender uma língua estrangeira.
+(n)
+I traveled abroad many times. - Viajei ao exterior muitas vezes.
+I love French toast for breakfast. - Adoro torrada francesa no café-da-
+manhã.
+Toast
+(n)
+He proposed a toast in honor of his grandfather. - Ele propôs um brinde
+em homenagem a seu avô.
+Put your suitcase in the trunk of the car. – Coloca a tua mala no porta-malas.
+The trunk of a tree supports all its weight. - O tronco de uma árvore suporta
+Trunk
+todo seu peso.
+(n)
+An elephant's trunk is both an upper lip and a nose. - A tromba de um
+elefante funciona como lábio superior e nariz.
+Would you like to try the cake I made? - Você quer experimentar a torta
+que eu fiz?
+I'm trying to fix my computer because it's not running properly. - Estou
+Try (v) tentando arrumar meu computador porque ele não está funcionando
+bem.
+He was arrested and tried on murder charges. - Ele foi preso e julgado
+por crime de homicídio.
+64
+===== PÁGINA 66 =====
+Hang the picture on this wall. - Pendure o quadro nesta parede.
+Wall
+(n) They are going to build a brick wall around the garden. - Eles vão
+construir um muro de tijolos ao redor do jardim.
+12.1 Exercises
+A) Assinale o significado correto das palavras em destaque nas sentenças:
+1) I need to cancel your documents.
+( ) cancelar ( ) carimbar
+2) She is the principal of the school.
+( ) diretora ( ) principal
+3) His mark was terrible.
+( ) marca ( ) nota
+4) The operator (a) gave me the wrong number of the plant (b).
+a- ( ) operador ( ) telefonista
+b- ( ) planta ( ) fábrica
+5) We are lost. We need a compass now.
+( ) bússola ( ) compasso
+6) He is the most famous bachelor of the party.
+( ) bacharel ( ) solteirão
+7) Do you know the capital (a) of China (b)?
+a- ( ) capital ( ) principal
+b- ( ) porcelana ( ) China
+8) Brasilia is the capital of Brazil.
+( ) capital ( ) maiúscula
+9) I use capital letter to write my name.
+( ) capital ( ) maiúscula
+65
+===== PÁGINA 67 =====
+10) I appreciate Chinese china.
+( ) porcelana ( ) China
+11) John collects caps.
+( ) coleciona ( ) cobrou
+B) Dê os respectivos significados das palavras repetidas em cada segmento:
+1) a) Mike is not married. He is a bachelor.
+b) He finished the college last year. Now, he is a bachelor in Biology.
+2) We have a directory in order to look for the telephone numbers of the students.
+This directory is in the directory of the school.
+3) The character of this film has a bad character.
+4) You have to write the names of the capitals with capital letters.
+13 FORMAÇÃO DE PALAVRAS
+Para interpretar o significado da palavra através da sua análise deve-se
+decompor a palavra em pequenas partes, tais como: raiz, prefixo e sufixo. O
+conhecimento do processo de formação das palavras e o significado dos afixos
+poderão ajudá-lo a descobrir o significado de muitos vocábulos sem precisar recorrer
+ao dicionário.
+Prefixo é o elemento que vem antes da raiz e altera o significado da palavra.
+Sufixo é o que vem depois da raiz e geralmente faz com que a palavra mude
+de classe gramatical.
+13.1 Prefixos
+IN-, IM-, UN-, IR-, IL-, A-, NON - (são prefixos que expressam negação: não, oposto
+Exemplos. inactive, impossible, unusual, irrelevant, illegal, amoral, non-smoker.
+MIS-(expressa incorreção, erro) ex: miscalculate.
+DIS-(expressa negação) ex: desconecta
+66
+===== PÁGINA 68 =====
+13.1.1 Prefixos que expressam tamanho ou grau
+SUPER-(acima, mais do que) Exemplo: Superman
+OUT-(fazer alguma coisa mais rápida, etc. do que) Exemplo. outrun.
+SUR-(sobre e acima) Exemplo: surtax
+SUB-(menos, mais baixo do que) Exemplo: subhuman.
+OVER- (demais) Exemplo: overeat
+UNDER- (de menos) Exemplo. underprivileged
+HYPER-(extremamente) Exemplo: hypercritical
+ULTRA - (extremamente e além de) Exemplo. ultra-violete
+MINI - (pouco) Exemplo: miniskirt
+13.1.2 Prefixos locativos
+SUPER - (sobre) Exemplo: superstructure
+SUB - (abaixo, em grau inferior) Exemplo. subconscious.
+INTER-(entre) Exemplo: international
+TRANS-(através de, de um lugar para outro) Exemplo. transplant.
+13.1.3 Prefixos de tempo e ordem
+FORE-(antes) Exemplo: foretell
+PRE-(antes) Exemplo: pre-marital
+POST-(depois) Exemplo: post-classical
+EX-(anterior) Exemplo: ex-husband
+RE- (novamente, de volta) Exemplo: re-evaluate, review
+13.1.4 Outros prefixos
+AUTO-(próprio) Exemplo: autobiography
+NEO-(novo) Exemplo: Neo-Gothic
+PAN- (todo, universal) Exemplo : pan-African
+67
+===== PÁGINA 69 =====
+PROTO-(primeiro, original) Exemplo: prototype.
+SEMI-(metade) Exemplo: semicircle
+VICE-(adjunto) Exemplo: vice-presidente.
+13.2 Sufixos
+13.2.1 Sufixos que formam substantivos
+-ER, -OR (aquele que faz a ação) Exemplo.: driver, instructor
+-ANT, -ENT (agente) Exemplo. consultant, resident
+-ATION, -TION, -ION, -MENT (estado, ação) Exemplo. creation, advisement,
+location,
+-ING (atividade, resultado de uma atividade). Observe que a terminação ING pode
+indicar a forma do gerúndio em inglês ou pode formar verbos substantivados que
+funcionam como adjetivo. Exemplo.: John is working now.
+-NESS, -ITY (estado, qualidade) Exemplo.: happiness, popularity
+-SHIP (status, condição) Exemplo.: friendship, dictatorship
+-HOOD (status) Exemplo.: boyhood
+-IST (ocupação) Exemplo.: violinist
+-ISM (atitude, movimento político) Exemplo: idealism, comunism
+13.2.2 Sufixos que formam verbos
+-IFY, -IZE (-ISE), -EN: Exemplo.: simplify, realize, darken.
+-ED (formam o passado regular): Exemplo.: prepared
+13.2.3 Sufixos que formam advérbios
+-LY (equivale a -MENTE em Português). Exemplo.: loudly, quickly
+-WARD(S) (movimento, direção). Exemplo.: backward(s), upward(s).
+13.2.4 Sufixos que formam adjetivos
+-ABLE, -IBLE (capaz de, com característica de). Ex.: comfortable, responsible.
+68
+===== PÁGINA 70 =====
+-ISH (pertencente a, parecido com) Exemplo.: spanish.
+-LESS (sem, com falta de). Exemplo.: useless.
+-OUS [-EOUS, -IOUS] (caracterizado por). Exemplo.: virtuous, courteous,
+vivacious.
+-IC' AL [-IAL, -ICAL] (relativo a) Exemplo.: heroic, criminal, editorial, musical.
+-IVE [-ATIVE, -ITIVE] (exprimem gradação ou não gradação). Exemplo.: attractive
+affirmative, sensitive, creative.
+13.3 Important hint about prefixes and sufixes
+Um recurso bastante útil para a abordagem de textos em inglês é o dicionário
+bilíngue. Contudo, ao procurar uma palavra no dicionário, há algo que você deve ter
+sempre em mente. Como nós vimos, muitas palavras são formadas por prefixos.
+Portanto, se você procurar uma palavra como hopelessness, você não deverá
+encontrá-la, mas encontrará hope, e, como você já conhece os sufixos –less e –
+ness, adivinhará rapidamente o significado de hopelessness.
+13.4 Exercises
+1. Complete the chart with the correct noun. Underline words will help you.
+1. He takes photographs.
+2. He plays guitar.
+3. It washes dishes.
+4. The state of being able to do something.
+5. The relationship you have with your
+friend.
+6. He designes roads, bridges and machines.
+7. He writes a newspaper.
+8. He/She acts in films and plays.
+9. The thing we make when we build.
+10. The quality of being important.
+11. The period when you are a child.
+69
+===== PÁGINA 71 =====
+12. The feeling of being excited.
+13. The state of being happy.
+14. Knowledge you get at a school or college.
+15. The act of dividing something.
+14 FUTURE WITH “WILL” AND WITH “GOING TO
+Em inglês, não há tempo verbal futuro. Para expressar um evento futuro ou
+uma previsão, utiliza-se o verbo modal will, a forma verbal be going to, o present
+progressive e o simple present. Contudo, em textos teóricos e acadêmicos de
+Turismo, a forma mais comum é will, por ser mais formal.
+OBSERVE OS EXEMPLOS ABAIXO
+Capital investment, both public and private sector driven, is the best indicator
+o future Travel & tourism growth. Over the next ten years, WEFA expects that Travel
+& Tourism capital investment will grow 68.4% in real terms worldwide. (WTTC,
+1995, p.14)
+Space tourism is an idea whose time has come. It’s going to start soon, and
+it’s going to grow rapidly. (WINRIGHT, www.spacefuture.com)
+Exercise
+Complete the decisions below with I’ll and a suitable verb.
+Example: The train is late. I think ______ a taxi.
+The train is late. I think I’ll take a taxi.
+1. Phew! It’s hot in here. I think ___________________ the window.
+2. Can you confirm by fax? Yes, ________________ that immediately.
+3. The telephone is ringing! __________________ it!
+Will e going to são usados para previsões mas, veja estas diferenças:
+Quando acrescentamos uma condição (if...) nós usamos will.
+70
+===== PÁGINA 72 =====
+Exemplo: If you protect your files with a password, you won’t have problems
+with a unauthorized access.
+Quando falamos sobre coisas as quais já foram decididas, usamos going to.
+Exemplo.: We are going to replace these computers in May.
+15 ORGANIZING THE IDEAS IN ENGLISH
+Subject + Verb + Objects and/or Other Complements
+A estrutura das frases em inglês é muita mais fixa do que no português.
+Inversões e omissões de sujeito são permitidas no português, inclusive enriquecem
+a linguagem. Em inglês, a ordem das palavras é, praticamente, fixa. Pouquíssimas
+inversões são permitidas e o sujeito deve estar sempre presente, ocupando seu
+lugar na frase. Quando ele não existir, o It ou o there (que não é o lá, apesar de ser
+escrito da mesma forma) preenchem o espaço do mesmo.
+Ao ler em inglês, deve-se ter em mente que:
+Todas as frases têm um verbo
+O sujeito em inglês é explicito e formado por substantivos, pronomes ou
+estruturas nominais (um conjunto formado de substantivo + palavras que possam
+modificá-lo).
+Normalmente as frases têm objetos (diretos/indiretos) e/ou outros
+complementos como adjuntos adverbiais de tempo, lugar e outros.
+Da mesma forma que o sujeito, tanto os adjuntos adverbiais quanto os objetos
+são formados por substantivos, pronomes ou estruturas nominais.
+15.1 Exercises
+1. Marque o sujeito, verbo, objetos e complementos das orações que se seguem.
+a. This is not a physics textbook.
+71
+===== PÁGINA 73 =====
+c. This book demonstrates the relevance of basic scientific concepts in a real-
+world context.
+d. It encourages the study of physics.
+e. The traditional order of presentation has been reversed in this book in the
+hope of increasing motivation.
+e. It first shows the applications of physics principles in familiar everyday things, such
+as television, transport, telecommunications, domestic gadgets and health.
+16 ADJECTIVES – COMPARATIVES & SUPERLATIVES
+16.1 Comparativo
+Igualdade: as ...... as (tanto ........ quanto)
+Exemplo.: Vera Fischer is as beautiful as Yoná Magalhães.
+Vera Fischer is as tall as Sharon Stone.
+Obs.: Se a frase for negativa, usaremos “so”
+Exemplo.: Vera Fischer isn’t so beautiful as Carolina Dickman.
+Inferioridade: less …… than (menos …… que)
+Exemplo.: Vera Fisher is less beautiful than Sharon Stone.
+Carolina Dickman is less tall than Vera Fischer.
+Superioridade: adjetivos longos – more ……. than (mais ...... que)
+Exemplo.: Vera Fischer is more beautiful than Renata Sorah.
+Superioridade: adjetivos curtos – acrescenta er ao adjetivo (er ….. than)
+Exemplo.: Vera Fischer is taller than Carolina Dickman.
+16.2 Superlativo
+Adjetivos longos – the most….. (o mais…)
+Exemplo.: Vera Fischer is the most beautiful actress in our TV.
+72
+===== PÁGINA 74 =====
+Adjetivos longos – acrescenta est ao adjetivo ( o mais….)
+Exemplo.: Vera Fischer is the prettiest actress in our TV.
+16.3 Regras Ortográficas
+Adjetivo monossílabo, formado por cvc (consoante-vogal-consoante), dobra a última
+consoante ao acrescentar er ou est.
+Exemplo.: big – Shopping Amazonas is bigger than São José shopping
+Exemplo.: hot – Manaus is the hottest city that I know.
+Adjetivos terminados em “Y” precedido de consoante, tira o y e acrescenta ier para o
+comparativo de igualdade ou iest para o superlativo.
+Exemplo.: pretty – Julia Robert is prettier than Sharon Stone.
+Exemplo.: dry - Goiania is the driest city that I know.
+Obs.: Se o adjetivo terminar em “Y”, mas for precedido de vogal, segue a regra
+geral.
+16.4.1 Exceções
+Alguns adjetivos e advérbios têm, no grau de superioridade e superlativos, formas
+irregulares.
+Adjetivo ou Advérbio Comparativo Superlativo
+Good (bom, boa) Better than The best
+Well (bem)
+Bad (ruim) Worse than The worst
+Little (pouco) Less than The least
+16.5 Let’s practice
+FLOWCHARTING
+73
+===== PÁGINA 75 =====
+Flowcharts are recognized as one of the most important ways to effectively
+communicate ideas between people who may differ in knowledge, education and
+position.
+Instead of trying to use outdated notes and memorandums, a flowchart shows
+a worker, in brilliant simplicity, how to perform a particular process that an engineer
+or owner has designed.
+Flowcharts help the office manager describe a filing system to a clerk. They let
+a chemical engineer teach a complicated testing process to a lab technician; they
+enable an auditor to uncover weaknesses in the security of a client's assets; they
+make it possible for a businessman to explain his company structure to the bank
+representative when applying for financing; they allow a department head to prove
+his need for additional employees for responding to customer service calls; and they
+give supervisors a professional tool that helps them identify where bottlenecks are in
+their operation and how the process can be improved.
+In just a few blocks of information, you can conclusively communicate a
+general overview of your problems - then go on to a more detailed chart of specific
+solutions in each particular area. Once a flowchart is completed for a process, it is
+then used for training, troubleshooting, testing, and inspecting that process. You
+should always train the people to any new changes to a process, and, of course, you
+should train new people to your processes ... and the best training aid in the world is
+a flowchart!
+Flowcharts are being used today in practically every nation of the world they
+visually clarify everything from personnel structure to telephone wiring from
+inspection processes to genealogy charts.
+16.5.1 Exercises
+1. Write yes or no.
+a. Nowadays practically every nation of the world use flowcharts. ( )
+b. A flowchart is the worst training aid in the world. ( )
+c. Once a flowchart is completed for a process, it is not possible to use it anymore.
+( )
+d. Flowcharts give supervisors a toll that helps them identify how the process can be
+improved. ( )
+74
+===== PÁGINA 76 =====
+e. Flowcharts communicate ideas between people who are similar in education,
+position and knowledge. ( )
+2. Complete the sentences.
+a. Flowcharts helps the manager ____________________________
+b. Flowcharts let an engineer _______________________________
+c. Flowcharts enable an auditor _____________________________
+d. Flowcharts allow a department head. _______________________
+17 ANOMALOUS VERBS
+17.1 Exercise
+1. Complete the following sentences.
+a. A synonym for to be able to is ____________________________
+b. No sentido de possibility a synonym for may is _______________
+c. Os dois verbos que indicam obrigação em inglês são __________
+d. A synonym for must is __________________________________
+75
+===== PÁGINA 77 =====
+18 THERE TO BE
+19 SENTENÇAS CONDICIONAIS (I)
+A sentença condicional do tipo mais comum é usada para indicar o que
+acontecerá se uma certa condição se concretizar. Ela é composta de:
+19.1 If + Simple Present …. Will + verbo principal
+If you do that again, I will kill you.
+Outra sentença condicional comum é para indicar, não o resultado da
+condição, mas sim uma ordem ou um pedido. Nesse caso, usa-se o verbo no
+imperativo, em lugar de will + verbo principal:
+If you go to the beach, (please) take your beach umbrella.
+19.1.2 Exercise
+l. Replace the gaps by will + verbs in parentheses:
+If you say that again, I _________________ you. (to hit)
+If the crocodile tastes you, you _________________. (to die)
+If you go to bed soon after eating, your stomach _________________excess acid.
+(to produce)
+If you spend a long time out in the sun, your skin _____________ its elasticity. (to
+lose)
+76
+===== PÁGINA 78 =====
+Now use the imperative of the verbs in parentheses:
+1. If you want to get a nice tan, ________________ a good suntan oil. (to buy)
+If you want to lose weight, _________________ it little by little. (to do)
+Now replace the gaps in the if clauses by the Simple Present of the verbs
+in parentheses:
+If you ______________ your physical activities, you will lose weight. (to increase)
+If you ______________ at the sky, you will see the sun. (to look)
+If he _______________ on that table, he will break it. (to walk)
+If she ____________ all that wine, she will get drunk. (to drink)
+19.2 Sentenças Condicionais II
+A sentença condicional do segundo tipo é usada para indicar o que aconteceria se
+uma certa condição se concretizasse. Ela é composta de:
+If + Simple Past ... would + verbo principal
+If you did that again, I would kill you.
+If I commanded you to throw yourself into the water, you would obey me.
+Se o verbo da oração condicional for to be, usa-se were para todas as pessoas
+(mesmo I / he / she/ it), em lugar de was.
+If we were shipwrecked together, which would you save?
+If I were a king, you would be my queen.
+19.2.1 Exercises
+1. Replace the gaps in the following sentences by would + verbs in
+parentheses:
+1. If I were you, I _____________ a beach umbrella. (to buy)
+2. If I had enough money, I _____________ a trip down the Amazon river. (to take)
+If I saved only Madame Recamier, the other lady _____________ (to die)
+If she knew everything, she _____________ able to swim. (to be
+77
+===== PÁGINA 79 =====
+If Utillo said that again, Modigliani ____________ him. (to hit)
+Now replace the gaps in the if clause by the Simple Past of the verbs in
+parentheses.
+If she _____________ a better diet, she would lose weight, (to start)
+If she _____________ that substance, we would die. That’s poison. (to take)
+If I _______________ French, I would read about the Sun King. (to know)
+If they _______________ nature, they would not destroy our forests. (to love)
+2. Replace the gaps by the correct forms of the verbs in parentheses
+(present/future)
+If you _____________ that again, I _________________ you (to say) (to kill)
+If they _____________ London, they _____________ to 221lB Baker Street. (to visit)
+(to go)
+If you _____________ a taxi, you _______________ there soon. (to take) (to get)
+If she _____________ English well, she __________ Tennyson’s poems. (to know)
+(to understand)
+If I ______________ that famous painter, I ____________him. (to see) (to recognize)
+3. Replace the gaps by the correct forms of the verbs in parentheses
+(Past/Continuous)
+If I ______________ trouble with my homework, I _______________ for the
+teacher’s help. (to have) (to ask)
+If Holmes _____________ here now, he _______________ a quick solution to the
+mystery. (to be) (to find)
+If they ______________ me that question again, I _______________ my back and
+go away. (to ask) (to turn)
+If he ______________ only one of the ladies, the other one _____________. (to
+save) (to die)
+If I _______________ from that illness, I ___________ a doctor immediately. (to
+suffer) (to see)
+78
+===== PÁGINA 80 =====
+MATCH THE TWO COLUMNS TO MAKE CORRECT SENTENCES.
+1. If you say that again, ( ) she would be very angry.
+2. If we were shipwrecked, ( ) it will explode.
+3. If you went to London, ( ) I would try to save you.
+4. If someone robbed her, ( ) I’ll hit you.
+5. If you touch that bom, ( ) it will explode.
+79
+===== PÁGINA 81 =====
+MENSAGEM FINAL
+Chegamos ao final desta jornada através da nossa apostila de Inglês Instrumental.
+Esperamos que cada página tenha sido uma fonte de aprendizado valiosa,
+capacitando você com habilidades essenciais para navegar através de textos em
+inglês com confiança e competência.
+Lembre-se de que o conhecimento adquirido aqui não é apenas um conjunto de
+informações, mas sim uma ferramenta poderosa que você pode aplicar em diversas
+áreas da sua vida acadêmica e profissional. Continue praticando, desafiando-se e
+explorando novos horizontes linguísticos.
+À medida que você avança, encorajamos você a nunca subestimar o seu potencial.
+O domínio do Inglês Instrumental é uma conquista que o coloca em um patamar
+privilegiado, permitindo-lhe acessar um mundo de conhecimento e oportunidades
+que transcendem fronteiras.
+Por fim, agradecemos por confiar em nós como seu guia nessa jornada. Este é
+apenas o começo de uma emocionante aventura pelo mundo da língua inglesa.
+Continue buscando o conhecimento e alcançando novos patamares de excelência.
+Atenciosamente,
+80
+===== PÁGINA 82 =====
+REFERÊNCIAS
+LINS, Luis Márcio Araújo. Inglês instrumental: estratégias de leitura e compreensão
+de texto. Olinda: Livro Rápido, 2010.
+LONGMAN, Pearson. Gramática escolar da língua inglesa: gramática de
+referência com exercícios e resposta. São Paulo: 2004.
+MURPHY, Raymond. Essential Grammar in Use with Answers and Interactive
+eBook: A Self-Study Reference and Practice Book for Elementary Learners of
+English. Great Britain: Cambridge University Press, 2000.
+ROBBINS, Liz. For Her Players, Dawn Staley Is a Basketball Coach and Much More
+Revista n.y. times. New York, March 8, 2024, Disponivel em:
+https://www.nytimes.com/2024/03/06/sports/dawn-staley-south-carolina-
+basketball.html. Acesso em: 28 fev. 2024.
+RUNDELL, Michael (ed.). Macmillan English Dictionary: For advanced learners. 2.
+ed. Oxford: Macmillan, 2007.
+SANTOS, Denise. Como ler melhor em Inglês. São Paulo: Disal Editora. 2011.
+SANTOS, Denise. Ensino de língua inglesa: foco em estratégias. Barueri, SP:
+Disal, 2012. 343 p.
+SUMMER, Della. Longman Dictionary of Contemporary English. New ed. Harlow:
+Longman, 2003. CD ROOM.
+TERRELL, Ellen, World’s First Coca-Cola was Served. Business Librarian, Science
+& Business Reading Room. 2023. Disponível em: https://guides.loc.gov/this-month-
+i,n-business-history/may/first-coca-cola-served.. Acesso em: 28 fev. 2024
+TORRES, Nelson. Gramática prática da língua inglesa: o inglês descomplicado.
+10. ed. São Paulo: Saraiva, 2007.
+VIEIRA, Else Ribeiro; DIAS, Renilde. Reading Critically in English. 3. ed. Belo
+Horizonte: UFMG, 2002.
+81
+===== PÁGINA 83 =====
+82

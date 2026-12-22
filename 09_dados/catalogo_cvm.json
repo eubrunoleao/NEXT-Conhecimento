@@ -1,0 +1,181 @@
+{
+  "versao": "1.0.0",
+  "descricao": "Catálogo de concursos - Comissão de Valores Mobiliários (CVM)",
+  "criado_em": "2026-12-22",
+  "atualizado_em": "2026-12-22",
+  "concursos": [
+    {
+      "concurso_id": "conc_cvm_2024",
+      "nome": "Concurso Público CVM 2024 - Inspetor e Analista",
+      "orgao": "Comissão de Valores Mobiliários (CVM)",
+      "ano_edital": 2024,
+      "banca_organizadora": "FGV (Fundação Getulio Vargas)",
+      "escolaridade": "Nível Superior",
+      "remuneracao_prevista": "R$ 20.924,80 (Anexo XIV da Lei nº 11.890/2008)",
+      "total_vagas": 60,
+      "etapas": [
+        "Prova Objetiva (eliminatório e classificatório)",
+        "Prova Discursiva (eliminatório e classificatório)"
+      ],
+      "possui_prova_discursiva": true,
+      "possui_redacao": false,
+      "possui_avaliacao_titulos": false,
+      "criterios_aprovacao_prova_objetiva": [
+        "16 acertos em Conhecimentos Básicos",
+        "28 acertos em Conhecimentos Específicos",
+        "Não obter nota zero em Estrutura do Mercado de Valores Mobiliários (MVM)"
+      ],
+      "conteudo_programatico_completo": "Anexo I do Edital Nº 1/2024 CVM",
+      "url_edital_oficial": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1-2024-abertura-concurso-cvm-retificado-07.03.pdf",
+      "url_inscricao": "https://conhecimento.fgv.br/concursos/cvm24",
+      "data_publicacao_edital": "2024-01-11",
+      "periodo_inscricao": "30/01/2024 a 06/03/2024",
+      "fonte_id": "fonte_cvm_edital_2024",
+      "data_consulta": "2026-12-22",
+      "data_atualizacao": "2026-12-22",
+      "status": "Concurso realizado, homologado, vagas nomeadas",
+      "cargos": [
+        {
+          "cargo_id": "cargo_cvm_2024_inspetor",
+          "concurso_id": "conc_cvm_2024",
+          "nome": "Inspetor CVM",
+          "area_atuacao": "Mercado de Capitais, Contabilidade e Auditoria, Gestão",
+          "vagas": 20,
+          "remuneracao_inicial": "R$ 20.924,80",
+          "requisito_escolaridade": "Nível Superior",
+          "fonte_id": "fonte_cvm_edital_2024",
+          "data_consulta": "2026-12-22",
+          "data_atualizacao": "2026-12-22",
+          "especialidades": [
+            "Perfil 1 - Mercado de Capitais (São Paulo) - 7 vagas",
+            "Perfil 2 - Mercado de Capitais (Rio de Janeiro) - 6 vagas",
+            "Perfil 3 - Contabilidade e Auditoria (Rio de Janeiro) - 7 vagas",
+            "Perfil 4 - Mercado de Capitais (Rio de Janeiro) - 15 vagas",
+            "Perfil 5 - Gestão (Rio de Janeiro) - 7 vagas"
+          ]
+        },
+        {
+          "cargo_id": "cargo_cvm_2024_analista",
+          "concurso_id": "conc_cvm_2024",
+          "nome": "Analista CVM",
+          "area_atuacao": "Contabilidade Pública, Ciência de Dados, TI",
+          "vagas": 40,
+          "remuneracao_inicial": "R$ 20.924,80",
+          "requisito_escolaridade": "Nível Superior",
+          "fonte_id": "fonte_cvm_edital_2024",
+          "data_consulta": "2026-12-22",
+          "data_atualizacao": "2026-12-22",
+          "especialidades": [
+            "Perfil 6 - Contabilidade Pública (Rio de Janeiro) - 1 vaga",
+            "Perfil 7 - Ciência de Dados (Rio de Janeiro) - 7 vagas",
+            "Perfil 8 - TI / Sistemas e Desenvolvimento (Rio de Janeiro) - 5 vagas",
+            "Perfil 9 - TI / Infraestrutura e Segurança (Rio de Janeiro) - 5 vagas"
+          ]
+        }
+      ],
+      "prova_objetiva": {
+        "total_questoes": 110,
+        "conhecimentos_basicos": { "quantidade": 40, "peso": 1 },
+        "conhecimentos_especificos": { "quantidade": 70, "peso": 1 },
+        "total_pontos": 110,
+        "tipo": "Múltipla escolha, 5 alternativas, 1 correta",
+        "consulta_permitida": false
+      },
+      "prova_discursiva": {
+        "quantidade_questoes": 2,
+        "pontos_cada": 20,
+        "total_pontos": 40,
+        "linhas_maximo": 30,
+        "observacao": "Perfil 3 tem 3 questões (20+10+10), sendo a 3ª em inglês"
+      },
+      "disciplinas_conhecimentos_basicos": {
+        "Língua Portuguesa": 10,
+        "Estrutura do Mercado de Valores Mobiliários (MVM)": 10,
+        "Fundamentos de Direito": 10,
+        "Fluência em Dados": 5,
+        "Raciocínio-Lógico": 5
+      },
+      "disciplinas_mercado_capitais_perfis_1_2_4": {
+        "Funcionamento do MVM": 20,
+        "Economia e Finanças": 15,
+        "Contabilidade": 15,
+        "Auditoria": 10,
+        "Estatística": 10
+      },
+      "disciplinas_inspetor_contabilidade_perfil_3": {
+        "Contabilidade": 20,
+        "Funcionamento do MVM": 20,
+        "Auditoria": 15,
+        "Economia e Finanças": 10,
+        "Sustentabilidade": 5
+      },
+      "disciplinas_analista_gestao_perfil_5": {
+        "Administração e Gestão Pública": 30,
+        "Direito Administrativo": 15,
+        "Administração Financeira e Orçamentária": 15,
+        "Auditoria Governamental": 10
+      },
+      "disciplinas_analista_contabilidade_publica_perfil_6": {
+        "Contabilidade voltada para o setor público": 30,
+        "Administração Financeira e Orçamentária": 20,
+        "Auditoria Governamental": 10,
+        "Direito Administrativo": 10
+      },
+      "disciplinas_analista_ciencia_dados_perfil_7": {
+        "Ciência de Dados": 25,
+        "Linguagens e Banco de Dados": 20,
+        "Matemática e Estatística": 15,
+        "Gestão de Projetos": 10
+      },
+      "disciplinas_analista_ti_sistemas_perfil_8": {
+        "Engenharia de Software e Desenvolvimento de Sistemas": 40,
+        "Arquitetura de Computadores, Sistemas Operacionais e Redes": 20,
+        "Projetos e Governança TI": 10
+      },
+      "disciplinas_analista_ti_infraestrutura_perfil_9": {
+        "Segurança da Informação": 15,
+        "Serviços de computação em nuvem": 15,
+        "Infraestrutura de servidores": 10,
+        "Infraestrutura de redes": 10,
+        "Banco de Dados": 10,
+        "Projetos e Governança TI": 10
+      },
+      "fontes": [
+        {
+          "fonte_id": "fonte_cvm_edital_2024",
+          "nivel": 1,
+          "tipo": "edital",
+          "titulo": "Edital Nº 1/2024 CVM - Concurso Público para provimento de cargos de Inspetor e Analista da CVM",
+          "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1-2024-abertura-concurso-cvm-retificado-07.03.pdf",
+          "orgao_ou_autor": "Comissão de Valores Mobiliários (CVM) / FGV",
+          "data_publicacao": "2024-01-11",
+          "data_consulta": "2026-12-22",
+          "data_atualizacao": "2026-12-22",
+          "observacoes": "Edital retificado em 07/03/2024. 39 páginas. Conteúdo programático completo extraído."
+        },
+        {
+          "fonte_id": "fonte_cvm_concurso_pagina",
+          "nivel": 1,
+          "tipo": "site_oficial",
+          "titulo": "Página de Concursos Públicos da CVM",
+          "url": "https://www.gov.br/cvm/pt-br/acesso-a-informacao-cvm/servidores/concursos-publicos",
+          "orgao_ou_autor": "Comissão de Valores Mobiliários (CVM)",
+          "data_consulta": "2026-12-22",
+          "data_atualizacao": "2026-12-22",
+          "observacoes": "Página oficial com todos os documentos do concurso 2024, incluindo editais, retificações, gabaritos e resultados."
+        },
+        {
+          "fonte_id": "fonte_cvm_fgv",
+          "nivel": 1,
+          "tipo": "site_oficial",
+          "titulo": "Concurso Público CVM 2024 - FGV Conhecimento",
+          "url": "https://conhecimento.fgv.br/concursos/cvm24",
+          "orgao_ou_autor": "Fundação Getulio Vargas (FGV)",
+          "data_consulta": "2026-12-22",
+          "data_atualizacao": "2026-12-22",
+          "observacoes": "Página oficial da banca FGV com todos os arquivos do concurso CVM 2024."
+        }
+      ],
+      "observacao": "Dados extraídos do Edital Nº 1/2024 CVM, publicado em 11/01/2024, banca FGV. Fonte oficial verificada via Agent Browser."
+  ]
+}

@@ -1,0 +1,670 @@
+
+===== PÁGINA 1 =====
+Programa Avaliação
+Socioeconômica de Projetos
+Unidade 2
+Probabilidades e Técnicas de Amostragem
+Brasília - Atualizado em Outubro 2016
+===== PÁGINA 2 =====
+Fundação Escola Nacional de Administração Pública
+Presidente
+Gleisson Rubin
+Diretor de Desenvolvimento Gerencial
+Paulo Marques
+Coordenadora-Geral de Educação a Distância
+Natália Teles da Mota Teixeira
+Conteudista
+Alexandre da Costa Pereira (2013)
+Diagramação realizada no âmbito do acordo de Cooperação Técnica FUB/CDT/Laboratório Latitude e Enap.
+===== PÁGINA 3 =====
+SUMÁRIO
+OBJETIVOS DA UNIDADE .....................................................................................................4
+2.1. INTRODUÇÃO AO ESTUDO DAS PROBABILIDADES ........................................................4
+2.2. CONCEITOS FUNDAMENTAIS: EXPERIMENTOS,
+ESPAÇO AMOSTRAL E TIPOS DE EVENTOS ...........................................................................6
+2.3. PROBABILIDADE DE OCORRÊNCIA DE UM EVENTO .......................................................8
+2.4. CONSIDERAÇÕES SOBRE ANÁLISE DE RISCO NA AVALIAÇÃO DE PROJETOS .................13
+2.5. CONCEITOS FUNDAMENTAIS SOBRE AMOSTRAGEM ..................................................17
+2.6. DIMENSIONAMENTO DA AMOSTRA ...........................................................................22
+REFERÊNCIAS ....................................................................................................................24
+===== PÁGINA 4 =====
+Unidade 2
+Probabilidades e Técnicas de Amostragem
+OBJETIVOS DA UNIDADE
+Após concluir esta unidade, espera-se que você seja capaz de:
+• Reconhecer a importância do estudo das probabilidades e das técnicas de amostragem
+na avaliação de projetos.
+• Conhecer e saber aplicar os conceitos fundamentais de probabilidade e amostragem.
+• Calcular a probabilidade de ocorrência de um evento.
+• Associar o estudo da probabilidade à atividade de análise de risco em projetos.
+• Distinguir técnicas de amostragem e identificar vantagens de determinada técnica em
+relação às demais.
+2.1. INTRODUÇÃO AO ESTUDO DAS PROBABILIDADES
+Estudaremos agora a probabilidade, que é uma ferramenta usada e necessária para se fazer
+correlações entre a amostra e a população, de modo que a partir de informações da amostra se
+possam fazer afirmações sobre características da população, entendendo-se a probabilidade
+como ferramenta básica da inferência estatística.
+Interessante observar que utilizamos, no nosso cotidiano, o conceito de probabilidade em
+situações como:
+• É pouco provável que amanhã chova. O risco do projeto é elevado.
+• Provavelmente fulano não conseguirá se eleger.
+• Diminuiu a chance do paciente se recuperar.
+São fenômenos ou eventos com resultados não completamente conhecidos a priori. Mesmo
+que a chance da ocorrência seja alta, os resultados não são conhecidos antes de ocorrer mas,
+de certa forma, mantém certa regularidade, o que permite determinar a chance de ocorrência:
+a Probabilidade.
+A probabilidade é um número entre zero e um, inclusive, o que significa que, no mínimo, não
+há nenhuma hipótese do evento acontecer e, no máximo, o evento sempre ocorrerá:
+4
+===== PÁGINA 5 =====
+Normalmente representamos probabilidades através de frações, mas também podemos
+representá-las por números decimais ou por porcentagens.
+Por exemplo, em um projeto de embarcações, a estimativa da altura da onda de projeto é
+feita, geralmente, considerando-se 0,75 a probabilidade do navio encontrar ondas maiores
+que sua onda de projeto. A probabilidade acumulada é a de ocorrência de todas as alturas
+menores que a determinada.
+Neste exemplo, mediante interpolação linear, pode-se obter a altura de onda correspondente
+à probabilidade de 75%. Portanto, para a probabilidade acumulada da ocorrência
+correspondente à altura de onda de projeto, ter-se-ia o valor da altura de onda a ser utilizado
+no dimensionamento da estrutura naval em questão, como mostra a tabela a seguir:
+Tabela 1 – Dimensionamento da estrutura naval
+Figura 08- Procedimento para a determinação da altura de onda de projeto14.
+5
+===== PÁGINA 6 =====
+Fonte: Exercício contido no site <www.oceanica.ufrj.br > [consulta em 10/04/2012].
+2.2. CONCEITOS FUNDAMENTAIS: EXPERIMENTOS, ESPAÇO AMOSTRAL E TIPOS
+DE EVENTOS1
+O estudo da probabilidade resulta na necessidade de, em certas situações, prevermos a
+possibilidade de ocorrência de determinados fatos. Ao começarmos o estudo da probabilidade,
+normalmente a primeira ideia que nos vem à mente é a da sua utilização em jogos, mas
+podemos utilizá-lo em muitas outras áreas. Um bom exemplo é na área da avaliação do risco
+de projetos, bem como na utilização de métodos de análise de sensibilidade em processos
+de tomada de decisão na seleção de projetos. Para iniciarmos o estudo da probabilidade,
+vamos a seguir definir alguns conceitos importantes sobre a matéria, fazendo uso de exemplos
+clássicos para a compreensão dos fundamentos do cálculo de probabilidades.
+Experimento Aleatório
+Se lançarmos uma moeda ao chão para observarmos a face que ficou para cima, o resultado é
+imprevisível, pois tanto pode dar cara quanto coroa. Se, ao invés de uma moeda, o objeto a ser
+lançado for um dado, o resultado será mais imprevisível ainda, pois aumentamos o número de
+possibilidades de resultado. Experimentos como estes, ocorrendo nas mesmas condições ou
+em condições semelhantes, que podem apresentar resultados diferentes a cada ocorrência,
+damos o nome de experimentos aleatórios.
+Espaço Amostral
+Ao lançarmos uma moeda, não sabemos qual será a face que ficará para cima, no entanto,
+podemos afirmar com toda certeza que, ou será cara, ou será coroa, pois uma moeda só possui
+estas duas faces.
+Neste exemplo, ao conjunto {cara, coroa} damos o nome de espaço amostral, pois ele é o
+1. Conteúdo sobre noções de probabilidade adaptado do material instrucional contido no sítio <http://www.matematicadidatica.
+com.br/ProbabilidadeConceitos.aspx> [consulta em 13/04/2012].
+6
+===== PÁGINA 7 =====
+conjunto de todos os resultados possíveis de ocorrer neste experimento. Representamos um
+espaço amostral, ou espaço amostral universal como também é chamado, pela letra S.
+Figura 09- Experimento de lançar moeda, com espaço amostral S = {cara, coroa}2.
+Se, ao invés de uma moeda, o objeto a ser lançado for um dado, o espaço amostral será:
+Evento
+Quando lançamos um dado ou uma moeda, chamamos a ocorrência deste fato de evento.
+Qualquer subconjunto de um espaço amostral é um evento. Em relação ao espaço amostral
+do lançamento de um dado, veja o conjunto a seguir:
+Note que A está contido em S, sendo um subconjunto de S. O conjunto A é a representação do
+evento do lançamento de um dado, quando temos a face para cima igual a um número primo.
+Classificação de Eventos
+Podemos classificar os eventos por vários tipos. Vejamos alguns deles:
+Evento Simples: Classificamos assim os eventos que são formados por um único elemento do
+espaço amostral. Desta forma, A = {5} é a representação de um evento simples do lançamento
+de um dado cuja face para cima é divisível por 5. Nenhuma das outras possibilidades são
+divisíveis por 5.
+Evento Certo: Ao lançarmos um dado, é certo que a face que ficará para cima, terá um número
+2. Fonte: <http://revistaescola.abril.com.br> [consulta em 13/04/2012]
+7
+===== PÁGINA 8 =====
+divisor de 720. Este é um evento certo, pois 720 = 6! = 6 . 5 . 4 . 3 . 2 . 1, obviamente qualquer
+um dos números da face de um dado é um divisor de 720, pois 720 é o produto de todos eles.
+O conjunto A = {2, 3, 5, 6, 4, 1} representa um evento certo, pois ele possui todos os elementos
+do espaço amostral S = {1, 2, 3, 4, 5, 6}.
+Evento Impossível: No lançamento do conjunto de dois dados, qual é a possibilidade de a soma
+dos números contidos nas duas faces para cima, ser igual a 15? Este é um evento impossível,
+pois o valor máximo que podemos obter é igual a doze. Podemos representá-lo por A = ???,
+ou ainda por A = {?? }.
+Evento União: Seja A = {1, 3}, o evento de ocorrência da face superior no lançamento de um
+dado, ímpar e menor ou igual a 3 e B = { 3, 5 }, será o evento de ocorrência da face superior,
+ímpar e maior ou igual a 3, então teremos C = { 1, 3, 5 }, que representa o evento de ocorrência
+da face superior ímpar, que é a união dos conjuntos A e B, ou seja, . Note que o
+evento C contém todos os elementos de A e B.
+Evento Intersecção: Seja A = {2, 4}, o evento de ocorrência da face superior no lançamento de
+um dado, par e menor ou igual a 4 e B = {4, 6}, será o evento de ocorrência da face superior,
+par e maior ou igual a 4, então teremos C = {4}, que representa o evento de ocorrência da face
+superior par, que é a intersecção dos conjuntos A e B, ou seja,
+Veja que o evento C contém apenas os elementos comuns a A e B.
+Eventos Mutuamente Exclusivos: Seja A = {1, 2, 3, 6} o evento de ocorrência da face superior
+no lançamento de um dado, um número divisor de 6 e B = {5}, o evento de ocorrência da face
+superior, um divisor de 5, os eventos A e B são mutuamente exclusivos, pois , isto
+é, os eventos não possuem elementos em comum.
+Evento Complementar: Seja A = {1, 3, 5} o evento de ocorrência da face superior no lançamento
+de um dado, um número ímpar, o seu evento complementar é A = {2, 4, 6} o evento de
+ocorrência da face superior no lançamento de um dado, um número par. Os elementos de A
+são todos os elementos do espaço amostral S que não estão contidos em A, então temos que
+A = S - A e ainda que S = A + A.
+2.3. PROBABILIDADE DE OCORRÊNCIA DE UM EVENTO
+Passaremos a apresentar considerações sobre os fundamentos para o estudo da probabilidade
+de ocorrência de um determinado evento.
+O ponto central em todas as situações onde usamos probabilidade é a possibilidade de quantificar
+quão provável é determinado EVENTO. As probabilidades são utilizadas para exprimir a chance
+de ocorrência de determinado evento .
+Experimentos aleatórios, espaço, amostral e evento
+Encontramos na natureza dois tipos de fenômenos: determinísticos e aleatórios. Os fenômenos
+determinísticos são aqueles em que os resultados são sempre os mesmos, qualquer que seja o
+número de ocorrência dos mesmos.
+8
+===== PÁGINA 9 =====
+Se considerarmos o fenômeno, por exemplo, da flutuação de objeto imerso na água, sabemos
+que caso o objeto possui peso específico menor que a água, ele flutuará. Esse exemplo
+caracteriza um fenômeno determinístico. Nos fenômenos aleatórios, os resultados não serão
+previsíveis, mesmo que haja várias repetições do mesmo fenômeno.
+Podemos considerar, como experimentos aleatórios, os seguintes exemplos de fenômenos
+produzidos pelo homem:
+• lançamento de uma moeda;
+• lançamento de um dado;
+• determinação da vida útil de um componente eletrônico;
+• previsão do tempo.
+A cada experimento aleatório está associado o resultado do mesmo, que não é previsível, chamado
+de evento aleatório.
+Um conjunto “S” que consiste de todos os resultados possíveis de um experimento aleatório é
+denominado espaço amostral.
+Definição de Probabilidade
+A probabilidade de um evento A, denotada por P(A), é um número de 0 a 1 que indica a chance
+de ocorrência do evento A. Quanto mais próxima de 1 é P(A), maior é a chance de ocorrência do
+evento A, e quanto mais próxima de zero, menor é a chance de ocorrência do evento A. A um evento
+impossível, atribui-se probabilidade zero, enquanto que um evento certo tem probabilidade 1,0.
+As probabilidades podem ser expressas de diversas maneiras, inclusive decimais, frações e
+percentagens. Por exemplo, a chance de ocorrência de um determinado evento pode ser
+expressa como 20%; 2 em 10; 0,20 ou 1/5.
+Assim, sendo E é um evento, n(E) é o seu número de elementos, S é o espaço amostral não
+vazio e n(S) é a quantidade de elementos do mesmo, e assim temos que a probabilidade de E
+ocorrer é igual a:
+Recorreremos ao exemplo clássico do lançamento de um dado para a utilização da equação
+para o cálculo de probabilidades: Qual é a probabilidade de obtermos um número divisor de
+6 no lançamento de um dado?
+Como vimos acima, o espaço amostral do lançamento de um dado é:
+Como estamos interessados apenas nos resultados divisores de 6, o evento E é representado por:
+9
+===== PÁGINA 10 =====
+Então n(E) = 4 e n(S) = 6, portanto:
+Podemos também apresentar o resultado na forma de uma porcentagem, portanto, a probabilidade
+de se obter um número divisor de 6 é 2/3 ou 66,67%.
+Considerando a ótica da avaliação de projetos, admitindo que três projetos, Alfa, Beta e Gama,
+lançaram um produto no mercado, e supondo que as condições de retorno econômico para os
+três projetos são as mesmas, qual é a probabilidade da empresa Alfa de obter primeiro a meta do
+retorno socioeconômico?
+Como 3 é o número total de projetos, então o projeto Alfa tem 1 chance em 3 de obter primeiro
+o indicador econômico considerado, o que resultaria em uma probabilidade de 1/3 em obter
+primeiro o retorno.
+A probabilidade de um evento ocorrer (de o projeto Alfa obter retorno econômico primeiro),
+considerando-se um espaço amostral (Alfa, Beta e Gama), é igual à razão do número de elementos
+do evento (1, apenas Alfa) para o número de elementos do espaço amostral (3, o número de
+projetos), desde que o espaço amostral seja um conjunto equiprovável, ou seja, todos os seus
+elementos tenham a mesma possibilidade de ocorrer (as condições de êxito econômico são as
+mesmas para as três empresas). Vamos, agora, exercitar a lógica da probabilidade conforme a
+classificação dos eventos aplicáveis à situação.
+Vimos que a probabilidade da união de dois eventos pode ser calculada através da fórmula:
+No caso da intersecção dos eventos, resulta vazia, ou seja, não há elementos em comum aos dois
+eventos, pois poderíamos simplesmente utilizar:
+Vamos a um exemplo:
+Na construção de uma usina hidrelétrica, trabalham 2.000 profissionais. Destes trabalhadores, 500
+possuem mais de dez anos de experiência, 300 são pedreiros e 200 são pedreiros com mais de
+dez anos de experiência profissional. Selecionando-se um trabalhador com mais de dez anos de
+experiência, qual a probabilidade de este ser um pedreiro?
+Chamemos de A o evento que representa o ofício do pedreiro e B o evento que representa mais de
+dez anos de experiência para o profissional.
+10
+===== PÁGINA 11 =====
+Podemos calcular a probabilidade de ocorrer A, tendo ocorrido B através da fórmula:
+Segundo o enunciado
+e
+Portanto:
+Note que, no caso da probabilidade condicional, ao invés de calcularmos a probabilidade em
+função do número de elementos do espaço amostral, a calculamos em função do número de
+elementos do evento que já ocorreu. Portanto, a probabilidade de o pedreiro também possuir
+mais de dez anos de experiência profissional é de 40%.
+Probabilidade no Caso da União de Eventos
+Considere A e B como dois eventos de um espaço amostral S, finito e não vazio. Temos:
+Logo:
+11
+===== PÁGINA 12 =====
+Probabilidade no Caso de Eventos Mutuamente Exclusivos
+Considerando que , nesse caso A e B serão denominados mutuamente exclusivos.
+Observe que , pois:
+Caso da Probabilidade Condicionada
+Considere dois eventos A e B de um espaço amostral S, finito e não vazio. A probabilidade de
+B condicionada a A é dada pela probabilidade de ocorrência de B, sabendo que já ocorreu A.
+É representada por P(B/A).
+Situação da Intersecção de Eventos
+Considerando A e B como dois eventos de um espaço amostral S, finito e não vazio, temos:
+Portanto:
+Considerando A e B como eventos independentes, logo P(B/A) = P(B), P(A/B) = P(A), sendo
+assim:
+12
+===== PÁGINA 13 =====
+Para saber se os eventos A e B são independentes, podemos utilizar a definição ou calcular a
+probabilidade de .
+Representação:
+ou
+2.4. CONSIDERAÇÕES SOBRE ANÁLISE DE RISCO NA AVALIAÇÃO DE PROJETOS
+Evento de Risco
+De acordo com o PMBOK3 (2008), um evento de risco, é uma ocorrência discreta ou distinta que
+pode afetar o projeto para melhor ou pior. Quanto ao aspecto da probabilidade de ocorrência,
+a mesma pode ter valores atribuídos de forma subjetiva e de forma objetiva.
+Subjetivamente, a probabilidade é uma porcentagem indicando o grau de confiança ou a
+estimativa pessoal quanto à possibilidade de ocorrência de um evento (probabilidade subjetiva).
+Como exemplo, temos afirmações do tipo “eu acho que há 50% de chance de perda”, ou “eu
+acredito que há somente uma chance em mil de uma inundação atingir nossa fábrica”.
+Podemos, por outro lado, entender a probabilidade objetiva como sendo um número real,
+associado a um evento (E), destinado a medir sua possibilidade de ocorrência.
+Todos os projetos têm algum risco, ou não seriam projetos. Os projetos são iniciados quando
+há algum elemento de risco e a gerência busca, então, o enfoque de um plano de projeto e
+uma equipe para realizar o trabalho. Às vezes assume-se um grande risco quando não se tem
+a compreensão necessária dos elementos que podem levar ao fracasso do projeto, podendo
+até ser interpretado como um pequeno risco, que não pressiona as barreiras de custo, tempo e
+desempenho técnico.
+O risco deve ser analisado por três componentes: pelo evento, a probabilidade de ocorrência
+e o impacto do evento. Normalmente é considerado como um evento de consequências
+negativas, quanto ao custo, ao tempo e à qualidade. Por este motivo, os gerentes concentram
+suas forças em evitá-los e em como lidar com eles. Eles esquecem que, eventualmente, os
+riscos podem ter consequências positivas.
+3. Project Management Body of Knowledge
+13
+===== PÁGINA 14 =====
+Riscos Internos
+O risco interno é inerente ao projeto, controlado pelo líder que pode reduzi-lo mediante ações
+diretas, como o desenvolvimento de planos de contingência. Riscos internos constituem uma
+parte das limitações estabelecidas para o projeto por meio da criação de metas. A data de
+entrega do produto pode ser otimista, e o plano precisa refletir esta data. O planejamento terá
+por base a data de entrega e o cronograma de trabalho visará assegurar a entrega. O custo
+constitui, em geral, uma área com limitações.
+O planejamento irá direcionar o tipo e a quantidade de recursos a serem utilizados no projeto,
+mesmo quando o orçamento for menor do que o desejado. Soluções técnicas estarão em
+perigo quando o tempo de entrega for otimista, sendo, entretanto, os recursos financeiros,
+limitados.
+Dentre os riscos internos, podemos citar: custo, prazo, gerenciais, perda de potencial e fluxo
+de caixa.
+Como exemplo dos riscos internos, devemos considerar que fluxos de caixa podem sofrer
+alterações, e que estas devem ser avaliadas constantemente durante o andamento do projeto
+para que possamos classificá-las como relevantes e se irão adicionar valor à empresa.
+Riscos Externos
+O risco externo encontra-se fora do controle dos líderes de projeto, como, por exemplo, as
+interfaces do projeto, desconhecidas e cujas definições são feitas por terceiros. Os riscos
+externos do projeto podem ser influenciados pelo líder de projeto e, portanto previstos.
+No entanto, não há controle direto sobre as ocorrências de riscos, que podem receber a
+influência de acordos e contratos com terceiros.
+O grau de influência exercido pelo líder do projeto é determinado pela identificação de riscos
+externos e pela colaboração ampliada por terceiros, os quais poderiam ser outros líderes
+de projetos, gerentes funcionais, distribuidores e entidades contratantes. Dentro os riscos
+externos previsíveis, podemos citar:
+• Taxa de Câmbio: é o risco associado a operações internacionais em um mundo no
+qual o valor relativo das moedas varia. Para um grande projeto, a gestão do risco de
+câmbio é complicada pelo fato de que pode haver uma grande variedade de diferentes
+moedas envolvidas em suas inúmeras atividades. É muito provável que uma variação
+de alguma taxa beneficie algumas áreas e prejudique outras.
+• Inflação: é o risco macroeconômico da perda de renda disponível de pessoas físicas e
+jurídicas, acarretando prejuízos ao fluxo de caixa e recusa do projeto.
+• Impactos Sociais: é o risco relacionado aos possíveis efeitos sociais, econômicos,
+culturais, sobre pessoas, grupos de pessoas ou comunidades.
+• Impactos Ambientais: os riscos ambientais impactam diretamente os aumentos dos
+custos do projeto devido, principalmente, a: possíveis impactos ambientais, com a
+aplicação de multas, licenças e regulamentações, o uso de novos materiais
+desenvolvidos para não agredir o meio ambiente, risco de denegrir a imagem da
+empresa junto ao mercado devido a um possível dano ambiental, limpeza de locais
+poluídos, transporte e manuseio de materiais e o aumento do preço de recursos não
+renováveis ou ainda aumento de impostos sobre produtos poluentes.
+• Riscos Operacionais: referem-se às perdas potenciais resultantes de sistemas
+inadequados, má administração, controles defeituosos ou falha humana. Também
+14
+===== PÁGINA 15 =====
+incluem as fraudes e os riscos de modelo, onde há o perigo de imperfeição nos
+modelos de controle.
+• Riscos do Mercado: são aqueles que podem gerar resultados adversos em função de
+instabilidade em taxas de juros, taxas de câmbio, preços de ações, etc. Para
+analisarmos, devemos considerar: a existência de um mercado local ou internacional,
+as projeções de preço para os produtos, tarifas e barreiras alfandegárias, o
+acompanhamento de projetos e de produtos concorrentes, o acesso aos mercados
+em termos logísticos, comunicativos e comerciais, a obsolescência, caso haja uso de
+tecnologia de grande inovação.
+Já para os riscos externos imprevisíveis, podemos citar: medidas reguladoras, efeitos colaterais
+e desastres da natureza.
+Gerenciando os riscos do projeto com a matriz de probabilidade e impacto
+“Risco é um evento ou uma condição incerta, que se ocorrer, tem um efeito em pelo
+menos um objetivo do projeto” (PMBOK, 2008).
+Entende-se por objetivos do projeto as áreas de escopo, cronograma, custo e qualidade, que
+podem ser afetadas, como já comentado, negativamente ou positivamente, a depender da
+natureza do risco.
+Pode parecer estranho, mas são diversas as formas de um risco afetar um objetivo do projeto
+de forma positiva. Por exemplo, poderíamos citar o caso de obra em que o tempo de duração
+foi definido em 24 meses, com custo orçado em R$20 milhões. Devido à eficiência do processo
+executivo utilizado, a obra foi entregue em 18 meses, consumindo 85% dos recursos planejados.
+Portanto, o impacto foi direto nos objetivos de custo e cronograma do projeto, e o cliente
+ficou imensamente satisfeito pelos resultados alcançados. O resultado do risco em utilizar
+processos tecnológicos mais avançados foi positivo, pois menos recursos foram consumidos e
+a obra conduzirá a benefícios mais rapidamente.
+Por outro lado, os riscos negativos estão diretamente associados a impactos não desejáveis em
+algum objetivo do projeto. Por exemplo, o atraso na concessão de uma autorização ambiental
+para inícios das obras, o que acarreta umimpacto negativo direto no cronograma do projeto.
+Os riscos podem ter maior ou menor grau de impacto e probabilidade de ocorrência. Diante
+disso, torna-se necessário priorizá-los a fim de aumentar o desempenho do projeto.
+É necessário se concentrar nos riscos de alta prioridade, porém sem ignorar os riscos de menor
+grau de prioridade. Estes, por sua vez, devem compor uma lista de observação.
+Mas essa análise de impacto e probabilidade dos riscos não é bastante subjetiva? Ora, um
+risco X pode ter um impacto ALTO no projeto, enquanto que, para outra pessoa, esse mesmo
+risco é considerado apenas MODERADO.
+A fim de mitigar esse risco da subjetividade da análise, o PMBOK afirma que o estabelecimento
+de definições dos níveis de probabilidade e impacto pode reduzir a influência de parcialidade.
+Uma sugestão é a definição de uma escala de impactos para os quatro objetivos do projeto.
+Observemos a figura apresentada a seguir:
+15
+===== PÁGINA 16 =====
+Figura 03- Exemplo de condições para definição de escalas de risco em projeto.
+Fonte: Sítio https://danielettinger.com/category/gerenciamento_de_projetos/riscos/
+As definições dos níveis de probabilidade e impacto podem ser adaptadas a cada projeto de
+acordo com o ambiente organizacional. Tabelas semelhantes podem ser definidas para os
+riscos positivos do projeto.
+Diante dos riscos a que qualquer projeto encontra-se exposto, torna-se necessário encontrar
+uma ferramenta que possibilite priorizá-los de forma, no mínimo, aceitável.
+É nesse cenário que surge a matriz de probabilidade e impacto. Elas especificam as combinações
+de probabilidade e impacto que resultam em uma classificação dos riscos como de prioridade
+BAIXA, MODERADA ou ALTA, conforme poderemos observar na tabela apresentada a seguir:
+Tabela 2 - Exemplo de definição de matriz de probabilidade e impacto em projetos.
+Assim, as células em cinza escuro, com maiores valores, representam alto risco, enquanto
+que as preenchidas com cinza médio são riscos baixos. As células em tonalidade cinza claro
+representam riscos moderados. Por exemplo, um risco negativo com probabilidade de
+ocorrência estimada em 0,70 e impacto de 0,10 representa uma ameaça de valor 0,07, o que
+é considerada como MODERADA.
+16
+===== PÁGINA 17 =====
+Neste exemplo, ter-se-ia a definição de valores aceitáveis para as probabilidades, para ameaças
+e oportunidades, graduadas no eixo das abscissas conforme o seu impacto no projeto (0,05 a
+0,8), conduzindo a código de cores para as classes de riscos em função da prioridade (baixa,
+moderada ou alta) .
+Através dessa ferramenta, é possível ainda identificar áreas do projeto que sofrem mais ameaças
+ou oportunidades. Para isso, torna-se necessária a categorização dos riscos identificados no
+projeto, gerando assim uma estrutura hierárquica de riscos.
+A avaliação de probabilidade de riscos investiga a probabilidade de cada risco específico
+ocorrer. A avaliação de impacto de riscos investiga o efeito potencial sobre um objetivo do
+projeto, como tempo, custo, escopo ou qualidade, inclusive os efeitos negativos das ameaças
+e os efeitos positivos das oportunidades.
+A probabilidade e o impacto seriam avaliados para cada risco identificado. Os riscos podem
+ser avaliados em entrevistas ou reuniões com participantes selecionados por sua familiaridade
+com as categorias de risco da pauta. São incluídos os membros da equipe do projeto e, talvez,
+especialistas de fora do projeto. A opinião especializada é necessária, pois podem existir
+poucas informações sobre riscos no banco de dados de projetos passados da organização.
+Um facilitador experiente pode liderar a discussão, pois os participantes podem ter pouca
+experiência em avaliação de riscos.
+A probabilidade de cada risco e seu impacto em cada objetivo são avaliados durante a
+entrevista ou reunião. Os detalhes da explanação, inclusive as premissas que justificam os
+níveis atribuídos, também são registrados.
+As probabilidades e impactos de riscos são classificados de acordo com as definições fornecidas
+no plano de gerenciamento de riscos.
+Às vezes, os riscos com probabilidade e impacto visivelmente baixos não serão classificados,
+mas serão incluídos em uma lista de observação para monitoramento futuro.
+Para ampliar seus conhecimentos sobre gerenciamento de riscos em projetos, sugerimos
+o estudo de métodos estatísticos para análise, como o método de Monte Carlo, uma das
+ferramentas tratadas no curso “Avaliação de Riscos” do curso presencial do Programa Avaliação
+Socioeconômica de Projetos.
+2.5. CONCEITOS FUNDAMENTAIS SOBRE AMOSTRAGEM
+O processo de retirada de amostras de uma população, denominado de amostragem, é uma
+das etapas fundamentais na tomada de decisões nos diversos níveis gerenciais, tendo em vista
+que uma amostragem mal executada geralmente conduz a estatísticas pouco confiáveis, bem
+como a tomada de decisão associada a uma margem de erro importante.
+Este tópico tem por objetivo apresentar a você alguns conceitos e definições essenciais para
+conduzir convenientemente uma operação de amostragem, visando principalmente à coleta
+de dados socioeconômicos. Amostragem é o processo que procura extrair da população
+17
+===== PÁGINA 18 =====
+elementos que, através de cálculos probabilísticos, ou não, consigam prover dados inferenciais
+da população-alvo.
+Não Probabilística
+Acidental ou conveniência
+Intencional
+Quotas ou proporcional
+Tipos de Amostragem Desproporcional
+Probabilística
+Aleatória Simples
+Aleatória Estratificada
+Conglomerado
+Não Probabilística
+A escolha de um método não probabilístico, via de regra, sempre encontrará desvantagem
+frente ao método probabilístico. No entanto, em alguns casos, se faz necessária a opção por
+este método. Convém ressaltar que não há formas de se generalizar os resultados obtidos na
+amostra para o todo da população quando se opta por este método de amostragem.
+Amostragem Não Probabilística
+Quando trabalhamos com a amostragem não probabilística, não conhecemos a priori a
+probabilidade que um elemento da população tem de pertencer à amostra. Neste caso, não é
+possível calcular o erro decorrente da generalização dos resultados das análises estatísticas da
+amostra para a população de onde a amostra foi retirada. Utiliza-se geralmente a amostragem
+não probabilística pela simplicidade intrínseca ao processo, bem como pela impossibilidade de
+se obter uma amostra probabilística, como seria desejável. Os principais tipos de amostragem
+não probabilística que temos são amostragem sem norma ou a esmo, intencional e por cotas.
+Amostragem a Esmo
+Imagine um rebanho com 1.000 animais, integrantes de um lote de gado bovino a ser destinado
+para corte. A enumeração destes animais ficaria muito difícil, tornando-se a amostragem
+aleatória simples inviável. Assim, em situações deste tipo, supondo que a população de
+animais seja homogênea, escolhemos a esmo a quantidade relativa ao tamanho da amostra,
+e quanto mais homogênea for a população, mais podemos supor a equivalência com uma
+amostragem aleatória simples. Os animais, desta forma, serão escolhidos para compor a
+amostra de um determinado tamanho sem nenhuma norma ou a esmo, o que origina o
+nome deste tipo de amostragem.
+Acidental ou conveniência
+Indicada para estudos exploratórios. Frequentemente utilizados em supermercados para
+testar produtos.
+Intencional
+A amostragem intencional corresponde àquela em que o responsável pela amostragem escolhe,
+deliberadamente, determinados elementos para pertencer à amostra, em função de seu juízo
+de valor sobre a representatividade da população. Um exemplo deste tipo de amostragem
+18
+===== PÁGINA 19 =====
+corresponde à situação em que se deseja saber a aceitação em relação a uma nova marca
+de automóvel de passeio a ser inserida no mercado de uma cidade. Somente entrarão para
+compor a amostra pessoas que façam uso do automóvel e que tenham condições financeiras
+de comprar esta nova marca (público-alvo).
+O entrevistador dirige-se a um grupo em específico para saber sua opinião. Por exemplo,
+quando de um estudo sobre automóveis, o pesquisador procura apenas oficinas.
+Quotas ou proporcional
+Neste tipo de amostragem é procedida a divisão da população em grupos, selecionando-se
+uma cota proporcional ao tamanho de cada grupo. Entretanto, dentro de cada grupo não é
+feito sorteio, sendo procurados os elementos até que a cota de cada grupo seja alcançada.
+Em pesquisas eleitorais, a divisão de uma população em grupos (considerando, por exemplo,
+o sexo, o nível de escolaridade, a faixa etária e a renda) pode servir de base para a definição
+dos grupos, partindo da suposição de que estas variáveis definem grupos com comportamentos
+diferenciados no processo eleitoral. Para se ter uma ideia do tamanho destes grupos, pode-se
+recorrer a pesquisas feitas anteriormente pelo IBGE (Instituto Brasileiro de Geografia e Estatística).
+Na realidade, trata-se de uma variação da amostragem intencional. Necessita-se ter um prévio
+conhecimento da população e sua proporcionalidade. Por exemplo, deseja- se entrevistar apenas
+indivíduos da classe A, que representam 12% da população. Esta será a quota para o trabalho.
+Comumente também substratifica-se uma quota obedecendo a uma segunda proporcionalidade.
+Desproporcional
+Muito utilizada quando a escolha da amostra for desproporcional à população. Atribui- se
+pesos para os dados, e assim obtém-se resultados ponderados representativos para o estudo.
+Probabilística
+Para que se possam realizar inferências sobre a população, é necessário que se trabalhe com
+amostragem probabilística. É o método que garante segurança quando se investiga alguma
+hipótese. Normalmente os indivíduos investigados possuem a mesma probabilidade de ser
+selecionado na amostra.
+Aleatória Simples
+Você deve utilizar a amostragem aleatória simples somente quando a população for homogênea
+em relação à variável que se deseja estudar. Geralmente, atribuímos uma numeração a cada
+indivíduo da população, e através de um sorteio aleatório, os elementos que vão compor a
+amostra são selecionados.
+Todos os elementos da população têm a mesma probabilidade de pertencer à amostra.
+Imagine que você queira amostrar um número de pessoas que estão fazendo um determinado
+concurso com n inscritos. Como a população é finita, devemos enumerar cada um dos n
+candidatos e sortear n deles. É o mais utilizado processo de amostragem. Prático e eficaz,
+confere precisão ao processo de amostragem. Normalmente utiliza-se uma tabela de números
+aleatórios e nomeiam-se os indivíduos, sorteando-se um por um até completar a amostra
+calculada. Uma variação deste tipo de amostragem é a sistemática. Em um grande número
+de exemplos, o pesquisador depara-se com a população ordenada. Neste sentido, tem-se os
+indivíduos dispostos em sequência, o que dificulta a aplicação exata desta técnica.
+19
+===== PÁGINA 20 =====
+Amostragem Sistemática
+Porém, é de fundamental importância que a variável de interesse não apresente ciclos de
+variação coincidente com os ciclos de retirada, pois este fato tornará a amostragem não
+aleatória.
+A técnica de amostragem caracterizada pela coleta na população de elementos que vão compor
+a amostra, de forma cíclica (em períodos), se chama amostragem sistemática, interessante
+de ser utilizada quando convém obter a amostra, por exemplo, quando os elementos da
+população apresentam-se ordenados.
+Uma situação típica é quando se necessita retirar uma amostra de população onde a variável
+tempo condiciona características presentes nos elementos estudados, como é o caso da
+análise da evolução dos índices de preços para a consideração do efeito da inflação, durante
+certo período, sobre uma série de pagamentos.
+Quanto ao procedimento, o primeiro passo será o cálculo da constante (K), que atuará como
+fator de ciclo para a definição do momento e período a considerar para a realização da
+amostragem o que possibilitará, em um segundo momento, a definição do intervalo de tempo
+para a coleta da amostra.
+Após a definição do valor de K, é definido o ponto inicial da amostragem, ou seja, um dos
+elementos do primeiro intervalo é constituído pelos elementos populacionais numerados de
+1 até n. Escolhe-se o seguinte, que será o elemento de ordem (i + K); , sempre somando-se K
+à ordem do elemento anterior, até completar a escolha dos n elementos que vão compor a
+amostra.
+Amostragem Aleatória Estratificada
+Quando se deseja guardar uma proporcionalidade na população heterogênea e a variável
+de interesse apresenta uma heterogeneidade na população, permitindo a identificação de
+grupos homogêneos, poderá a população ser dividida em grupos (estratos) e proceder-se à
+amostragem dentro de cada estrato, garantindo, assim, a representatividade de cada estrato
+na amostra. A estratificação em cada subpopulação poderá ser realizada mediante critérios
+como classe social, renda, idade, sexo, entre outros.
+Conforme comenta Tavares (2007), podemos verificar que pesquisas eleitorais apresentam
+uma grande heterogeneidade em relação à intenção de votos, quando consideramos, por
+exemplo, a faixa salarial ou o nível de escolaridade.
+Então, se fizéssemos uma amostragem aleatória simples, poderíamos incluir na amostra uma
+maior quantidade de elementos de um grupo, e, proporcionalmente, este grupo será pequeno
+em relação à população. Desta forma, não teríamos uma amostra representativa da população
+a ser estudada. Então, podemos dividir a população em grupos (estratos) que são homogêneos
+para a característica que estamos avaliando, ou seja, neste caso, a intenção de votos.
+Destaca-se que, como estamos dividindo a população em estratos (grupos) que são
+homogêneos dentro de si, podemos, então, caracterizar a amostragem estratificada. Para
+efetuarmos a amostragem estratificada de forma proporcional, precisamos primeiramente
+definir a proporção do estrato em relação à população.
+Proporção do estrato h será igual ao número de elementos presentes neste estrato (Nh)
+dividido pelo tamanho da população (N) --- (Nh/N).
+20
+===== PÁGINA 21 =====
+Após obter esta proporção do estrato em relação à população, deve-se multiplicar o tamanho
+total da amostra (n) pela proporção de cada estrato na população (Nh/N). Assim, teremos
+um tamanho de amostra em cada estrato, proporcional ao tamanho do estrato em relação à
+população.
+A figura apresentada a seguir mostra como é feita a escolha dos elementos de cada estrato (A,
+B, C, D), salientando o que você pode fazer usando amostragem aleatória simples devido ao
+fato de os estratos serem homogêneos individualmente, considerando a variável de interesse.
+Figura 11- Critério para a escolha dos elementos de cada estrato (A, B, C, D).
+Fonte: Tavares, 2007.
+Conglomerado
+Em corriqueiras situações, torna-se difícil coletar características da população. Nesta
+modalidade de amostragem, sorteia-se um conjunto e procura-se estudar todo o conjunto. É
+exemplo de amostragem por conglomerado, famílias, organizações e quarteirões.
+Destaca Tavares (2007) que apesar de a amostragem estratificada apresentar resultados
+satisfatórios, a sua implementação é dificultada pela falta de informações sobre a população
+para fazer a estratificação, o que poderá ser contornado mediante a utilização de esquema de
+amostragem chamado “amostragem por conglomerados”, definidos em função da experiência
+do gestor ou pesquisador.
+Comenta ainda Tavares (2007) que a utilização da amostragem por conglomerados possibilita
+uma redução significativa do custo do processo de amostragem. Portanto, um conglomerado
+é um subgrupo da população, que individualmente reproduz a população, ou seja,
+individualmente, os elementos que o compõem são muito heterogêneos entre si. Ressalta
+ainda que este tipo de amostragem é muito útil quando a população é grande, por exemplo, no
+caso de uma pesquisa em nível nacional. Para efetuarmos a amostragem por conglomerados,
+primeiramente os definimos e depois dividimos a população nos conglomerados, procedendo-
+se ao sorteio destes por meio de um processo aleatório onde são avaliados todos os indivíduos
+presentes em um estágio.
+21
+===== PÁGINA 22 =====
+Conglomerados são definidos geralmente segundo fatores geográficos. . A Pesquisa Nacional
+por Amostra de Domicílios (PNAD) do IBGE, por exemplo, é feita por conglomerados, em três
+estágios.
+2.6. DIMENSIONAMENTO DA AMOSTRA
+Efetivamente, um dos temas mais importantes em uma análise estatística trata da determinação
+de qual o melhor tamanho de amostras que devemos ter, sabendo-se que amostras grandes
+são dispendiosas e demandam mais tempo de manipulação e estudo, bem como amostras
+pequenas são menos precisas e pouco confiáveis. Quando se deseja dimensionar o tamanho
+da amostra, o procedimento desenvolve-se em três etapas distintas:
+• Avaliar a variável mais importante do grupo e a mais significativa.
+• Analisar se é ordinal, intervalar ou nominal.
+• Verificar se a população é finita ou infinita.
+Abaixo podemos observar diversas expressões propostas para a determinação do tamanho da
+amostra:
+Variável intervalar e população infinita
+Variável intervalar e população finita
+Variável nominal ou ordinal e população infinita
+Variável nominal ou ordinal e população finita
+Observa-se que a variável d corresponde ao erro admissível, sendo Z função do nível de
+confiança a ser considerado. Para os casos de populações consideradas como finitas, a variável
+22
+===== PÁGINA 23 =====
+N corresponde ao tamanho da população. A proporção (p) será a estimativa da verdadeira
+proporção de um dos níveis escolhidos para a variável adotada. Por exemplo, 55% dos
+integrantes da população é do sexo feminino, então p será 0,55. A proporção (q) será sempre
+. Neste exemplo q, será 0,45. O erro é representado por d. Para casos em que não se tenha
+como identificar as proporções confere-se 0,5 para p e q.
+Como exemplo, realizaremos o cálculo do tamanho de amostra para o caso de população
+considerada como infinita, recorrendo-se à equação correspondente a variável intervalar.
+Observa-se que o tamanho da amostra depende do grau de confiança desejado, da margem
+de erro pretendida e do desvio padrão (σ ).
+Vamos ao exemplo:
+Queremos estimar a renda média no primeiro ano de um egresso de escola técnica profissional.
+Para um nível de confiança de 95% [ = 0,05 →Z = 1,96; conforme relação Z = f( )], quantas
+amostras deveremos ter para que a média esteja a menos que R$250,00 da renda média
+verdadeira da população. Suponha σ conhecido e igual a R$800,00?
+Caso fosse admissível uma margem de erro de R$500, teríamos:
+Ou seja, caso o erro admissível fosse o dobro, o tamanho da amostra poderia ser reduzido à
+quarta parte.
+A utilização de uma amostra probabilística é melhor para garantir a representatividade da
+amostra, pois o acaso será o único responsável por eventuais discrepâncias entre população e
+amostra.
+Estas discrepâncias são levadas em consideração nas inferências estatísticas.
+23
+===== PÁGINA 24 =====
+REFERÊNCIAS
+UNIDADE 1
+BARBETTA, P. A. Estatística Aplicada às Ciências Sociais. 4 ed. Florianópolis: Ed. da UFSC, 2002.
+BRAULE, Ricardo. Estatística Aplicada com Excel: para cursos de Administração e Economia.
+Rio de Janeiro: Campus, 2001.
+BUSSAB, W. O.; MORETTIN, P. Estatística Básica. São Paulo: Atual, 2002.
+COSTA NETO, P. L. de O. Estatística. São Paulo: Edgard Blücher, 2002.
+DOWNING, D.; CLARK, J. Estatística Aplicada. São Paulo: Saraiva, 2000.
+FONSECA, Jairo Simon da; MARTINS, Gilberto de Andrade. Curso de Estatística. Rio de Janeiro:
+LTC, 1982.
+FREUD, J. E.; SIMON, G. A. Estatística Aplicada. Bookman, 2000, 403 p.
+LEVINE, D. M.; BERENSON, M. L.; STEPHAN, D. Estatística: teoria e aplicações (usando o
+Microsoft Excel em português). LTC, 2000, 812 p.
+MORETTIN, L. G. Estatística Básica: Probabilidade. V. 1. São Paulo: Makron Books, 1999.
+SOARES, J. F.; FARIAS, A. A.; CESAR, C. C. Introdução à Estatística. Rio de Janeiro: LTC, 1991.
+SPIEGEL, M. Probabilidade e Estatística. Mc Graw Hill. 1993.
+TAVARES, M. Estatística Aplicada à Administração. Secretaria de Educação à Distância
+do Ministério da Educação Sistema Universidade Aberta do Brasil – UAB. Diretoria do
+Departamento de Políticas em Educação a Distância – DPEAD. Brasília: MEC, 2007.
+TRIOLA, M. F. Introdução à Estatística. Rio de Janeiro: LTC, 1999.
+WONNACOTT, T. H., WONNACOTT, R. J. Estatística Aplicada à Economia e à Administração. Rio
+de Janeiro: LTC, 1981.
+UNIDADE 2
+BARBETTA, P. A. Estatística Aplicada às Ciências Sociais. 4 ed. Florianópolis: Ed. da UFSC, 2002.
+BRAULE, Ricardo. Estatística Aplicada com Excel: para cursos de Administração e Economia.
+Rio de Janeiro: Campus, 2001.
+BUSSAB, W. O.; MORETTIN, P. Estatística Básica. São Paulo: Atual, 2002.
+COSTA NETO, P. L. de O. Estatística. São Paulo: Edgard Blücher, 2002.
+DOWNING, D.; CLARK, J. Estatística Aplicada. São Paulo: Saraiva, 2000.
+FONSECA, Jairo Simon da; MARTINS, Gilberto de Andrade. Curso de Estatística. Rio de Janeiro:
+LTC, 1982.
+FREUD, J. E.; SIMON, G. A. Estatística Aplicada. Bookman, 2000, 403 p.
+LEVINE, D. M.; BERENSON, M. L.; STEPHAN, D. Estatística: teoria e aplicações (usando o
+Microsoft Excel em português). LTC, 2000, 812 p.
+MORETTIN, L. G. Estatística Básica: Probabilidade. V. 1. São Paulo: Makron Books, 1999.
+24
+===== PÁGINA 25 =====
+SOARES, J. F.; FARIAS, A. A.; CESAR, C. C. Introdução à Estatística. Rio de Janeiro: LTC, 1991.
+SPIEGEL, M. Probabilidade e Estatística. Mc Graw Hill. 1993.
+STEVENSON, William J. Estatística Aplicada à Administração. São Paulo: Harper, 1981.
+TAVARES, M. Estatística Aplicada à Administração. Secretaria de Educação à Distância
+do Ministério da Educação Sistema Universidade Aberta do Brasil – UAB. Diretoria do
+Departamento de Políticas em Educação a Distância – DPEAD. Brasília: MEC, 2007.
+TRIOLA, M. F. Introdução à Estatística. Rio de Janeiro: LTC, 1999.
+WONNACOTT, T. H., WONNACOTT, R. J. Estatística Aplicada à Economia e à Administração. Rio
+de Janeiro: LTC, 1981.
+25

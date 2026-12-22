@@ -1,0 +1,71 @@
+{
+  "versao": "1.0.0",
+  "descricao": "Catálogo de concursos prioritários - fiscais, bancários e econômicos",
+  "criado_em": "2026-12-22",
+  "atualizado_em": "2026-12-22",
+  "concursos": [
+    {
+      "concurso_id": "conc_rfb_2026",
+      "nome": "Concurso Público para a Receita Federal do Brasil 2026",
+      "orgao": "Ministério da Fazenda - Secretaria Especial da Receita Federal do Brasil",
+      "ano_edital": 2026,
+      "banca_organizadora": "FGV (Fundação Getulio Vargas)",
+      "escolaridade": "Nível Superior",
+      "remuneracao_prevista": {
+        "Auditor-Fiscal": "R$ 22.921,71",
+        "Analista-Tributário": "R$ 12.735,99"
+      },
+      "total_vagas": 146,
+      "etapas": [
+        "1ª etapa - Fase 1: Prova Objetiva (eliminatório e classificatório)",
+        "1ª etapa - Fase 2: Prova Discursiva (eliminatório e classificatório)",
+        "1ª etapa - Fase 3: Pesquisa de Vida Pregressa (eliminatório)",
+        "2ª etapa: Curso de Formação Profissional (eliminatório)",
+        "2ª etapa: Investigação Social (eliminatório)"
+      ],
+      "possui_prova_discursiva": true,
+      "possui_redacao": false,
+      "possui_avaliacao_titulos": false,
+      "criterios_aprovacao_prova_objetiva": [
+        "50% de acertos em Conhecimentos Básicos",
+        "50% de acertos em Conhecimentos Específicos",
+        "Não obter nota igual a zero em nenhuma das disciplinas"
+      ],
+      "conteudo_programatico_completo": "Anexo I do Edital Nº 1/2026",
+      "url_edital_oficial": "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf",
+      "url_inscricao": "https://conhecimento.fgv.br/concursos/rfb26",
+      "data_publicacao_edital": "2026-12-18",
+      "periodo_inscricao": "21/12/2026 a 04/02/2027",
+      "fonte_id": "fonte_rfb_edital_2026",
+      "data_consulta": "2026-12-22",
+      "data_atualizacao": "2026-12-22",
+      "cargos": [
+        {
+          "cargo_id": "cargo_rfb_2026_af",
+          "concurso_id": "conc_rfb_2026",
+          "nome": "Auditor-Fiscal da Receita Federal do Brasil",
+          "area_atuacao": "Carreira Tributária e Aduaneira",
+          "vagas": 30,
+          "remuneracao_inicial": "R$ 22.921,71",
+          "requisito_escolaridade": "Nível Superior",
+          "fonte_id": "fonte_rfb_edital_2026",
+          "data_consulta": "2026-12-22",
+          "data_atualizacao": "2026-12-22"
+        },
+        {
+          "cargo_id": "cargo_rfb_2026_at",
+          "concurso_id": "conc_rfb_2026",
+          "nome": "Analista-Tributário da Receita Federal do Brasil",
+          "area_atuacao": "Carreira Tributária e Aduaneira",
+          "vagas": 116,
+          "remuneracao_inicial": "R$ 12.735,99",
+          "requisito_escolaridade": "Nível Superior",
+          "fonte_id": "fonte_rfb_edital_2026",
+          "data_consulta": "2026-12-22",
+          "data_atualizacao": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "observacao": "Dados extraídos do Edital Nº 1/2026 da Receita Federal, publicado em 18/12/2026, banca FGV. Fonte oficial verificada via Agent Browser."
+}

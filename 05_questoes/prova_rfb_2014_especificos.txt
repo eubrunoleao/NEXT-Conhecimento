@@ -1,0 +1,1546 @@
+Escola de Administração Fazendária
+Missão: Desenvolver pessoas para o aperfeiçoamento da gestão
+Concurso Público - 2014
+das finanças públicas e a promoção da cidadania.
+(Edital ESAF n. 18, de 07/3/2014)
+Gabarito Cargo:
+Prova 2
+Auditor-Fiscal da Receita
+1
+Federal do Brasil
+Conhecimentos Específicos
+Instruções
+1. Escreva seu nome e número de inscrição, de forma legível, nos locais indicados.
+Nome: N. de Inscrição:
+2. Verifique se o Número do Gabarito, colocado na quadrícula acima, é o mesmo constante do seu CARTÃO DE
+RESPOSTAS e da etiqueta colada na carteira escolar; esses números deverão ser idênticos, sob pena de
+prejuízo irreparável ao seu resultado neste processo seletivo; qualquer divergência, exija do Fiscal de Sala um
+caderno de prova, cujo número do gabarito seja igual ao constante de seu CARTÃO DE RESPOSTAS.
+3. O CARTÃO DE RESPOSTAS tem, obrigatoriamente, de ser assinado. Esse CARTÃO DE RESPOSTAS não
+poderá ser substituído, portanto, não o rasure nem o amasse.
+cursiva
+4. Transcreva a frase abaixo para o local indicado no seu CARTÃO DE RESPOSTAS em letra , para
+posterior exame grafológico:
+“O que sabemos é uma gota; o que ignoramos é um oceano.”
+5. DURAÇÃO DA PROVA: 4h30 (quatro horas e meia), incluído o tempo para o preenchimento do CARTÃO DE
+RESPOSTAS.
+6. Na prova há 70 questões de múltipla escolha, com cinco opções: a, b, c, d e e.
+7. No CARTÃO DE RESPOSTAS, as questões estão representadas pelos seus respectivos números. Preencha,
+FORTEMENTE, com caneta esferográfica (tinta azul ou preta) fabricada em material transparente, toda a área
+correspondente à opção de sua escolha, sem ultrapassar as bordas.
+8. Será anulada a questão cuja resposta contiver emenda ou rasura, ou para a qual for assinalada mais de uma
+opção. Evite deixar questão sem resposta.
+9. Ao receber a ordem do Fiscal de Sala, confira este CADERNO com muita atenção, pois nenhuma reclamação
+sobre o total de questões e/ou falhas na impressão será aceita depois de iniciada a prova.
+10. Durante a prova, não será admitida qualquer espécie de consulta ou comunicação entre os candidatos, tampouco
+será permitido o uso de qualquer tipo de equipamento (calculadora, tel. celular etc.).
+11. Por motivo de segurança, somente durante os 30 (trinta) minutos que antecederem o término da prova, poderão
+ser copiados os seus assinalamentos feitos no CARTÃO DE RESPOSTAS, conforme subitem 9.7, do edital
+regulador do concurso.
+12. A saída da sala só poderá ocorrer depois de decorrida 1 (uma) hora do início da prova. A não observância
+dessa exigência acarretará a sua exclusão do concurso.
+13. Ao sair da sala, entregue este CADERNO DE PROVA, juntamente com o CARTÃO DE RESPOSTAS, ao Fiscal de
+Sala.
+Boa prova!
+
+AUDITORIA 3- No relatório de auditoria, deve ser divulgado que os
+procedimentos selecionados dependem do julgamento do
+1- Em relação às estimativas contábeis realizadas pela auditor, incluindo a:
+empresa auditada, o auditor independente deve:
+a) avaliação dos riscos de não conformidades nas
+a) sempre que constatar possível tendenciosidade da demonstrações contábeis, sempre causadas por
+administração, concluir que as estimativas contábeis fraudes.
+estão inadequadas, ressalvando o relatório.
+b) estimativa dos riscos de distorção relevante nas
+b) periodicamente exigir da administração e de demonstrações contábeis, exclusivamente causadas
+seus advogados carta de responsabilidade pelas por erro, sendo de responsabilidade da administração
+estimativas efetuadas, eximindo a auditoria de avaliar a ocorrência de fraudes.
+os cálculos e premissas.
+c) identificação de todos os riscos de distorção
+c) revisar os julgamentos e decisões feitos pela nas demonstrações contábeis e no relatório da
+administração na elaboração destas estimativas administração, independentemente se causada por
+contábeis, para identificar se há indicadores de fraude ou erro, determinando sua materialidade.
+possível tendenciosidade da administração.
+d) gestão dos riscos de distorção relevante nas
+d) reavaliar as premissas e cálculos e, quando discordar, demonstrações contábeis, identificadas na matriz de
+determinar a modificação dos valores contabilizados, riscos, causada exclusivamente por erro.
+sob pena de não emitir o relatório de auditoria.
+e) avaliação dos riscos de distorção relevante nas
+e) aceitar os valores apresentados, por serem subjetivos demonstrações contábeis, independentemente se
+e de responsabilidade da administração e de seus causada por fraude ou erro.
+consultores jurídicos ou áreas afins.
+4- A eficiência da auditoria na definição e utilização da
+2- É correto afirmar que: amostra pode ser melhorada se o auditor:
+1. a firma de auditoria tem por obrigação estabelecer e a) aumentar a taxa de desvio aceitável da amostra,
+manter sistema de controle de qualidade para obter reduzindo o risco inerente e com características
+segurança razoável que a firma e seu pessoal cumprem semelhantes.
+com as normas profissionais e técnicas e as exigências b) diminuir o percentual a ser testado, mas utilizar a
+legais e regulatórias aplicáveis. seleção não estatística para itens similares.
+c) concluir que a distorção projetada é maior do que a
+2. a firma de auditoria deve estabelecer e manter sistema
+distorção real de toda a amostra.
+de controle de qualidade para obter segurança razoável
+d) estratificar a população dividindo-a em subpopulações
+que os relatórios emitidos pela firma ou pelos sócios do
+distintas que tenham características similares.
+trabalho são apropriados nas circunstâncias.
+e) mantiver os critérios de seleção uniformes e pré-
+3. o objetivo do auditor é implementar procedimentos de definidos com a empresa auditada.
+controle de qualidade no nível do trabalho que forneçam
+5- São características do auditor experiente possuir
+ao auditor segurança razoável de que a auditoria está de
+experiência prática de auditoria e conhecimento razoável
+acordo com normas profissionais e técnicas e exigências
+de:
+legais e regulatórias aplicáveis.
+a) processos de auditoria, normas de auditoria e
+a) Todas são falsas.
+exigências legais aplicáveis.
+b) Somente 1 e 2 são verdadeiras.
+b) normas de auditoria e exigências legais aplicáveis e
+c) Somente a 3 é verdadeira. processos judiciais cíveis dos diretores.
+d) Somente a 2 é falsa. c) ambiente de negócios em que opera a entidade
+e) Todas são verdadeiras. e negócios estratégicos realizados pelos seus
+concorrentes.
+d) assuntos de auditoria e de relatório financeiro
+relevantes à atividade da entidade e das atividades
+dos conselheiros em outras empresas.
+e) processos sigilosos e fórmulas dos produtos
+TODOS OS DIREITOS RESERVADOS. É vedada
+registradas pela empresa e pelos seus concorrentes.
+a reprodução total ou parcial desta prova, por
+qualquer meio ou processo. A violação de direitos
+autorais é punível como crime, com pena de
+prisão e multa (art. 184 e parágrafos do Código
+Penal), conjuntamente com busca e apreensão e
+indenizações diversas (arts. 101 a 110 da Lei nº
+9.610, de 19/02/98 – Lei dos Direitos Autorais).
+Concurso Público: Auditor-Fiscal da Receita Federal do Brasil - 2014 2 Prova 2 - Gabarito 1
+
+6- A empresa Orion S.A. realizou a contagem de seus 8- O auditor independente, ao utilizar o trabalho específico
+estoques (inventário físico), em 31 de outubro de 2013. dos auditores internos, deve:
+O auditor foi contratado para realizar a auditoria das
+a) ressalvar que o trabalho foi efetuado pelos auditores
+Demonstrações Contábeis de 31 de dezembro de 2013.
+internos e a responsabilidade é limitada, registrando
+Em relação ao inventário, deve o auditor:
+que a empresa tem conhecimento da decisão por
+a) validar a posição apresentada nas demonstrações utilizar estes trabalhos.
+contábeis de 31 de dezembro de 2013, uma vez que b) incluir, na documentação de auditoria, as conclusões
+foi atendida a exigência de inventariar os estoques, atingidas relacionadas com a avaliação da adequação
+uma vez ao ano. do trabalho dos auditores internos e os procedimentos
+b) solicitar nova contagem de inventário em 31 de de auditoria por ele executados sobre a conformidade
+dezembro de 2013 ou na data do início dos trabalhos dos trabalhos.
+de auditoria, sendo sempre obrigatória sua presença c) restringir a utilização a trabalhos operacionais, de
+e participação na contagem física e aprovação dos elaboração de cálculos e descrição de processos que
+procedimentos de inventário. não ofereçam riscos ao processo de auditoria, visto
+c) exigir que seja elaborada nota explicativa evidenciando que a responsabilidade é limitada sobre eles.
+a posição do inventário em 31 de outubro de 2013, d) dividir as responsabilidades com a administração
+ressalvando a posição do inventário em 31 de da empresa auditada, restringindo seus trabalhos
+dezembro de 2013, esclarecendo que não houve ao limite da auditoria realizada e à documentação
+contagem das posições de estoques entre 31 de produzida pelos seus trabalhos.
+outubro e 31 de dezembro de 2013.
+e) assumir a qualidade dos trabalhos da auditoria
+d) executar procedimentos para obter evidência de interna, incluindo em seus papéis de trabalho como
+auditoria de que as variações no estoque, entre 31 de documentação suporte e comprobatória.
+outubro de 2013 e 31 de dezembro de 2013, estão
+adequadamente registradas. 9- A administração da empresa Elevação S.A. restringiu a
+alteração das demonstrações contábeis aos efeitos do
+e) limitar sua avaliação a posição de estoques
+evento subsequente que causou a alteração. A legislação
+apresentada em 31 de outubro de 2013, restringindo
+vigente, à qual a empresa está subordinada, não proíbe
+o escopo de seu trabalho na área de estoques, aos
+a empresa de proceder desta forma. Nesta situação, o
+saldos apresentados nesta data.
+auditor deve alterar o relatório de auditoria para:
+7- É permitido ao auditor externo, durante o processo
+a) retificar a data definitiva em que a empresa deverá
+final de montagem dos arquivos da auditoria concluída,
+fazer a publicação, ressalvando essa alteração nas
+modificar os documentos de auditoria. Não se inclui como
+demonstrações contábeis, sem emitir posição sobre o
+modificação possível:
+evento subsequente.
+a) apagar, descartar ou destruir documentação superada. b) incluir data adicional restrita a essa alteração
+b) acrescentar referências cruzadas aos documentos de que indique que os procedimentos do auditor
+trabalho. independente, sobre os eventos subsequentes, estão
+restritos unicamente às alterações das demonstrações
+c) substituir carta de circularização dos advogados, com
+contábeis descritas na respectiva nota explicativa.
+nova posição das contingências.
+c) substituir a data do término dos trabalhos, ressalvando
+d) conferir itens das listas de verificação, evidenciando
+o evento subsequente, mencionando a impossibilidade
+ter cumprido os passos pertinentes à montagem do
+arquivo. de avaliação dos impactos.
+d) adicionar parágrafo de outros assuntos, evidenciando o
+e) documentar evidência de auditoria que o auditor
+evento subsequente, mencionando a responsabilidade
+obteve antes da data do relatório de auditoria.
+dos administradores sobre os efeitos desse novo
+evento.
+e) determinar a data de término dos trabalhos,
+evidenciando a reavaliação das demonstrações
+contábeis de forma completa e evidenciando que
+não há impactos nas demonstrações anteriormente
+apresentadas.
+TODOS OS DIREITOS RESERVADOS. É vedada
+a reprodução total ou parcial desta prova, por
+qualquer meio ou processo. A violação de direitos
+autorais é punível como crime, com pena de
+prisão e multa (art. 184 e parágrafos do Código
+Penal), conjuntamente com busca e apreensão e
+indenizações diversas (arts. 101 a 110 da Lei nº
+9.610, de 19/02/98 – Lei dos Direitos Autorais).
+Concurso Público: Auditor-Fiscal da Receita Federal do Brasil - 2014 3 Prova 2 - Gabarito 1
+
+10- A determinação de materialidade para execução de testes: CONTABILIDADE GERAL E AVANÇADA
+a) não é um cálculo mecânico simples e envolve o 11- O lucro obtido na Venda de Imobilizado e o Resultado de
+exercício de julgamento profissional. É afetado pelo Equivalência Patrimonial representam, na Demonstração
+entendimento que o auditor possui sobre a entidade, dos Fluxos de Caixa (DFC):
+atualizado durante a execução dos procedimentos
+de avaliação de risco, e pela natureza e extensão a) ingresso de caixa na atividade de investimento.
+de distorções identificadas em auditorias anteriores b) aumento de atividades operacionais.
+e, dessa maneira, pelas expectativas do auditor em c) ajustes do resultado na elaboração da DFC.
+relação a distorções no período corrente.
+d) ingressos por Receita Operacional.
+b) é um cálculo mecânico simples e envolve o
+e) aumento de investimentos.
+exercício de julgamento profissional. É afetado pelo
+entendimento que o auditor possui sobre a entidade, 12- Na elaboração da Demonstração do Valor Adicionado
+atualizado durante a execução dos procedimentos (DVA), as Receitas Financeiras de Juros recebidas por
+de avaliação de risco, e pela natureza e extensão entidades comerciais e o valor da contribuição patronal
+de distorções identificadas em auditorias anteriores para a Previdência Social são, respectivamente:
+e, dessa maneira, pelas expectativas do auditor em
+relação a distorções no período corrente. a) Valor adicionado recebido em transferência e
+distribuição da riqueza obtida.
+c) não é um cálculo mecânico simples e envolve o
+exercício de julgamento profissional. Não deve ser b) Distribuição da Riqueza Obtida e Valor adicionado
+afetado pelo entendimento que o auditor possui recebido por substituição.
+sobre a entidade, atualizado durante a execução dos c) Receitas derivadas de produtos ou serviços e item do
+procedimentos de avaliação de risco, e pela natureza Valor Adicionado Bruto.
+e extensão de distorções identificadas em auditorias
+d) Valor Adicionado Bruto e Receitas derivadas de
+anteriores e, dessa maneira, pelas expectativas do
+produtos ou serviços.
+auditor em relação a distorções no período corrente e
+e) Receitas derivadas de produtos ou serviços e Valor
+subsequentes.
+adicionado recebido por substituição.
+d) é um cálculo mecânico simples e envolve o exercício
+de julgamento profissional. Não deve ser afetado pelo 13- Com relação às assertivas a seguir, pode-se afirmar que:
+entendimento que o auditor possui sobre a entidade,
+I. Os Ativos Não Circulantes Mantidos para a Venda,
+atualizado durante a execução dos procedimentos
+devem ser depreciados normalmente até a data da
+de avaliação de risco, e pela natureza e extensão
+venda, e os encargos financeiros, se verificados,
+de distorções identificadas em auditorias anteriores
+devem ser reconhecidos como custo de operação e
+e, dessa maneira, pelas expectativas do auditor em
+contrapostos aos ingressos de caixa obtidos ao final
+relação a distorções no período corrente.
+da operação.
+e) não é um cálculo mecânico simples e envolve o
+II. Os Ativos Não Circulantes Mantidos para a Venda,
+exercício de julgamento profissional. Não deve ser
+uma vez identificados, devem estar disponíveis para a
+afetado pelo entendimento que o auditor possui
+venda imediata nas condições em que se encontram
+sobre a entidade, não deve ser atualizado durante a
+desde que a recuperação do seu valor contábil esteja
+execução dos procedimentos de avaliação de risco, e
+firmemente atrelada à geração de caixa por uso
+pela natureza e extensão de distorções identificadas
+contínuo.
+em auditorias anteriores e, dessa maneira, pelas
+expectativas do auditor em relação a distorções em III. No Balanço Patrimonial os Ativos Não Circulantes
+períodos subsequentes. Mantidos para a Venda e os passivos a eles
+relacionados devem ser compensados e apresentados
+em um único montante no Balanço Patrimonial.
+Assinale a opção correta.
+a) Todas são verdadeiras.
+b) Somente I é falsa.
+c) Somente III é verdadeira.
+d) Todas são falsas.
+TODOS OS DIREITOS RESERVADOS. É vedada
+a reprodução total ou parcial desta prova, por e) Apenas a II é verdadeira.
+qualquer meio ou processo. A violação de direitos
+autorais é punível como crime, com pena de
+prisão e multa (art. 184 e parágrafos do Código
+Penal), conjuntamente com busca e apreensão e
+indenizações diversas (arts. 101 a 110 da Lei nº
+9.610, de 19/02/98 – Lei dos Direitos Autorais).
+Concurso Público: Auditor-Fiscal da Receita Federal do Brasil - 2014 4 Prova 2 - Gabarito 1
+
+Dados para a resolução das questões de n. 14 a 16. 17- Da folha de pagamento da Cia. Pagadora foram extraídos
+os dados abaixo:
+Dos registros contábeis da Cia. Corporativa, relativos aos
+exercícios 2010/2012, foram extraídos os valores abaixo:
+Salários Brutos 400.000
+Imposto de Renda Retido na Fonte Pessoa Física 3.400
+Itens 2010 2011 2012
+INSS Retido 6.000
+Ativo Circulante 10.000 18.000 24.000
+Salário Família 1.500
+Ativo Não Circulante 50.000 62.000 76.000
+FGTS 32.000
+Disponibilidade 500 200 750
+Contribuição Patronal INSS 40.000
+Estoques 2.500 3.000 4.000
+Auxílio Maternidade 2.500
+Lucro Líquido 8.000 6.000 4.000
+Passivo Circulante 16.000 20.000 30.000
+Tomando como base apenas os dados fornecidos, pode-
+Passivo Não Circulante 24.000 35.000 44.000 se afirmar que o total a ser apropriado como Despesas de
+Período é:
+Patrimônio Líquido 20.000 25.000 26.000
+Vendas Líquidas 102.000 95.000 98.000 a) R$476.000.
+b) R$472.000.
+14- Com base nos dados fornecidos, pode-se afirmar que:
+c) R$436.600.
+a) a empresa em 2011 tem o giro do ativo de 0,74. d) R$400.000.
+b) o menor índice de solvência da empresa é identificado e) R$394.600.
+no exercício de 2010.
+18- Com relação à Redução ao Valor Recuperável de Ativos,
+c) no exercício de 2011, a empresa tem a sua menor
+pode-se afirmar que:
+margem líquida.
+d) a participação do patrimônio líquido em 2011 é de a) a esta técnica estão sujeitos à aplicação desse
+1,35. processo todos os ativos sem qualquer tipo de
+exceção.
+e) o maior grau de endividamento da empresa é
+identificado no período de 2012. b) é esse tipo de procedimento aplicável somente aos
+ativos intangíveis e aos ativos resultantes de Contratos
+15- Com relação à liquidez da empresa, pode-se afirmar que: de Construção.
+c) apenas aos ativos resultantes de Contratos de
+a) o índice de liquidez seca em 2010 é 0,67.
+Construção e aqueles sujeitos à aplicação do valor
+b) o menor índice de liquidez imediata é o de 2011.
+justo como os ativos biológicos são passíveis da
+c) o valor do índice de liquidez corrente de 2012 é 0,63. aplicação dessa redução.
+d) em 2011 o índice de liquidez imediata da empresa é d) tem como objetivo assegurar que os ativos não
+0,47. estejam registrados contabilmente por valor maior do
+e) a empresa tem o seu maior índice de liquidez seca em que o passível de ser recuperado por uso ou venda.
+2010. e) não é aplicada aos imobilizados em razão dos mesmos
+já estarem sujeitos à depreciação, amortização ou a
+16- Analisando a Rentabilidade dos ativos, pode-se afirmar
+exaustão que cobrem possíveis divergências no valor
+que:
+de custo do ativo e o seu valor recuperável.
+a) o Giro dos ativos em 2012 é 1,70.
+b) o retorno dos ativos é crescente ao longo do período.
+c) a menor rentabilidade dos ativos verifica-se em 2011.
+d) a rentabilidade do ativo em 2010 foi de 0,133.
+e) o período com maior retorno do ativo foi o de 2012.
+TODOS OS DIREITOS RESERVADOS. É vedada
+a reprodução total ou parcial desta prova, por
+qualquer meio ou processo. A violação de direitos
+autorais é punível como crime, com pena de
+prisão e multa (art. 184 e parágrafos do Código
+Penal), conjuntamente com busca e apreensão e
+indenizações diversas (arts. 101 a 110 da Lei nº
+9.610, de 19/02/98 – Lei dos Direitos Autorais).
+Concurso Público: Auditor-Fiscal da Receita Federal do Brasil - 2014 5 Prova 2 - Gabarito 1
+
+19- A Cia. Mamoré vende a prazo por R$15.000 um Área para rascunho
+imobilizado cujo valor de registro é R$140.000 e a
+depreciação acumulada, calculada até a data da venda,
+era de R$126.000. Para efetuar o registro desse evento, a
+empresa deve:
+a) registrar um débito de R$140.000 em conta do
+imobilizado.
+b) contabilizar um crédito de R$15.000 em Ganhos com
+Venda de Imobilizado.
+c) reconhecer um débito de R$14.000 em conta de
+resultado.
+d) lançar um crédito de R$126.000 na conta de
+Depreciação Acumulada.
+e) efetuar um débito de R$140.000 em perdas com
+imobilizado.
+Dados para a resolução das questões de n. 20 a 22.
+A Cia. XYZ, em 01/03/2012, apresenta ao Banco Valioso o
+fluxo de duplicatas a seguir:
+Titulo Prazo Valores
+Duplicatas 1 (D1) 30 dias 1.500.000
+Duplicatas 2 (D2) 60 dias 1.500.000
+Duplicatas 3 (D3) 90 dias 1.000.000
+Na ocasião, contrata uma operação de desconto a uma
+taxa mensal de 8% ao mês (juros simples) além de taxas
+administrativas de R$5.000 cobradas pela instituição
+financiadora.
+20- De acordo com os dados fornecidos, pode-se afirmar que
+o registro inicial da operação gera:
+a) um aumento total de R$3.400.000 nos passivos
+circulantes.
+b) uma diminuição total na situação líquida de R$600.000.
+c) um aumento de R$3.995.000 total nos ativos
+circulantes.
+d) uma diminuição total de passivo circulante de
+R$320.000.
+e) um aumento total de despesas financeiras de
+R$120.000.
+TODOS OS DIREITOS RESERVADOS. É vedada
+a reprodução total ou parcial desta prova, por
+qualquer meio ou processo. A violação de direitos
+autorais é punível como crime, com pena de
+prisão e multa (art. 184 e parágrafos do Código
+Penal), conjuntamente com busca e apreensão e
+indenizações diversas (arts. 101 a 110 da Lei nº
+9.610, de 19/02/98 – Lei dos Direitos Autorais).
+Concurso Público: Auditor-Fiscal da Receita Federal do Brasil - 2014 6 Prova 2 - Gabarito 1
+
+21- Em 16/04/2012 o Banco Valioso comunica à Cia. XYZ Área para rascunho
+que a duplicata (D1) não foi quitada pelo cliente. No
+aviso de cobrança bancária, enviado para a empresa, o
+banco informa que lançou na conta corrente da empresa
+R$1.505.500, relativos ao valor do título em atraso e a
+juros adicionais e comissão de permanência no valor de
+R$5.500. Nesse caso, a empresa deve registrar em sua
+contabilidade:
+a) Contas Débito Crédito
+Duplicatas /descontadas 1.500.000
+Contas a Receber 5.500
+a Bancos C/ Movimento 1.505.500
+b) Contas Débito Crédito
+Duplicatas /descontadas 1.505.500
+a Bancos C/ Movimento 1.505.500
+c) Contas Débito Crédito
+Duplicatas a Receber 1.505.500
+a Bancos C/ Movimento 1.505.500
+d) Contas Débito Crédito
+Duplicatas a Receber 1.500.000
+Despesas Bancárias 5.500
+a Bancos C/ Movimento 1.505.500
+e) Contas Débito Crédito
+Contas a Receber 1.505.500
+a Duplicatas Descontadas 1.505.500
+22- De acordo com as normas contábeis atualizadas, os juros
+cobrados sobre a operação de desconto devem ser:
+a) lançados como despesa financeira após o recebimento
+do último título descontado.
+b) contabilizados pelo montante total dos juros
+descontados como despesas no momento inicial da
+operação.
+c) registrados como despesas financeiras no momento
+da quitação de cada um dos títulos descontados.
+d) registrados como despesa financeira em três parcelas
+iguais através de rateio do total por 90 dias.
+e) transferidos para o resultado como despesa financeira
+de acordo com o regime de competência.
+TODOS OS DIREITOS RESERVADOS. É vedada
+a reprodução total ou parcial desta prova, por
+qualquer meio ou processo. A violação de direitos
+autorais é punível como crime, com pena de
+prisão e multa (art. 184 e parágrafos do Código
+Penal), conjuntamente com busca e apreensão e
+indenizações diversas (arts. 101 a 110 da Lei nº
+9.610, de 19/02/98 – Lei dos Direitos Autorais).
+Concurso Público: Auditor-Fiscal da Receita Federal do Brasil - 2014 7 Prova 2 - Gabarito 1
+
+No início de 2013, o Patrimônio Líquido da Cia. Madeira 25- O Valor das Participações dos Debenturistas nos Lucros
+era composto pelos seguintes saldos: da Sociedade é:
+Contas de PL Valores R$ a) R$ 80.000.
+b) R$ 72.000.
+Capital Social 1.000.000
+c) R$ 64.000.
+Capital a Integralizar (550.000)
+d) R$ 48.000.
+Reserva Legal 87.500
+e) R$ 36.000.
+Reservas de Lucros 57.500
+26- Com base nos dados fornecidos, pode-se afirmar que:
+Lucros Retidos 170.000
+a) o Capital autorizado da empresa é de R$ 550.000.
+Ao final do período de 2013, a empresa apurou um Lucro
+b) o valor a ser destinado para a Reserva de Lucros é de
+antes do Imposto sobre a Renda e Contribuições no valor
+R$ 28.000.
+de R$400.000.
+c) após a distribuição do resultado, o saldo total do
+De acordo com a política contábil da empresa, ao final do
+Patrimônio Líquido é de R$837.000.
+exercício, no caso da existência de lucros, os estatutos
+d) o valor da Participação da Administração nos Lucros
+da empresa determinam que a mesma deve observar os
+da Sociedade corresponde a R$64.000.
+percentuais abaixo para os cálculos das Participações
+e Contribuições, apuração do Lucro Líquido e sua e) o resultado líquido e sua destinação provocam um
+distribuição. aumento líquido de passivo de R$ 240.000.
+27- A Cia. Solimões Industrial adquire um terreno por
+Dividendos a Pagar 50%
+R$2.000.000 nas proximidades de suas instalações,
+Participações da Administração nos Lucros da 20% para valorização. Na tomada de decisão pelo negócio, foi
+Sociedade considerada a oportunidade das condições negociadas,
+Participações de Debêntures 25% o início de obras governamentais nas proximidades
+para ampliação da malha rodoviária e a construção de
+Participação dos Empregados nos Lucros da
+25% um entreposto de produtos agrícolas e a consequente
+Sociedade
+valorização de imóveis naquela região.
+Provisão para IR e Contribuições 20%
+Ao registrar a aquisição desse imóvel, a empresa deve
+Reserva de Lucros 20% classificar esse bem como Ativo:
+Reserva Legal 5% a) Diferido.
+b) Imobilizado.
+O restante do Lucro Líquido deverá ser mantido em
+c) Investimento.
+Lucros Retidos conforme decisão da Assembleia Geral
+d) Intangível.
+Ordinária (AGO) até o final do exercício de 2014, conforme
+Orçamento de Capital aprovado em AGO de 2012. e) Realizável de Longo Prazo.
+Com base nas informações anteriores, responda às 28- No tratamento contábil das contas de Reservas, são
+questões de n. 23 a 26. classificadas como Reservas de Lucros as:
+a) Reserva de Reavaliação de Ativos Próprios e a
+23- O valor a ser registrado como Reserva Legal é:
+Reserva Legal.
+a) R$ 2.000.
+b) Reserva para Contingências e a Reserva de incentivos
+b) R$ 2.500. Fiscais.
+c) R$ 3.500. c) Reserva de Lucros para Expansão e a Reserva de
+d) R$ 7.200. Ágio na emissão de Ações.
+e) R$ 7.500. d) Reserva de Contingência e a Reserva de Reavaliação
+de Ativos de Coligadas.
+24- O valor distribuído a título de dividendo é:
+e) Reserva Especial de Ágio na Incorporação e a Reserva
+a) R$ 160.000. Legal.
+b) R$ 124.800. TODOS OS DIREITOS RESERVADOS. É vedada
+c) R$ 96.000. a reprodução total ou parcial desta prova, por
+qualquer meio ou processo. A violação de direitos
+d) R$ 72.000.
+autorais é punível como crime, com pena de
+e) R$ 68.400.
+prisão e multa (art. 184 e parágrafos do Código
+Penal), conjuntamente com busca e apreensão e
+indenizações diversas (arts. 101 a 110 da Lei nº
+9.610, de 19/02/98 – Lei dos Direitos Autorais).
+Concurso Público: Auditor-Fiscal da Receita Federal do Brasil - 2014 8 Prova 2 - Gabarito 1
+
+Em janeiro de 2011, a Cia. Amazônia subscreve 60% DIREITO TRIBUTÁRIO
+do capital ordinário da Cia. Mamoré, registrando essa
+Participação Societária, em seus ativos, pelo valor de 31- Sobre a CSLL – Contribuição Social sobre o Lucro Líquido,
+R$720.000. Nesse mesmo período, a empresa controlada é incorreto afirmar que:
+vende à vista para a Cia. Amazônia estoques no valor
+a) o valor pago a título de CSLL não perde a característica
+de R$200.000, obtendo nessa transação um lucro de
+de corresponder a parte dos lucros ou da renda do
+R$50.000. Ao final desse exercício, o Patrimônio Líquido
+contribuinte pela circunstância de ser utilizado para
+da controlada ajustado correspondia a R$1.230.000 e a
+solver obrigação tributária.
+investidora repassou para terceiros 70% dos estoques
+b) é constitucional dispositivo de lei que proíbe a
+adquiridos da Cia. Mamoré pelo valor à vista de R$250.000.
+dedução do valor da CSLL para fins de apuração do
+lucro real, base de cálculo do Imposto sobre a Renda
+Considerando estas informações, responda às questões
+das Pessoas Jurídicas.
+n. 29 e 30.
+c) as associações de poupança e empréstimo
+29- Ao final de dezembro, no encerramento do exercício social, estão isentas do imposto sobre a renda, mas são
+a Cia. Amazônia deve efetuar o lançamento contábil de: contribuintes da contribuição social sobre o lucro
+líquido.
+a) débito na conta Resultado de Investimentos a crédito
+d) as entidades sujeitas à CSLL poderão ajustar o
+na conta de Participações Societárias – Cia. Mamoré
+resultado do período com as adições determinadas
+no valor de R$18.000.
+e exclusões admitidas, conforme legislação vigente,
+b) débito na conta Participações Societárias – Cia. para fins de determinação da base de cálculo da
+Mamoré a crédito de Receitas de Investimentos no contribuição.
+valor de R$15.000.
+e) estão sujeitas ao pagamento da CSLL as pessoas
+c) débito na conta de Resultado de Equivalência jurídicas e as pessoas físicas a elas equiparadas,
+Patrimonial a crédito de Participações Societárias – domiciliadas no País. A apuração da CSLL deve
+Cia. Mamoré no valor de R$12.500. acompanhar a forma de tributação do lucro adotada
+d) débito na conta de Resultado de Equivalência para o IRPJ.
+Patrimonial a crédito de Participações Societárias –
+32- A Lei Complementar n. 123/2006 prevê tratamento
+Cia. Mamoré no valor de R$5.000.
+tributário diferenciado para Microempresas e Empresas
+e) débito na conta de Participações Societárias – Cia. de Pequeno Porte, que consiste em um regime especial
+Mamoré a crédito de Resultado de Equivalência unificado de arrecadação de tributos e contribuições
+Patrimonial no valor de R$3.000. devidos por estas entidades, denominado Simples
+Nacional. Sobre este, é incorreto afirmar que:
+30- Considere que a Cia. Mamoré destina, distribui e paga a) para fins do Simples Nacional, considera-se receita
+dividendos no valor de R$10.000 para os acionistas. bruta o produto da venda de bens e serviços nas
+Nesse caso, a Cia. Amazônia deve efetuar um lançamento operações de conta própria, o preço dos serviços
+de: prestados e o resultado nas operações em conta
+alheia, excluídas as vendas canceladas e os descontos
+a) débito em conta de Resultado de Equivalência
+incondicionais concedidos.
+Patrimonial a crédito de conta do Patrimônio Líquido
+b) o Simples Nacional implica o recolhimento mensal,
+no valor de R$6.000.
+mediante documento único de arrecadação, de um
+b) débito em Disponibilidades a crédito da conta
+conjunto de tributos e contribuições. Todavia, mesmo
+Participações Societárias – Cia. Mamoré no valor de
+em relação a algum destes tributos e contribuições, há
+R$6.000.
+situações em que o recolhimento dar-se-á à parte do
+c) débito de Participações Societárias – Cia. Mamoré a Simples Nacional.
+crédito da conta Resultado de Equivalência Patrimonial
+c) na determinação dos valores a serem lançados
+no valor de R$6.000.
+de ofício para cada tributo, após a exclusão do
+d) débito de Disponibilidades a crédito da conta Resultado Simples Nacional, devem ser deduzidos eventuais
+de Equivalência Patrimonial no valor de R$6.000. recolhimentos da mesma natureza efetuados nessa
+e) débito de Dividendos a Pagar a crédito da conta sistemática, observando-se os percentuais previstos
+Receitas de Investimentos no valor de R$6.000. em lei sobre o montante pago de forma unificada.
+d) alteração recente na legislação tributária permitiu o
+parcelamento de débitos do Simples Nacional.
+e) para efeito do Simples Nacional, e enquadramento da
+sociedade empresária na condição de Microempresa
+ou Empresa de Pequeno Porte, deve-se considerar a
+receita de cada estabelecimento individualmente, e
+não o somatório destes.
+Concurso Público: Auditor-Fiscal da Receita Federal do Brasil - 2014 9 Prova 2 - Gabarito 1
+
+33- Sobre o recolhimento das contribuições previdenciárias 35- Sobre o lançamento como forma de constituição do crédito
+em atraso, assinale a opção incorreta. tributário, assinale a opção correta.
+a) No lançamento de ofício, aplica-se, a título de multa, a) A obrigação de prestar declaração é determinante
+um percentual sobre a totalidade ou diferença de para a definição da modalidade de lançamento do
+contribuição nos casos de falta de pagamento tributo respectivo.
+ou recolhimento, de falta de declaração e nos de b) Qualquer que seja a modalidade escolhida para o
+declaração inexata. arbitramento, o fisco poderá levar a efeito a que mais
+b) Os juros constituem verdadeira indenização a ser paga favorecer o contribuinte.
+pelo sujeito passivo, em razão de sua disponibilidade c) Nos tributos sujeitos ao lançamento por homologação,
+financeira indevida, obtida pela empresa ao não o pagamento antecipado é o termo a quo do prazo
+recolher o devido em época própria. Possuem, para repetição e compensação de indébito.
+portanto, caráter punitivo.
+d) A legislação brasileira utiliza-se largamente da
+c) Caso o sujeito passivo, uma vez notificado, efetue o modalidade do lançamento por declaração, a maior
+pagamento, a compensação ou o parcelamento de parte dos tributos, especialmente nos impostos e
+seu débito, será concedida a redução da multa de contribuições sociais, segue tal sistemática.
+lançamento de ofício.
+e) A natureza do ato homologatório difere da do
+d) A rescisão do parcelamento implica restabelecimento lançamento tributário: enquanto este certifica a
+do montante da multa proporcionalmente ao valor da quitação, aquele certifica a dívida.
+receita não satisfeita.
+36- Sobre o conceito previdenciário de empresa e empregador
+e) A correção monetária tem como função única a
+doméstico, assinale a opção incorreta.
+atualização da expressão monetária utilizada, de tal
+maneira que inexiste qualquer alteração no valor real
+a) Empregador doméstico é a pessoa ou família que
+da contribuição devida, que permanece imutável no
+admite a seu serviço, com ou sem finalidade lucrativa,
+seu equivalente em poder de compra.
+empregado doméstico.
+34- Sobre recente alteração efetuada na legislação sobre b) Embora o empregador doméstico não se enquadre
+tributação de lucros auferidos no exterior por empresas como empresa, há algumas obrigações acessórias
+controladas por pessoa jurídica investidora domiciliada no que lhe são exigíveis.
+Brasil, julgue as alternativas abaixo, para então assinalar c) O empregador doméstico não se classifica, em virtude
+a opção correta. desta condição, como segurado obrigatório do Regime
+Geral de Previdência Social (RGPS).
+I. Os lucros auferidos por intermédio de controladas no
+exterior são tributados pelo regime de competência. d) Uma dona de casa, ainda que empregadora doméstica,
+caso não exerça qualquer atividade remunerada
+II. Permite-se a utilização de prejuízo da mesma empresa
+vinculante ao RGPS, poderá, caso deseje, filiar-se
+no exterior para compensar lucros nos exercícios
+como segurada facultativa.
+subsequentes, limitados a cinco anos.
+e) As contribuições do empregador doméstico somente
+III. Permite-se crédito sobre tributos retidos no exterior
+visam ao custeio das prestações previdenciárias
+sobre dividendos recebidos pela investidora no Brasil.
+concedidas aos empregados domésticos.
+IV. Permite-se a consolidação de lucros com prejuízos no
+exterior, por um período experimental de quatro anos,
+desde que a investida esteja localizada em país que
+mantenha acordo para troca de informações tributárias
+e não seja paraíso fiscal.
+a) Apenas I está correta.
+b) Apenas I e II estão corretas.
+c) Apenas I, II e IV estão corretas.
+d) Apenas II está correta.
+e) Todas as alternativas estão corretas.
+TODOS OS DIREITOS RESERVADOS. É vedada
+a reprodução total ou parcial desta prova, por
+qualquer meio ou processo. A violação de direitos
+autorais é punível como crime, com pena de
+prisão e multa (art. 184 e parágrafos do Código
+Penal), conjuntamente com busca e apreensão e
+indenizações diversas (arts. 101 a 110 da Lei nº
+9.610, de 19/02/98 – Lei dos Direitos Autorais).
+Concurso Público: Auditor-Fiscal da Receita Federal do Brasil - 2014 10 Prova 2 - Gabarito 1
+
+37- O entendimento do Supremo Tribunal Federal, no que toca 39- Sobre o entendimento do STF acerca da vedação da
+à imunidade de que gozam as entidades beneficentes de utilização, por parte da União, Estados, Distrito Federal e
+assistência social, é no sentido de que: Municípios, dos tributos com efeitos de confisco, pode-se
+afirmar que:
+a) entendem-se por serviços assistenciais as atividades
+continuadas que visem à melhoria de vida da população a) por veicular um conceito jurídico indeterminado, e
+e cujas ações, voltadas para as necessidades básicas, não havendo diretriz objetiva e genérica, aplicável a
+observem os objetivos, os princípios e as diretrizes todas as circunstâncias, é permitido aos Tribunais que
+estabelecidos em lei. procedam à avaliação dos excessos eventualmente
+b) o estabelecimento, como uma das condições de fruição praticados pelo Estado, com apoio no prudente critério
+de tal benefício por parte das entidades filantrópicas, do Juiz.
+da exigência de que possuam o certificado de Entidade b) a chamada ‘multa moratória’, que tem por objetivo
+Beneficente de Assistência Social – CEBAS, contraria sancionar o contribuinte que não cumpre suas
+o regime estabelecido na Constituição Federal. obrigações tributárias, prestigiando a conduta daqueles
+que pagam em dia seus tributos aos cofres públicos,
+c) a jurisprudência do STF é no sentido de afirmar a
+existência de direito adquirido ao regime jurídico da não possui caráter confiscatório, independentemente
+imunidade das entidades filantrópicas. de seu importe.
+d) a exigência de renovação periódica do CEBAS, por c) o isolado aumento da alíquota do tributo em dez
+parte das entidades filantrópicas, a cada três anos, pontos percentuais é suficiente para comprovar seu
+ofende o disposto na Constituição Federal. efeito de confisco.
+e) tratando-se de imunidade – que decorre, em função d) não é cabível, em sede de controle normativo abstrato,
+de sua natureza mesma, do próprio texto constitu- a possibilidade de o Supremo Tribunal Federal
+cional –, revela-se evidente a absoluta impossibilidade examinar se determinado tributo ofende, ou não, o
+jurídica de, mediante deliberação de índole legislativa, princípio constitucional da não confiscatoriedade.
+restringir a eficácia do preceito. e) leis estaduais que estipulam margens mínima e
+máxima das custas, dos emolumentos e da taxa
+38- Sobre a inscrição em dívida ativa tributária, assinale a
+judiciária e realizam uma disciplina progressiva das
+opção incorreta.
+alíquotas – somente sendo devido o pagamento
+dos valores elevados para as causas que envolvam
+a) A inscrição em dívida ativa, que se constitui no ato
+considerável vulto econômico – configuram ofensa ao
+de controle administrativo da legalidade, será feita,
+princípio constitucional do não confisco.
+no caso dos tributos de competência da União, pela
+Procuradoria da Fazenda Nacional.
+40- No tocante à responsabilidade pelo recolhimento das
+b) Trata-se do único ato de controle de legalidade, Contribuições Sociais Previdenciárias, pode-se afirmar
+efetuado sobre o crédito tributário já constituído, que que as empresas são responsáveis, exceto:
+se realiza pela apreciação crítica dos profissionais
+legalmente competentes. a) pela arrecadação, mediante desconto na remuneração
+paga, devida ou creditada, e pelo recolhimento da
+c) O exame prévio efetuado para a inscrição em dívida
+contribuição dos segurados, empregado e trabalhador
+ativa constitui uma garantia ao cidadão de que aquele
+avulso a seu serviço, observado o limite máximo do
+crédito, originário de uma obrigação não adimplida em
+salário de contribuição.
+tempo e forma devidos, foi devidamente apurado e
+teve sua existência confirmada por meio do controle b) pela arrecadação, mediante desconto, e pelo
+administrativo de sua legalidade e legitimidade. recolhimento da contribuição do produtor rural
+pessoa física e do segurado especial incidente
+d) Exige-se a notificação do sujeito passivo da lavratura
+sobre a comercialização da produção, quando
+da notificação do débito, da inscrição em dívida ativa
+adquirir ou comercializar o produto rural recebido em
+e da extração da respectiva certidão, sob pena de
+consignação, independentemente dessas operações
+nulidade.
+terem sido realizadas diretamente com o produtor ou
+e) A Fazenda Nacional pode, graças à autorização com o intermediário pessoa física.
+contida em Portaria Ministerial do Ministro de Estado
+c) pela retenção de 11% (onze por cento) sobre o
+da Fazenda, deixar de inscrever em Dívida Ativa da
+valor bruto da nota fiscal, da fatura ou do recibo de
+União débitos consolidados de um mesmo sujeito
+prestação de serviços executados mediante cessão
+passivo inferiores a determinado valor.
+de mão de obra ou empreitada, excetuada a hipótese
+de empregados em regime de trabalho temporário.
+d) pela arrecadação, mediante desconto, e pelo
+recolhimento da contribuição incidente sobre a receita
+bruta da realização de evento desportivo, devida pela
+associação desportiva que mantém equipe de futebol
+profissional, quando se tratar de entidade promotora
+de espetáculo desportivo.
+Concurso Público: Auditor-Fiscal da Receita Federal do Brasil - 2014 11 Prova 2 - Gabarito 1
+
+e) pela arrecadação, mediante desconto, e pelo IV. Não existe, porém, entidade tributária que se possa
+recolhimento da contribuição incidente sobre a receita dizer pura, no sentido de realizar tão somente a
+bruta decorrente de qualquer forma de patrocínio, fiscalidade ou a extrafiscalidade. Os dois objetivos
+de licenciamento de uso de marcas e símbolos, convivem, harmônicos, na mesma figura impositiva,
+de publicidade, de propaganda e transmissão de sendo apenas lícito verificar que, por vezes, um
+espetáculos desportivos, devida pela associação predomina sobre o outro.
+desportiva que mantém equipe de futebol profissional.
+a) Apenas I, II e IV estão corretas.
+41- Com a extinção do chamado Regime Tributário de b) Apenas I e IV estão corretas.
+Transição (RTT), foram efetuadas importantes alterações c) Apenas II e IV estão corretas.
+na legislação vigente sobre o Imposto de Renda das
+d) Apenas I, III e IV estão corretas.
+Pessoas Jurídicas (IRPJ), e sobre a Contribuição Social
+e) Todas as alternativas estão corretas.
+sobre o Lucro Líquido (CSLL). Entre as opções abaixo,
+assinale aquela que não constitui uma dessas alterações.
+43- A desoneração do ICMS – Imposto sobre Operações
+Relativas à Circulação de Mercadorias e sobre Prestações
+a) Tratamento dos efeitos provocados em razão da
+de Serviços de Transporte Interestadual e Intermunicipal
+alteração significativa na forma de contabilização
+e de Comunicação – das exportações, cuja finalidade é o
+do arrendamento mercantil (leasing) na Lei das SA,
+incentivo a estas, desonerando as mercadorias nacionais
+com o reconhecimento no ativo imobilizado do bem
+do seu ônus econômico, de modo a permitir que as
+arrendado, desde a formalização do contrato.
+empresas brasileiras exportem produtos, e não tributos
+b) Disciplinamento de ajustes decorrentes dos novos
+– imuniza as operações de exportação e assegura a
+métodos e critérios contábeis introduzidos em razão
+manutenção e o aproveitamento do montante do imposto
+da convergência das normas contábeis brasileiras aos
+(ICMS) cobrado nas operações e prestações anteriores.
+padrões internacionais.
+Consoante entendimento do STF sobre tal dispositivo,
+c) Estabelecimento de multa específica pela falta de podemos afirmar, exceto, que:
+apresentação da escrituração do livro de apuração do
+lucro real em meio digital, ou pela sua apresentação a) o aproveitamento dos créditos de ICMS, por ocasião
+com informações incorretas ou omissas, com base na da saída imune para o exterior, gera receita tributável
+capacidade contributiva da empresa. por parte da Cofins e da Contribuição para o PIS.
+d) Extinção da sistemática de ajustes em Livro Fiscal b) adquirida a mercadoria, a empresa exportadora pode
+para os ajustes do lucro líquido decorrentes do RTT. creditar-se do ICMS anteriormente pago, mas somente
+poderá transferir a terceiros o saldo credor acumulado
+e) Avaliação dos investimentos pela equivalência
+após a saída da mercadoria com destino ao exterior.
+patrimonial. A MP dispõe sobre o registro separado
+do valor decorrente da avaliação ao valor justo dos c) sob o específico prisma constitucional, receita bruta
+ativos líquidos da investida (mais-valia) e a diferença pode ser definida como o ingresso financeiro que se
+decorrente de rentabilidade futura (goodwill). integra no patrimônio na condição de elemento novo e
+positivo, sem reservas ou condições.
+42- Sobre a extrafiscalidade, julgue os itens a seguir,
+d) o aproveitamento de créditos de ICMS, por ocasião
+classificando-os como certos ou errados. Em seguida,
+da saída imune para o exterior, constitui mera
+assinale a opção correta.
+recuperação do ônus econômico advindo do ICMS,
+I. Na medida em que se pode, através do manejo das assegurada expressamente pela Constituição Federal.
+alíquotas do imposto de importação, onerar mais e) o conceito de receita, acolhido pela Constituição
+ou menos o ingresso de mercadorias estrangeiras Federal, não se confunde com o conceito contábil.
+no território nacional, até o ponto de inviabilizar
+economicamente determinadas operações, revela-se
+o potencial de tal instrumento tributário na condução e
+no controle do comércio exterior.
+II. Por meio da tributação extrafiscal, não pode o Estado
+intervir sobre o domínio econômico, manipulando ou
+orientando o comportamento dos destinatários da
+norma a fim de que adotem condutas condizentes
+com os objetivos estatais.
+III. A extrafiscalidade em sentido próprio engloba as
+normas jurídico-fiscais de tributação (impostos e
+agravamento de impostos) e de não tributação
+(benefícios fiscais).
+Concurso Público: Auditor-Fiscal da Receita Federal do Brasil - 2014 12 Prova 2 - Gabarito 1
+
+44- Sobre o princípio constitucional da solidariedade, 45- Sobre a suspensão do IPI – Imposto sobre Produtos
+próprio do direito previdenciário, julgue os itens a seguir, Industrializados, incidente sobre matérias-primas,
+classificando-os como certos ou errados. Em seguida, produtos intermediários e material de embalagem,
+assinale a opção correta. adquiridos por pessoas jurídicas preponderantemente
+exportadoras, é incorreto afirmar que:
+I. A solidariedade é a justificativa elementar para a
+compulsoriedade do sistema previdenciário, pois a) considera-se pessoa jurídica preponderantemente
+os trabalhadores são coagidos a contribuir em exportadora aquela cuja receita bruta decorrente
+razão da cotização individual ser necessária para a de exportação para o exterior, no ano-calendário
+manutenção de toda a rede protetiva, e não para a imediatamente anterior ao da aquisição, houver sido
+tutela do indivíduo, isoladamente considerado. superior a 70% (setenta por cento) de sua receita bruta
+total de venda de bens e serviços no mesmo período,
+II. A solidariedade é pressuposto para a ação cooperativa
+da sociedade, sendo essa condição fundamental excluídos os impostos e contribuições incidentes
+para a materialização do bem-estar social, com a sobre a venda.
+necessária redução das desigualdades sociais. b) o direito à aquisição com suspensão do IPI
+III. É a solidariedade que justifica a cobrança de fica condicionado ao registro prévio perante a
+contribuições pelo aposentado que volta a trabalhar. Superintendência Regional da Receita Federal
+(SRRF) do domicílio da matriz da pessoa jurídica,
+IV. A solidariedade impede a adoção de um sistema
+formalizado por meio de solicitação do interessado.
+de capitalização pura em todos os segmentos da
+previdência social. c) tal benefício tanto pode beneficiar as saídas de
+estabelecimento industrial localizado no país, como
+as importações diretamente efetuadas pelas pessoas
+a) Apenas I está correta. jurídicas preponderantemente exportadoras das
+b) Apenas I e II estão corretas. matérias-primas, produtos intermediários e materiais
+de embalagem.
+c) Apenas I, II e III estão corretas.
+d) a competência para o deferimento do registro prévio
+d) Apenas II e III estão corretas.
+é do Superintendente Regional da Receita Federal
+e) Todos os itens estão corretos.
+que jurisdicione o estabelecimento matriz da pessoa
+jurídica.
+e) o registro prévio como pessoa jurídica preponde-
+rantemente exportadora produzirá efeitos a partir da
+assinatura do ato de concessão, e será definitivo para
+todo o período em que prevista a produção dos seus
+efeitos.
+TODOS OS DIREITOS RESERVADOS. É vedada
+a reprodução total ou parcial desta prova, por
+qualquer meio ou processo. A violação de direitos
+autorais é punível como crime, com pena de
+prisão e multa (art. 184 e parágrafos do Código
+Penal), conjuntamente com busca e apreensão e
+indenizações diversas (arts. 101 a 110 da Lei nº
+9.610, de 19/02/98 – Lei dos Direitos Autorais).
+Concurso Público: Auditor-Fiscal da Receita Federal do Brasil - 2014 13 Prova 2 - Gabarito 1
+
+LEGISLAÇÃO TRIBUTÁRIA 47- Julgue os itens abaixo e, em seguida, assinale a opção
+correta.
+46- Assinale a opção incorreta.
+I. As hipóteses legalmente previstas como distribuição
+a) O Programa Nacional de Apoio à Atenção da Saúde da
+disfarçada de lucros constituem presunção relativa,
+Pessoa com Deficiência (Pronas) suspende a exigência
+isto é, a pessoa jurídica pode obter a revisão da
+de Imposto sobre Produtos Industrializados incidente
+presunção se lograr comprovar que o negócio
+sobre produtos destinados à industrialização de
+supostamente fraudulento, simulado ou inexistente
+equipamentos e aparelhos necessários à reabilitação
+foi realizado no seu interesse e em condições
+de pessoas com deficiência, desde que cumpridas as
+estritamente comutativas.
+condições legais impostas ao contribuinte.
+II. Se uma empresa domiciliada no Brasil obtém
+b) Os valores percebidos a título de bolsa pela
+empréstimo de sua matriz domiciliada no exterior,
+lei instituidora do Programa Mais Médicos não
+poderá deduzir os juros a ela pagos, para fins de
+caracterizam contraprestação de serviços para fins determinação do lucro real, desde que estejam de
+tributários, ficando isentos do pagamento de Imposto
+acordo com o contrato registrado no Banco Central do
+de Renda da Pessoa Física.
+Brasil, não se admitindo prova de que os juros pagos
+c) Os valores percebidos a título de bolsa pela são inferiores aos contratados.
+participação dos servidores das redes públicas de
+III. A dedução dos custos e encargos relativos a bens
+educação profissional nas atividades do Programa
+importados de pessoa jurídica domiciliada no exterior
+Nacional de Acesso ao Ensino Técnico e Emprego
+para fins de determinação do lucro real está limitada
+(Pronatec) não caracterizam contraprestação de
+a montante que não exceda o preço determinado
+serviços para fins tributários, ficando isentos do
+pela aplicação de um dos métodos previstos em lei
+pagamento de Imposto de Renda da Pessoa Física.
+para determinação dos preços de transferência, sob
+d) O Regime Especial de Incentivo a Computadores para pena de o excedente ser adicionado ao lucro líquido,
+Uso Educacional (Reicomp) suspende a exigência para determinação do lucro real da pessoa jurídica
+de Imposto sobre Produtos Industrializados incidente domiciliada no Brasil.
+sobre produtos destinados à industrialização de
+IV. Se o preço médio dos bens exportados por empresa
+equipamentos de informática, desde que cumpridas
+domiciliada no Brasil a pessoa controlada domiciliada
+as condições legais impostas ao contribuinte.
+no exterior for superior ao preço médio praticado
+e) Os valores percebidos a título de bolsa pelos médicos na venda dos mesmos bens no mercado interno,
+residentes não caracterizam contraprestação de considerando havida identidade de períodos e
+serviços para fins tributários, ficando isentos do similaridade de condições de pagamento, a receita
+pagamento de Imposto de Renda da Pessoa Física. assim auferida fica sujeita a arbitramento, presumindo-
+se que os preços foram manipulados.
+a) Apenas os itens I e II estão corretos.
+b) Apenas o item IV está errado.
+c) Apenas os itens II, III e IV estão errados.
+d) Apenas os itens I, III e IV estão corretos.
+e) Apenas o item III está errado.
+48- São imunes da incidência do Imposto sobre Produtos
+Industrializados, exceto:
+a) o ouro, quando definido em lei como ativo financeiro
+ou instrumento cambial.
+b) os livros, jornais e periódicos e o papel destinado à
+sua impressão.
+c) os produtos industrializados destinados ao exterior.
+d) as aeronaves de uso militar vendidas à União.
+e) a energia elétrica, derivados do petróleo, combustíveis
+e minerais do País.
+Concurso Público: Auditor-Fiscal da Receita Federal do Brasil - 2014 14 Prova 2 - Gabarito 1
+
+49- Considere a situação hipotética narrada: 50- Considere a situação hipotética narrada:
+“João dos Santos trabalhou, de 1990 a 2012, na Centro- “Em decorrência de condenação transitada em julgado
+Oeste Caboclo S.A., a qual, tanto quanto João e demais em seu favor, em 2012, pela Justiça Federal, Maria Lúcia
+empregados contribuíram, durante todo o período do recebeu, em 2013, quantia relativa ao pagamento de
+contrato de trabalho de João, para plano privado de pensões que deveria ter recebido durante os meses de
+previdência complementar, especialmente instituído em junho de 2008 a julho de 2011.”
+prol desses trabalhadores. Em 2013, João se aposentou
+pelo regime geral de previdência social, ao tempo em que De acordo com a legislação tributária, assinale a opção
+se desligou do plano privado de previdência complementar, correta.
+momento em que dele recebeu verba relativa a resgate.”
+a) Maria Lúcia deve ter sofrido retenção relativa ao
+Imposto de Renda incidente sobre essa quantia,
+De acordo com a legislação tributária em vigor, assinale a
+mediante aplicação da alíquota vigente no mês de
+opção correta.
+pagamento e correspondente à faixa equivalente ao
+a) João não está obrigado a recolher Imposto de total recebido, dividido pelo número de meses em
+Renda sobre a parcela do resgate correspondente atraso, acrescendo-se atualização monetária contada
+ao montante de contribuições por ele vertidas à de cada competência vencida até o dia do pagamento,
+previdência privada durante seu contrato de trabalho, respeitadas as faixas de isenção.
+porque tal parcela não representa riqueza nova no b) Maria Lúcia deve declarar esse rendimento na sua
+patrimônio de João, mas apenas devolução de renda Declaração de Ajuste Anual em 2014, momento a
+já tributada. partir do qual o tributo se torna exigível, mantido seu
+b) João tem direito a excluir da incidência do Imposto de direito adquirido a pagar o Imposto de Renda incidente
+Renda a parcela do valor de resgate que corresponder sobre essa quantia proporcionalizado entre os anos
+às contribuições por ele vertidas à previdência privada de 2014 a 2017, de modo a compensá-la pelo atraso
+entre 1990 e 1995. no recebimento da verba devida desde 2008.
+c) João deve oferecer todo o valor recebido a título de c) Maria Lúcia não está obrigada a pagar Imposto de
+resgate à tributação por ocasião da Declaração de Renda sobre essa quantia, por se tratar de verba com
+Ajuste Anual em 2014, porque tal riqueza representa natureza indenizatória e, portanto, não tributável.
+acréscimo ao patrimônio dele, pouco importando que d) Maria Lúcia deve ter sofrido retenção do Imposto de
+já tenha sido tributada quando do recebimento dos Renda no momento do recebimento dessa quantia,
+salários. calculado mediante utilização de tabela progressiva,
+d) João está dispensado de recolher Imposto de Renda resultante da multiplicação da quantidade de meses
+sobre os valores correspondentes ao resgate, e relativos à pensão em atraso pelos valores constantes
+a Centro-Oeste Caboclo S.A. goza de imunidade da tabela progressiva mensal correspondente ao mês
+tributária do Imposto de Renda Pessoa Jurídica, de recebimento.
+conforme decidido em precedentes do Supremo e) Maria Lúcia não está obrigada a pagar Imposto de
+Tribunal Federal. Renda sobre a parte dessa quantia que corresponder
+e) João deve pagar Imposto de Renda sobre o resgate, à pensão que deveria ter recebido no ano de 2008,
+mas tem direito a repetir indébito tributário relativo porque sobre ela ocorreu a decadência do direito da
+ao Imposto de Renda por ele pago nos cinco anos União.
+anteriores ao desligamento, no que corresponder
+ao valor por ele destinado à previdência privada
+nesse período, em virtude da declaração de
+inconstitucionalidade de norma que vedava a
+dedutibilidade da contribuição vertida à previdência
+privada da base de cálculo do Imposto de Renda
+devido por pessoas físicas.
+TODOS OS DIREITOS RESERVADOS. É vedada
+a reprodução total ou parcial desta prova, por
+qualquer meio ou processo. A violação de direitos
+autorais é punível como crime, com pena de
+prisão e multa (art. 184 e parágrafos do Código
+Penal), conjuntamente com busca e apreensão e
+indenizações diversas (arts. 101 a 110 da Lei nº
+9.610, de 19/02/98 – Lei dos Direitos Autorais).
+Concurso Público: Auditor-Fiscal da Receita Federal do Brasil - 2014 15 Prova 2 - Gabarito 1
+
+51- Julgue os itens abaixo e, em seguida, assinale a opção 52- Considere a situação hipotética narrada:
+correta.
+“Pablo é brasileiro e vive no exterior há alguns anos, em
+I. Segundo entendimento recente do Supremo Tribunal
+país que tributa a renda da pessoa física em percentual
+Federal, o valor cobrado a título de ressarcimento de
+muito superior à tributação brasileira. Pablo mantém
+custos para utilização do selo especial de emissão
+fortes laços com o Brasil, para onde envia, mensalmente,
+oficial para controle do Imposto sobre Produtos
+os produtos artesanais por ele desenvolvidos, recebendo
+Industrializados detém natureza jurídica tributária de
+justa contraprestação da Jeremias Artesanato Mundial
+contribuição de intervenção no domínio econômico,
+Ltda., revendedora exclusiva de sua produção, com sede
+motivo pelo qual está reservado a lei em sentido
+no município de Salvador. Além disso, Pablo possui imóvel
+estrito.
+na cidade de Manaus, em razão do qual recebe aluguéis
+II. A legislação tributária impõe obrigação acessória mensais, e presta serviços de consultoria para Matias
+consistente na aplicação de selo especial de emissão Turismo Pantanal Ltda., empresa sediada no município
+oficial para controle de determinados produtos sujeitos de Campo Grande. Ano passado, os pais de Pablo
+ao Imposto sobre Produtos Industrializados. faleceram, deixando joias e imóveis no Rio de Janeiro,
+III. A exigência legal de utilização de selos para o tudo vendido pela sua irmã, Paola, que, em acordo com o
+controle da produção de algumas mercadorias irmão, enviou-lhe a metade da herança que lhe cabia.”
+sujeitas ao Imposto sobre Produtos Industrializados
+foi recentemente revogada por lei que instituiu, em De acordo com a legislação tributária em vigor, assinale a
+substituição ao selo, a obrigatoriedade de utilização da opção correta.
+nuvem digital para controle de mercadorias, que capta
+a) Desde que Pablo tenha quitado os tributos devidos
+imagens da produção e transporte das mercadorias
+até a data de sua saída definitiva do Brasil, deve
+em tempo real.
+receber todos os rendimentos acima descritos livres
+IV. A legislação tributária impõe obrigação acessória
+de Imposto de Renda, já que não é domiciliado nem
+consistente na instalação de equipamentos contadores
+residente no Brasil.
+de produção, que possibilitem a identificação do
+b) Independentemente de ser ou não domiciliado ou
+tipo de produto, de embalagem e de sua marca
+residente no Brasil, Pablo está obrigado ao Imposto
+comercial, ficando os contribuintes obrigados ao
+de Renda no Brasil tanto quanto e tal como aqueles
+ressarcimento pelo custo necessário à instalação
+cidadãos que aqui residem, por ser brasileiro e porque
+desses equipamentos na linha de produção.
+está auferindo riqueza produzida no Brasil.
+a) Apenas o item II está correto. c) Os valores enviados por Jeremias Artesanato Mundial
+Ltda., em razão da venda do artesanato, assim como
+b) Apenas os itens II e III estão corretos.
+os valores dos aluguéis e aqueles decorrentes da
+c) Apenas o item III está correto.
+prestação de serviços à Matias Turismo Pantanal S.A.,
+d) Apenas o item IV está errado. que forem remetidos a Pablo no exterior, devem sofrer
+e) Apenas os itens I e III estão errados. incidência do Imposto de Renda na fonte, ficando a
+remessa do quinhão da herança pertencente a Pablo
+dispensada do recolhimento desse tributo.
+d) Os rendimentos acima descritos que tiverem sido
+recebidos por Pablo após requerimento e saída
+definitiva e regular do País ficam todos sujeitos à
+tributação exclusiva na fonte a título de Imposto de
+Renda Pessoa Física.
+e) Deve ser retido pelas fontes o valor correspondente ao
+Imposto de Renda incidente sobre a herança e sobre
+os aluguéis, ficando os valores enviados por Jeremias
+Artesanato Mundial Ltda., em razão da venda do
+artesanato, e os enviados em razão dos serviços
+prestados à Matias Turismo Pantanal S.A., livres de
+Imposto de Renda no Brasil por não consubstanciarem
+rendimento de trabalho realizado neste País.
+Concurso Público: Auditor-Fiscal da Receita Federal do Brasil - 2014 16 Prova 2 - Gabarito 1
+
+53- Leia o texto abaixo: 54- Caracteriza omissão de receita, e não mera presunção de
+omissão de receita, constituindo prova suficiente para o
+“Brasília, 12 de novembro de 2013 - Foi publicada hoje no lançamento do Imposto de Renda em desfavor da pessoa
+Diário Oficial da União a Medida Provisória n. 627, de 11 jurídica:
+de novembro de 2013, que revoga o Regime Tributário de
+a) falta de emissão de nota fiscal ou documento
+Transição (RTT), instituído pela Lei n. 11.941, de 27 de
+equivalente por ocasião da efetivação das vendas de
+maio de 2009, e que dispõe sobre a tributação dos lucros
+mercadorias.
+auferidos no exterior por pessoa jurídica e física residente
+ou domiciliada no Brasil. A MP tem como objetivo a b) falta de escrituração de pagamentos efetuados.
+adequação da legislação tributária à legislação societária c) manutenção de obrigações já pagas registradas no
+e, assim, estabelecer os ajustes que devem ser efetuados passivo.
+em livro fiscal para a apuração da base de cálculo do
+d) divergência entre a quantidade de matéria-prima
+Imposto sobre a Renda da Pessoa Jurídica (IRPJ) e
+registrada na entrada e a soma da quantidade de
+da Contribuição Social sobre o Lucro Líquido (CSLL) e,
+mercadorias registradas na saída com os produtos em
+consequentemente, extinguindo o RTT.”
+estoque.
+(Disponível em: <http://www.receita.fazenda.gov.br/AutomaticoSRFsinot/
+e) diferença de valores no confronto entre a movimentação
+2013/11/12/2013_11_12_17_08_20_257949642.html>)
+bancária contabilizada e a receita auferida registrada.
+Assinale a opção não prevista pela Medida Provisória n. 627,
+55- Leia o texto abaixo:
+de 11 de novembro de 2013.
+a) Não incidência de Imposto de Renda sobre dividendos "Anápolis-GO (17 de outubro de 2013) - O ministro do
+efetivamente pagos até 11/11/2013, com base em Desenvolvimento, Indústria e Comércio Exterior disse que
+resultados apurados pela pessoa jurídica entre o regime automotivo em vigor desde janeiro de 2013 está
+01/01/2008 e 31/12/2013, em valor superior ao lucro atingindo os objetivos de atrair tecnologia para o Brasil.
+apurado com base nos critérios contábeis vigentes em "Com o Inovar-Auto, estamos conseguindo atualizar
+31/12/2007. nossas plantas industriais", disse, durante inauguração
+b) Variação do momento do pagamento do Imposto de de uma linha de veículos em fábrica, em Anápolis-GO, na
+Renda da Pessoa Jurídica controladora domiciliada manhã desta quinta-feira. Desde o lançamento do regime
+no Brasil, incidente sobre a parcela do ajuste do valor automotivo, 11 montadoras anunciaram a construção
+do investimento equivalente aos lucros auferidos por ou ampliação de plantas industriais e a vinda para o
+controlada no exterior, de acordo com a localização, ou Brasil. O investimento anunciado desde então já soma
+não, da controlada em país com tributação favorecida. R$ 8,3 bilhões, parte dele para a produção de veículos
+do segmento de luxo. O objetivo do governo federal ao
+c) Faculdade de extinção do Regime Tributário de
+lançar o plano é produzir carros mais econômicos e mais
+Transição a partir de janeiro de 2014 e obrigatoriedade
+eficientes do ponto de vista energético e aumentar a
+de extinção do Regime Tributário de Transição a partir
+exportação de veículos.”
+de janeiro de 2015, vedada utilização simultânea dos
+dois regimes por uma mesma pessoa jurídica. (Texto adaptado. Disponível em:
+<http://www.mdic.gov.br/sitio/interna/noticia.php?area=1&noticia=12745>)
+d) Proibição de utilização do ágio por rentabilidade futura
+(goodwill) relativo à participação societária extinta em Com base na legislação tributária, assinale a opção
+decorrência de fusão, incorporação ou cisão, quando correta quanto ao Programa de Incentivo à Inovação
+apurado em operação de substituição de ações ou Tecnológica e Adensamento da Cadeia Produtiva de
+de quotas de participação societária, para fins de Veículos Automotores (Inovar-Auto).
+determinação do lucro real da pessoa jurídica.
+a) O Inovar-Auto é exemplo de anomalia típica do Imposto
+e) Garantia do direito à utilização do ágio interno como
+sobre Produtos Industrializados, pois desonera a
+despesa dedutível para fins de apuração do lucro real
+cadeia nacional, reservando toda incidência tributária
+da pessoa jurídica.
+para o momento da exportação dos veículos.
+b) O Inovar-Auto é exemplo de seletividade invertida
+do Imposto sobre Produtos Industrializados, pois
+desonera a produção de itens supérfluos, como carros
+de luxo, ao tempo em que aumenta a incidência do
+tributo sobre veículos utilitários de uso coletivo, tais
+TODOS OS DIREITOS RESERVADOS. É vedada como os ônibus.
+a reprodução total ou parcial desta prova, por
+c) Mediante o cumprimento de certas condições, o Inovar-
+qualquer meio ou processo. A violação de direitos
+Auto concede ao contribuinte beneficiado crédito
+autorais é punível como crime, com pena de
+presumido de Imposto sobre Produtos Industrializados
+prisão e multa (art. 184 e parágrafos do Código
+e dedutibilidade de percentual investido em tecnologia
+Penal), conjuntamente com busca e apreensão e
+do Imposto de Renda da Pessoa Jurídica.
+indenizações diversas (arts. 101 a 110 da Lei nº
+9.610, de 19/02/98 – Lei dos Direitos Autorais).
+Concurso Público: Auditor-Fiscal da Receita Federal do Brasil - 2014 17 Prova 2 - Gabarito 1
+
+d) Assim como em outras políticas públicas, tais como COMÉRCIO INTERNACIONAL
+o Programa Nacional de Apoio à Atenção Oncológica
+(Pronon), o Inovar-Auto busca metas alheias à 56- A Lei n. 10.336, de 19 de dezembro de 2001, instituiu
+arrecadação em troca da dedutibilidade de percentuais a Cide-Combustíveis, que é uma Contribuição de
+de certas despesas e custos do Imposto de Renda da Intervenção no Domínio Econômico. Sobre a Cide-
+Pessoa Jurídica e suspensão da exigência do Imposto Combustíveis, é incorreto afirmar que:
+sobre Produtos Industrializados.
+a) a Cide-Combustíveis tem como fatos geradores as
+e) Mediante o cumprimento de certas condições, o operações de comercialização no mercado interno e
+Inovar-Auto concede ao contribuinte beneficiado a a importação de combustíveis.
+suspensão de Imposto sobre Produtos Industrializados
+b) é isenta da Cide-Combustíveis a nafta petroquímica,
+incidente no desembaraço aduaneiro de alguns
+importada ou adquirida no mercado interno, destinada
+veículos importados.
+à elaboração de quaisquer produtos petroquímicos.
+c) são ainda isentos da Cide-Combustíveis os produtos
+vendidos a empresa comercial exportadora com o fim
+específico de exportação para o exterior.
+d) a Cide incide sobre álcool etílico combustível destinado
+a consumo no País.
+e) é responsável solidário pela Cide o adquirente de
+mercadoria de procedência estrangeira, no caso
+de importação realizada por sua conta e ordem, por
+intermédio de pessoa jurídica importadora.
+57- Sobre a Tarifa Externa Comum (TEC), é incorreto afirmar
+que:
+a) pelo regime de ex-tarifário, pode haver redução da
+TEC para bens de capital, inicialmente por cinco
+anos, para projetos de investimento aprovados pelas
+Autoridades Nacionais do Mercosul.
+b) faculta-se à Comissão de Comércio do MERCOSUL
+(CCM) a adoção de medidas específicas de
+redução de alíquota da TEC tendentes a garantir
+um abastecimento normal e fluido de produtos nos
+Estados Partes.
+c) pode haver redução da TEC em razão de
+desabastecimento de produção regional de uma
+matéria-prima para determinado insumo, ainda que
+exista produção regional de outra matéria-prima
+para insumo similar mediante uma linha de produção
+alternativa.
+d) o regime de ex-tarifário permite a redução temporária
+da alíquota do Imposto de Importação, para 2%,
+por dois anos, de Bens de Capital (BK) e Bens de
+Informática e de Telecomunicações (BIT), assim como
+de suas partes, peças e componentes, quando não
+houver produção nacional.
+e) o Brasil pode incluir até 100 códigos NCM em sua Lista
+de Exceção até 31 de dezembro de 2015, mas deve
+valorizar a oferta exportável existente no MERCOSUL.
+TODOS OS DIREITOS RESERVADOS. É vedada
+a reprodução total ou parcial desta prova, por
+qualquer meio ou processo. A violação de direitos
+autorais é punível como crime, com pena de
+prisão e multa (art. 184 e parágrafos do Código
+Penal), conjuntamente com busca e apreensão e
+indenizações diversas (arts. 101 a 110 da Lei nº
+9.610, de 19/02/98 – Lei dos Direitos Autorais).
+Concurso Público: Auditor-Fiscal da Receita Federal do Brasil - 2014 18 Prova 2 - Gabarito 1
+
+58- Sobre a Organização Mundial do Comércio (OMC), pode- 60- Sobre a aplicação de medidas de defesa comercial no
+se afirmar: Brasil, é incorreto afirmar que:
+a) com o final da Rodada Uruguai, encerrou-se a validade a) as medidas de salvaguarda definitivas serão aplicadas
+do GATS, permitindo maior liberalização mundial para exclusivamente como elevação do imposto de
+o comércio de serviços. importação, por meio de adicional à TEC, sob a forma
+b) o Brasil não foi membro fundador do GATT, em razão de alíquota ad valorem.
+da oposição do Governo Vargas à cláusula do padrão- b) ao Departamento de Defesa Comercial (DECOM),
+ouro. compete examinar a procedência e o mérito de
+c) apesar de avanços modestos, a reunião ministerial de petições de abertura de investigações de dumping, de
+Bali conseguiu alcançar um Acordo de Facilitação de subsídios e de salvaguardas, com vistas à defesa da
+Comércio. produção doméstica.
+d) a Rodada Uruguai não foi concluída em razão da c) as medidas compensatórias têm como objetivo
+oposição da Índia quanto ao patenteamento de compensar subsídio concedido, direta ou
+medicamentos. indiretamente, no país exportador, para a fabricação,
+produção, exportação ou ao transporte de qualquer
+e) em razão do acordo de Bali no acordo de quotas
+produto, cuja exportação ao Brasil cause dano à
+agrícolas, o Brasil encerrou o contencioso do algodão
+indústria doméstica.
+contra os Estados Unidos.
+d) o conceito de prejuízo grave é relevante para as
+59- Sobre os regimes aduaneiros no Brasil, é incorreto afirmar medidas de salvaguarda, e deve ser compreendido
+que: como a deterioração geral significativa da situação de
+uma determinada indústria doméstica.
+a) na Admissão Temporária de máquinas e equipa-
+e) não se aplicarão medidas de salvaguarda contra
+mentos para utilização econômica, sob a forma de
+produto procedente de países em desenvolvimento,
+arrendamento operacional, aluguel ou empréstimo,
+quando a parcela que lhe corresponde nas
+ocorre suspensão parcial de tributos e pagamento
+importações do produto considerado não for superior
+proporcional ao tempo de permanência no País.
+a 3% e a participação do conjunto dos países em
+b) a extinção do regime de admissão temporária pode
+desenvolvimento não represente mais do que 9% das
+ocorrer com a destruição do bem, às expensas do
+importações do produto considerado.
+interessado.
+c) nos portos secos, a execução das operações e a 61- Sobre a aplicação de medidas antidumping, é incorreto
+prestação dos serviços conexos serão efetivadas afirmar que:
+mediante o regime de permissão, salvo quando
+a) compete à Câmara de Comércio Exterior (Camex)
+os serviços devam ser prestados em porto seco
+homologar ou prorrogar compromissos de preços.
+instalado em imóvel pertencente à União, caso em
+que será adotado o regime de concessão precedido b) caberá à Secretaria de Comércio Exterior conceder o
+da execução de obra pública. status de economia de mercado para fins de defesa
+comercial.
+d) o regime especial de entreposto aduaneiro na
+importação é o que permite a armazenagem de c) a Camex tem competência para suspender a
+mercadoria estrangeira em recinto alfandegado de uso exigibilidade de direito antidumping definitivo aplicado,
+público, com suspensão do pagamento dos impostos mediante a exigência de depósito em dinheiro ou
+federais, mas com incidência da contribuição para o fiança bancária.
+PIS/PASEP-Importação e da COFINS-Importação. d) considera-se “produto similar” o produto idêntico,
+e) o regime de exportação temporária para aperfeiçoa- igual sob todos os aspectos ao produto objeto da
+mento passivo é o que permite a saída, do País, investigação ou, na sua ausência, outro produto que,
+por tempo determinado, de mercadoria nacional embora não exatamente igual sob todos os aspectos,
+ou nacionalizada, para ser submetida a operação apresente características muito próximas às do
+de transformação, elaboração, beneficiamento ou produto objeto da investigação.
+montagem, no exterior, e a posterior reimportação, e) a margem de dumping constitui a diferença entre o
+sob a forma do produto resultante, com pagamento valor normal e o preço de exportação.
+dos tributos sobre o valor agregado.
+Concurso Público: Auditor-Fiscal da Receita Federal do Brasil - 2014 19 Prova 2 - Gabarito 1
+
+62- Ao considerar o controle administrativo da Receita Federal LEGISLAÇÃO ADUANEIRA
+do Brasil sobre importações, assinale a opção incorreta.
+63- Sobre os Regimes Aduaneiros Especiais, analise os itens
+a) Toda mercadoria submetida a despacho de importação a seguir e, em seguida, assinale a opção correta.
+está sujeita ao controle do correspondente valor
+aduaneiro, que deve considerar inclusive o Acordo de I. O regime aduaneiro especial de admissão temporária
+Valoração Aduaneira da OMC. com suspensão total do pagamento de tributos permite
+a importação de bens que devam permanecer no País
+b) No valor aduaneiro não serão incluídos os custos de
+durante prazo fixado. A legislação prevê, como uma
+transporte e seguro, desde que estejam destacados
+das condições para a concessão do mencionado
+do preço efetivamente pago ou a pagar pelas
+regime, que os bens sejam importados com cobertura
+mercadorias importadas, na respectiva documentação
+cambial.
+comprobatória.
+II. Os bens admitidos temporariamente no País para
+c) A utilização do método do valor de transação nas
+utilização econômica ficam sujeitos ao pagamento
+operações comerciais entre pessoas vinculadas
+dos impostos federais, da contribuição para o PIS/
+somente será permitida quando a vinculação não tiver
+PASEP-Importação e da COFINS-Importação,
+influenciado o preço efetivamente pago ou a pagar
+proporcionalmente ao seu tempo de permanência no
+pelas mercadorias importadas.
+território aduaneiro. A referida proporcionalidade será
+d) A determinação do valor aduaneiro, mediante a obtida pela aplicação do percentual de um por cento,
+aplicação do método previsto no artigo 7 do Acordo relativamente a cada mês compreendido no prazo de
+de Valoração Aduaneira, poderá ser realizada com concessão do regime, sobre o montante dos tributos
+base em avaliação pericial, desde que fundamentada originalmente devidos.
+em dados objetivos e quantificáveis e observado o
+III. No Regime de Trânsito Aduaneiro, objetivando garantir
+princípio da razoabilidade.
+o pagamento dos créditos tributários correspondentes,
+e) Os encargos relativos a assistência técnica da quando a constatação de extravio ou avaria ocorrer no
+mercadoria importada, executadas após a importação, local de origem, a autoridade aduaneira não poderá
+ainda que destacados, serão incluídos no valor permitir o trânsito aduaneiro da mercadoria avariada
+aduaneiro. ou da partida com extravio.
+IV. Poderá ser concedida autorização às sedes de
+Municípios caracterizados como cidades gêmeas de
+cidades estrangeiras na linha de fronteira do Brasil, a
+critério da autoridade competente, para a instalação
+de lojas francas para a venda de mercadoria nacional
+ou estrangeira contra pagamento em moeda nacional
+ou estrangeira. A venda de mercadoria nas referidas
+lojas francas somente será autorizada à pessoa física.
+a) Estão corretos somente os itens I e II.
+b) Estão corretos somente os itens I e III.
+c) Estão corretos somente os itens II e IV.
+d) Estão corretos somente os itens III e IV.
+e) Todos os itens estão corretos.
+TODOS OS DIREITOS RESERVADOS. É vedada
+a reprodução total ou parcial desta prova, por
+qualquer meio ou processo. A violação de direitos
+autorais é punível como crime, com pena de
+prisão e multa (art. 184 e parágrafos do Código
+Penal), conjuntamente com busca e apreensão e
+indenizações diversas (arts. 101 a 110 da Lei nº
+9.610, de 19/02/98 – Lei dos Direitos Autorais).
+Concurso Público: Auditor-Fiscal da Receita Federal do Brasil - 2014 20 Prova 2 - Gabarito 1
+
+64- Recentemente, o Supremo Tribunal Federal exarou 65- Acerca da base de cálculo do Imposto de Importação,
+importante decisão sobre a base de cálculo do PIS/ Valoração Aduaneira e Regime de Tributação Unificada,
+PASEP-Importação e da COFINS-Importação, conforme analise os itens a seguir e, em seguida, assinale a opção
+se verifica do julgamento do Recurso Extraordinário correta.
+n. 559.937/Rio Grande do Sul. De acordo com essa
+I. Toda mercadoria submetida a despacho de
+paradigmática decisão, analise os itens a seguir e, em
+importação está sujeita ao controle do correspondente
+seguida, assinale a opção correta.
+valor aduaneiro. Esse controle consiste na verificação
+I. A referência ao “valor aduaneiro” no art. 149, § 2º, da conformidade do valor aduaneiro declarado pelo
+III, “a”, da Constituição Federal implicou utilização de importador com as regras estabelecidas no Acordo
+expressão com sentido técnico inequívoco, porquanto de Valoração Aduaneira. Integram o valor aduaneiro,
+já era utilizada pela legislação tributária para indicar a independentemente do método de valoração utilizado,
+base de cálculo do Imposto de Importação. o custo de transporte da mercadoria importada até
+II. A Lei n. 10.865, de 30 de abril de 2004, ao instituir o porto ou o aeroporto alfandegado de descarga ou
+o PIS/PASEP-Importação e a COFINS-Importação, o ponto de fronteira alfandegado onde devam ser
+alargou, inovou, alterou o conceito de valor aduaneiro, cumpridas as formalidades de entrada no território
+de modo que passasse a abranger, para fins de aduaneiro. Também integram o aludido valor
+apuração de tais contribuições, outras grandezas nele aduaneiro os gastos relativos à carga, à descarga e
+não contidas. ao manuseio, associados ao transporte da mercadoria
+importada, até a chegada aos locais acima referidos.
+III. O gravame das operações de importação se dá como
+concretização do princípio da isonomia. II. O Acordo de Valoração Aduaneira indica seis métodos
+para o procedimento de valoração aduaneira, cuja
+IV. A Corte julgou inconstitucional a seguinte parte do art.
+utilização deve ser sequencial e por exclusão. Assim,
+7º, inciso I da Lei n. 10.865, de 30 de abril de 2004:
+não sendo possível a determinação do valor aduaneiro
+“acrescido do valor do Imposto sobre Operações
+pelo método do valor de transação ajustado, deve-
+Relativas à Circulação de Mercadorias e sobre
+se passar para o método do valor de transação de
+Prestação de Serviços de Transporte Interestadual e
+produtos similares.
+Intermunicipal e de Comunicação – ICMS incidente
+no desembaraço aduaneiro e do valor das próprias III. Segundo o Artigo IV do Acordo de Valoração
+contribuições”. Aduaneira, poderá ser invertida a ordem dos métodos
+previstos nos Artigos 5 (método dedutivo) e 6
+a) Estão corretos somente os itens I e II. (método computado) do aludido Acordo, a pedido do
+importador. No entanto, países em desenvolvimento
+b) Estão corretos somente os itens I e III.
+podem condicionar essa inversão à aquiescência das
+c) Estão corretos somente os itens II, III e IV. autoridades aduaneiras, sendo que o Brasil não teve
+d) Estão corretos somente os itens I e IV. interesse em fazer a mencionada reserva.
+e) Todos os itens estão corretos. IV. No Regime de Tributação Unificada, é vedada a
+inclusão de quaisquer mercadorias que não sejam
+destinadas ao consumidor final.
+a) Estão corretos somente os itens I, II e III.
+b) Estão corretos somente os itens I, II e IV.
+c) Estão corretos somente os itens I e IV.
+d) Estão corretos somente os itens II e IV.
+e) Todos os itens estão corretos.
+Concurso Público: Auditor-Fiscal da Receita Federal do Brasil - 2014 21 Prova 2 - Gabarito 1
+
+66- Sobre Jurisdição Aduaneira e Controle Aduaneiro de 67- Acerca do PIS/PASEP-Importação, da COFINS-
+Veículos, é correto afirmar: Importação e dos programas específicos que veiculam
+benefícios fiscais no âmbito de tais tributos, do Imposto
+a) o território aduaneiro compreende todo o território
+sobre Produtos Industrializados-Importação e do Adicional
+nacional, exceto as Áreas de Livre Comércio, sujeitas
+ao Frete para a Renovação da Marinha Mercante, assinale
+à legislação específica.
+a opção correta.
+b) somente nos portos, aeroportos e pontos de fronteira
+alfandegados poderá efetuar-se a entrada ou a saída a) O Regime Especial de Incentivo a Computadores para
+de mercadorias procedentes do exterior ou a ele Uso Educacional – Reicomp permite a importação de
+destinadas, mas isso não se aplica à importação e matérias-primas e produtos intermediários destinados
+à exportação de mercadorias conduzidas por linhas à industrialização de equipamentos de informática com
+de transmissão ou por dutos, ligados ao exterior, isenção do pagamento da Contribuição para o PIS/
+observadas as regras de controle estabelecidas pela PASEP-Importação e da COFINS-Importação, além
+Secretaria da Receita Federal do Brasil, e a outros de outros tributos, quando importados diretamente por
+casos estabelecidos em ato normativo da Secretaria pessoa jurídica habilitada ao regime. As operações de
+da Receita Federal do Brasil. importação efetuadas com os benefícios previstos no
+REICOMP dependem de anuência prévia do Ministério
+c) compete ao Ministro de Estado da Fazenda definir
+da Ciência, Tecnologia e Inovação.
+os requisitos técnicos e operacionais para o
+alfandegamento dos locais e recintos onde ocorram, b) O Regime Especial Tributário para a Indústria de
+sob controle aduaneiro, movimentação, armazenagem Defesa – RETID é o que permite a importação de bens
+e despacho aduaneiro de mercadorias procedentes de defesa nacional com suspensão da Contribuição
+do exterior, ou a ele destinadas, inclusive sob regime do PIS/PASEP-Importação e da COFINS-Importação,
+aduaneiro especial, bagagem de viajantes procedentes além de outros tributos, quando a importação for
+do exterior, ou a ele destinados, e remessas postais efetuada por pessoa jurídica beneficiária do RETID.
+internacionais. Como uma política de incentivo ao desenvolvimento
+das empresas brasileiras na área, as pessoas
+d) relativamente à mercadoria descarregada de veículo
+jurídicas optantes pelo Regime Especial Unificado
+procedente do exterior, o volume que, ao ser
+de Arrecadação de Tributos e Contribuições devidos
+descarregado, apresentar-se quebrado, com diferença
+pelas Microempresas e Empresas de Pequeno Porte
+de peso, com indícios de violação ou de qualquer
+– Simples Nacional, de que trata a Lei Complementar
+modo avariado, deverá ser objeto de conserto
+n. 123, de 14 de dezembro de 2006, podem habilitar-
+e pesagem, fazendo-se, ato contínuo, a devida
+se ao RETID.
+anotação no registro de descarga, pelo depositário. A
+autoridade aduaneira poderá determinar a aplicação c) Compete à Secretaria da Receita Federal do Brasil
+de cautelas fiscais e o isolamento dos volumes em a administração das atividades relativas à cobrança,
+local próprio do recinto alfandegado, exceto nos casos à fiscalização e à arrecadação do Adicional ao
+de extravio ou avaria, dado o estado já verificado dos Frete para a Renovação da Marinha Mercante –
+volumes, os quais não poderão permanecer no recinto AFRMM, e compete ao Ministério dos Transportes a
+alfandegado. administração das atividades relativas a restituição e à
+concessão de incentivos do AFRMM previstos em lei.
+e) o transportador deve prestar à Secretaria da
+Receita Federal do Brasil, na forma e no prazo por d) O fato gerador do Adicional ao Frete para a Renovação
+ela estabelecidos, as informações sobre as cargas da Marinha Mercante – AFRMM é o início efetivo
+transportadas, bem como sobre a chegada de da operação de descarregamento da embarcação
+veículo procedente do exterior ou a ele destinado. em porto brasileiro. O AFRMM não incide sobre a
+A autoridade aduaneira poderá proceder às buscas navegação fluvial e lacustre, exceto sobre cargas de
+em veículos necessárias para prevenir e reprimir a granéis líquidos, transportadas no âmbito das Regiões
+ocorrência de infração à legislação, mas, em respeito Norte e Nordeste, mas incide sobre o frete relativo
+à ampla defesa e ao contraditório, as buscas poderão ao transporte de mercadoria submetida à pena de
+ocorrer apenas em momento ulterior à apresentação perdimento.
+das referidas informações pelo transportador. e) O fato gerador do Imposto sobre Produtos
+Industrializados, na importação, é o desembaraço
+aduaneiro de produto de procedência estrangeira.
+Concurso Público: Auditor-Fiscal da Receita Federal do Brasil - 2014 22 Prova 2 - Gabarito 1
+
+68- Sobre o Imposto de Importação, é incorreto afirmar: 70- De acordo com a legislação aduaneira, é correto afirmar:
+a) não se considera estrangeira, para fins de incidência a) segundo o Regulamento Aduaneiro, são dois os
+do imposto, a mercadoria nacional ou nacionalizada documentos que devem obrigatoriamente instruir
+exportada, que retorne ao País por motivo de a declaração de importação: a via original do
+modificações na sistemática de importação por parte conhecimento de carga ou documento de efeito
+do país importador. equivalente e a via original da fatura comercial,
+b) o imposto não incide sobre mercadoria estrangeira assinada pelo exportador. Não poderão ser exigidos
+destruída, sob controle aduaneiro, sem ônus para a outros documentos instrutivos em razão de que tal
+Fazenda Nacional, antes de desembaraçada. exigência ofenderia o princípio da legalidade estrita.
+c) para efeito de cálculo do imposto, considera-se b) a fim de determinar o tipo e a amplitude do controle a
+ocorrido o fato gerador no dia do lançamento do ser efetuado na conferência aduaneira, a legislação
+correspondente crédito tributário, quando se tratar determina que serão adotados canais de seleção. Pelo
+de bens compreendidos no conceito de bagagem, canal de conferência cinza, será realizado o exame
+acompanhada ou desacompanhada. documental, a verificação da mercadoria e a aplicação
+de procedimento especial de controle aduaneiro, para
+d) para efeito de cálculo do imposto, considera-se ocorrido
+verificar elementos indiciários de fraude.
+o fato gerador na data do registro da declaração de
+importação de mercadoria constante de manifesto c) o cancelamento da declaração de importação exime
+ou de outras declarações de efeito equivalente, cujo o importador da responsabilidade por eventuais
+extravio ou avaria tenha sido apurado pela autoridade infrações.
+aduaneira. d) aplica-se a pena de perdimento da mercadoria
+e) caberá restituição total ou parcial do imposto pago saída da Zona Franca de Manaus sem autorização
+indevidamente, a qual poderá ser processada de da autoridade aduaneira, quando necessária, por
+ofício, nos casos de verificação de extravio ou de configurar crime de descaminho.
+avaria. e) a denúncia espontânea exclui a aplicação de multas
+de natureza tributária ou administrativa, inclusive das
+69- Sobre Bagagem e Regime Aduaneiro de Bagagem no
+aplicáveis na hipótese de mercadoria sujeita à pena
+MERCOSUL, é correto afirmar:
+de perdimento.
+a) os veículos automotores em geral, as motocicletas, as
+motonetas, as bicicletas com motor, os motores para
+embarcação, as motos aquáticas e similares, as casas
+rodantes, as aeronaves e as embarcações de todo
+tipo estão excluídos do conceito de bagagem, mas
+esses bens poderão ingressar no País sob o regime
+de admissão temporária, sempre que o viajante
+comprove sua residência permanente em outro país.
+b) o viajante não poderá declarar como própria bagagem
+de terceiro, ou utilizar o tratamento de bagagem para
+o ingresso de bens que não lhe pertençam, exceto
+os cônjuges casados sob o regime de comunhão
+universal de bens.
+c) muito embora não seja razoável, mas em função da
+legalidade estrita que norteia a temática da bagagem
+de viajantes, a Secretaria da Receita Federal do
+Brasil não está autorizada a editar atos normativos
+específicos relativos ao tratamento tributário aplicável
+à bagagem dos viajantes que ingressarem no País
+para participar da Copa do Mundo Fifa 2014.
+d) por intermédio de requerimento, a bagagem
+desacompanhada poderá ser desembaraçada antes
+da chegada do viajante.
+TODOS OS DIREITOS RESERVADOS. É vedada
+e) o brasileiro ou o estrangeiro residente no País, que
+a reprodução total ou parcial desta prova, por
+tiver permanecido no exterior por período superior
+qualquer meio ou processo. A violação de direitos
+a um ano, ou o estrangeiro que ingressar no País
+autorais é punível como crime, com pena de
+para nele residir, de forma permanente, terá direito
+prisão e multa (art. 184 e parágrafos do Código
+à isenção relativa aos seguintes bens, desde que
+usados: a) móveis e outros bens de uso doméstico; e Penal), conjuntamente com busca e apreensão e
+indenizações diversas (arts. 101 a 110 da Lei nº
+b) ferramentas, máquinas, aparelhos e instrumentos,
+necessários ao exercício de sua profissão, arte ou 9.610, de 19/02/98 – Lei dos Direitos Autorais).
+ofício, individualmente considerado.
+Concurso Público: Auditor-Fiscal da Receita Federal do Brasil - 2014 23 Prova 2 - Gabarito 1
+
+Escola de Administração Fazendária
+www.esaf.fazenda.gov.br
+

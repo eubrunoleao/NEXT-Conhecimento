@@ -1,0 +1,141 @@
+{
+  "versao": "1.0.0",
+  "descricao": "Registro de fontes utilizadas no banco de conhecimento",
+  "criado_em": "2026-12-22",
+  "atualizado_em": "2026-12-22",
+  "fontes": [
+    {
+      "fonte_id": "fonte_rfb_edital_2026",
+      "nivel": 1,
+      "tipo": "edital",
+      "titulo": "Edital Nº 1/2026 - Concurso Público para provimento de vagas nos quadros da Carreira Tributária e Aduaneira da Receita Federal do Brasil",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf",
+      "orgao_ou_autor": "Ministério da Fazenda - Secretaria Especial da Receita Federal do Brasil / FGV",
+      "data_publicacao": "2026-12-18",
+      "data_consulta": "2026-12-22",
+      "data_atualizacao": "2026-12-22",
+      "observacoes": "Edital oficial publicado em 18/12/2026. Banca organizadora: FGV. 56 páginas. Conteúdo programático completo extraído via pdfplumber."
+    },
+    {
+      "fonte_id": "fonte_rfb_concurso_2026_pagina",
+      "nivel": 1,
+      "tipo": "site_oficial",
+      "titulo": "Concurso Público para a Receita Federal 2026 - Página Oficial",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/concursos-publicos/concurso-publico-2026",
+      "orgao_ou_autor": "Secretaria Especial da Receita Federal do Brasil",
+      "data_consulta": "2026-12-22",
+      "data_atualizacao": "2026-12-22",
+      "observacoes": "Página oficial do concurso 2026 da RFB. Confirma banca FGV, carreira tributária e aduaneira, comunicados de edital publicado."
+    },
+    {
+      "fonte_id": "fonte_rfb_concurso_2026_fgv",
+      "nivel": 1,
+      "tipo": "site_oficial",
+      "titulo": "Concurso Público para a Receita Federal do Brasil - FGV Conhecimento",
+      "url": "https://conhecimento.fgv.br/concursos/rfb26",
+      "orgao_ou_autor": "Fundação Getulio Vargas (FGV)",
+      "data_consulta": "2026-12-22",
+      "data_atualizacao": "2026-12-22",
+      "observacoes": "Página oficial da banca FGV para o concurso RFB 2026. Contém link para o edital PDF e página de inscrições."
+    },
+    {
+      "fonte_id": "fonte_enap_comercio_internacional",
+      "nivel": 1,
+      "tipo": "material_didatico",
+      "titulo": "Apostila de Comércio Internacional - ENAP (Preparatório AFRFB)",
+      "url": "https://repositorio.enap.gov.br/bitstream/1/5587/17/p2-g4-afrfb.pdf",
+      "orgao_ou_autor": "ENAP (Escola Nacional de Administração Pública)",
+      "data_consulta": "2026-12-22",
+      "data_atualizacao": "2026-12-22",
+      "observacoes": "Material preparatório oficial da ENAP para Auditor-Fiscal da Receita Federal. Repositório institucional público."
+    },
+    {
+      "fonte_id": "fonte_enap_legislacao_aduanera",
+      "nivel": 1,
+      "tipo": "material_didatico",
+      "titulo": "Apostila de Legislação Aduaneira - ENAP (Preparatório AFRFB)",
+      "url": "https://repositorio.enap.gov.br/bitstream/1/5587/15/p2-g2-afrfb.pdf",
+      "orgao_ou_autor": "ENAP (Escola Nacional de Administração Pública)",
+      "data_consulta": "2026-12-22",
+      "data_atualizacao": "2026-12-22",
+      "observacoes": "Material preparatório oficial da ENAP para Auditor-Fiscal da Receita Federal. Aborda Regulamento Aduaneiro (Decreto 6.759/2009)."
+    },
+    {
+      "fonte_id": "fonte_enap_contabilidade_avancada",
+      "nivel": 1,
+      "tipo": "material_didatico",
+      "titulo": "Provas de Contabilidade Geral e Avançada - ENAP (Preparatório AFRFB)",
+      "url": "https://repositorio.enap.gov.br/bitstream/1/5545/12/prova3-gabarito4.pdf",
+      "orgao_ou_autor": "ENAP (Escola Nacional de Administração Pública)",
+      "data_consulta": "2026-12-22",
+      "data_atualizacao": "2026-12-22",
+      "observacoes": "Questões de Contabilidade Geral e Avançada do preparatório ENAP para AFRFB. Gabaritos 1 e 4 disponíveis."
+    },
+    {
+      "fonte_id": "fonte_grancursos_rfb_provas_antigas",
+      "nivel": 1,
+      "tipo": "prova_anterior",
+      "titulo": "Provas Anteriores RFB - Gran Cursos Online (ESAF 2009, 2014)",
+      "url": "https://blog.grancursosonline.com.br/concurso-receita-federal-ultimas-provas",
+      "orgao_ou_autor": "Gran Cursos Online / ESAF (banca histórica)",
+      "data_consulta": "2026-12-22",
+      "data_atualizacao": "2026-12-22",
+      "observacoes": "Provas antigas da Receita Federal (banca ESAF) disponibilizadas gratuitamente pelo Gran Cursos Online. Inclui provas de 2009 e 2014 com gabaritos."
+    },
+    {
+      "fonte_id": "fonte_fgv_rfb_2022_provas",
+      "nivel": 1,
+      "tipo": "prova_anterior",
+      "titulo": "Provas e Gabaritos RFB 2022 - FGV Conhecimento",
+      "url": "https://conhecimento.fgv.br/concursos/rfb22",
+      "orgao_ou_autor": "Fundação Getulio Vargas (FGV) / Receita Federal do Brasil",
+      "data_consulta": "2026-12-22",
+      "data_atualizacao": "2026-12-22",
+      "observacoes": "Provas oficiais do concurso RFB 2022 (edital 01/2022) para Auditor-Fiscal e Analista-Tributário. Tipos 1 e 4, gabaritos preliminar e definitivo."
+    },
+    {
+      "fonte_id": "fonte_estrategia_200_dicas",
+      "nivel": 3,
+      "tipo": "videoaula",
+      "titulo": "Playlist: Receita Federal - 200 Dicas do Estratégia Concursos",
+      "url": "https://youtube.com/playlist?list=PL70rxKg7qWNUzm0QlPVV4cuI4NikUjD4w",
+      "orgao_ou_autor": "Estratégia Concursos (YouTube)",
+      "data_consulta": "2026-12-22",
+      "data_atualizacao": "2026-12-22",
+      "observacoes": "Playlist com 200 dicas curtas (3-10 min cada) cobrindo todas as disciplinas do edital RFB 2026. Conteúdo gratuito no YouTube."
+    },
+    {
+      "fonte_id": "fonte_estrategia_analise_avancada",
+      "nivel": 3,
+      "tipo": "videoaula",
+      "titulo": "Semana de Análise Avançada das Matérias da Receita Federal - Estratégia",
+      "url": "https://estrategiaconcursos.com.br/blog/slides-das-apresentacoes-da-semana-de-analise-avancada-de-materias-da-receita-federal",
+      "orgao_ou_autor": "Estratégia Concursos (Blog/YouTube)",
+      "data_consulta": "2026-12-22",
+      "data_atualizacao": "2026-12-22",
+      "observacoes": "Análise estatística criteriosa do que ESAF/FGV cobraram nos últimos 5 concursos em todas as disciplinas. Slides e vídeos disponíveis gratuitamente."
+    },
+    {
+      "fonte_id": "fonte_grancursos_500_dicas",
+      "nivel": 3,
+      "tipo": "videoaula",
+      "titulo": "500 Dicas Gratuitas - Gran Cursos Online (Esquenta Receita Federal)",
+      "url": "https://blog.grancursosonline.com.br/concurso-receita-federal-dicas-gratuitas",
+      "orgao_ou_autor": "Gran Cursos Online (Blog/YouTube)",
+      "data_consulta": "2026-12-22",
+      "data_atualizacao": "2026-12-22",
+      "observacoes": "Compilação de 500 dicas com professores especialistas por disciplina. Links diretos para vídeos no YouTube."
+    },
+    {
+      "fonte_id": "fonte_fgv_direito_tributacao_internacional",
+      "nivel": 1,
+      "tipo": "videoaula",
+      "titulo": "Webinar: Os novos acordos brasileiros para evitar dupla tributação internacional",
+      "url": "https://youtube.com/watch?v=T40ljgT3UZE",
+      "orgao_ou_autor": "FGV Direito SP / Receita Federal do Brasil",
+      "data_consulta": "2026-12-22",
+      "data_atualizacao": "2026-12-22",
+      "observacoes": "Webinar oficial com auditores fiscais da RFB sobre acordos de dupla tributação. Conteúdo técnico oficial nível A."
+    }
+  ]
+}

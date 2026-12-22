@@ -1,0 +1,125 @@
+{
+  "versao": "1.0.0",
+  "descricao": "Catálogo de concursos - Banco Central do Brasil",
+  "criado_em": "2026-12-22",
+  "atualizado_em": "2026-12-22",
+  "concursos": [
+    {
+      "concurso_id": "conc_bcb_2026",
+      "nome": "Concurso Público para a Carreira de Especialista do Banco Central do Brasil 2026",
+      "orgao": "Banco Central do Brasil",
+      "ano_edital": 2026,
+      "banca_organizadora": "Não definida (concurso autorizado, edital não publicado)",
+      "escolaridade": "Nível Superior",
+      "remuneracao_prevista": {
+        "Auditor": "Não informada no portal",
+        "Técnico": "Não informada no portal"
+      },
+      "total_vagas": "Não informada",
+      "etapas": [],
+      "possui_prova_discursiva": null,
+      "possui_redacao": null,
+      "possui_avaliacao_titulos": null,
+      "conteudo_programatico_completo": "Não disponível - edital não publicado",
+      "url_edital_oficial": null,
+      "url_inscricao": null,
+      "data_publicacao_edital": null,
+      "periodo_inscricao": null,
+      "fonte_id": "fonte_bcb_carreira_2026",
+      "data_consulta": "2026-12-22",
+      "data_atualizacao": "2026-12-22",
+      "status": "Autorizado pela Portaria MGI nº 5.508/2026, aguardando publicação de edital",
+      "cargos": [
+        {
+          "cargo_id": "cargo_bcb_2026_auditor",
+          "concurso_id": "conc_bcb_2026",
+          "nome": "Auditor do Banco Central do Brasil",
+          "area_atuacao": "Carreira de Especialista",
+          "vagas": null,
+          "remuneracao_inicial": null,
+          "requisito_escolaridade": "Nível Superior",
+          "fonte_id": "fonte_bcb_carreira_2026",
+          "data_consulta": "2026-12-22",
+          "data_atualizacao": "2026-12-22"
+        },
+        {
+          "cargo_id": "cargo_bcb_2026_tecnico",
+          "concurso_id": "conc_bcb_2026",
+          "nome": "Técnico do Banco Central do Brasil",
+          "area_atuacao": "Carreira de Especialista",
+          "vagas": null,
+          "remuneracao_inicial": null,
+          "requisito_escolaridade": "Nível Superior",
+          "fonte_id": "fonte_bcb_carreira_2026",
+          "data_consulta": "2026-12-22",
+          "data_atualizacao": "2026-12-22"
+        }
+      ],
+      "observacao": "Concurso autorizado por Portaria MGI nº 5.508, de 3/7/2026. Edital ainda não publicado. Carreira de Especialista engloba cargos de Auditor e Técnico."
+    }
+  ],
+  "ultimos_concursos_realizados": [
+    {
+      "ano": 2024,
+      "cargos": ["Analista"],
+      "banca": null,
+      "observacao": "Último concurso realizado"
+    },
+    {
+      "ano": 2013,
+      "cargos": ["Analista", "Técnico", "Procurador"],
+      "banca": null,
+      "observacao": ""
+    },
+    {
+      "ano": 2009,
+      "cargos": ["Analista", "Técnico", "Procurador"],
+      "banca": null,
+      "observacao": ""
+    },
+    {
+      "ano": 2005,
+      "cargos": ["Analista", "Técnico", "Procurador"],
+      "banca": null,
+      "observacao": ""
+    },
+    {
+      "ano": 2002,
+      "cargos": ["Analista", "Procurador"],
+      "banca": null,
+      "observacao": ""
+    }
+  ],
+  "quadro_pessoal": {
+    "previsto_lei_9650": 6470,
+    "cargos_ocupados": 3259,
+    "cargos_vagos": 3211,
+    "auditor_previsto": 5309,
+    "auditor_ocupados": 2724,
+    "auditor_vagos": 2585,
+    "procurador_previsto": 300,
+    "procurador_ocupados": 151,
+    "procurador_vagos": 149,
+    "tecnico_previsto": 861,
+    "tecnico_ocupados": 384,
+    "tecnico_vagos": 477,
+    "fonte": "Portal do Banco Central do Brasil - Carreira"
+  },
+  "legislacao_referenciada": [
+    {
+      "nome": "Lei nº 9.650/1998",
+      "url": "http://www.planalto.gov.br/ccivil_03/LEIS/L9650.htm",
+      "descricao": "Cria os cargos de Auditor, Técnico e Procurador do Banco Central do Brasil"
+    },
+    {
+      "nome": "Lei nº 12.808/2013",
+      "url": "http://www.planalto.gov.br/CCIVIL_03/_Ato2011-2014/2013/Lei/L12808.htm",
+      "descricao": "Altera a Lei nº 9.650/1998"
+    },
+    {
+      "nome": "Portaria MGI nº 5.508/2026",
+      "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-5.508-de-3-de-julho-de-2026-716755304",
+      "descricao": "Autoriza realização de concurso público para a carreira de Especialista do Banco Central do Brasil"
+    }
+  ]
+}

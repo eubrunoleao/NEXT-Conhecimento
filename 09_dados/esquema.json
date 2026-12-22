@@ -1,0 +1,187 @@
+{
+  "versao": "1.0.0",
+  "descricao": "Esquema de dados para o Banco de Conhecimento de Concursos Fiscais, Bancários e Econômicos",
+  "criado_em": "2026-12-22",
+  "atualizado_em": "2026-12-22",
+  "entidades": {
+    "fonte": {
+      "descricao": "Registro de origem de qualquer informação",
+      "campos": [
+        { "nome": "fonte_id", "tipo": "string", "obrigatorio": true, "descricao": "Identificador único (UUID)" },
+        { "nome": "nivel", "tipo": "enum[1,2,3]", "obrigatorio": true, "descricao": "1=Oficial, 2=Institucional, 3=Complementar" },
+        { "nome": "tipo", "tipo": "string", "obrigatorio": true, "descricao": "edital, legislacao, prova, gabarito, material_didatico, site_educacional, artigo, outro" },
+        { "nome": "titulo", "tipo": "string", "obrigatorio": true },
+        { "nome": "url", "tipo": "string", "obrigatorio": true },
+        { "nome": "orgao_ou_autor", "tipo": "string", "obrigatorio": true },
+        { "nome": "data_publicacao", "tipo": "date", "obrigatorio": false },
+        { "nome": "data_consulta", "tipo": "date", "obrigatorio": true },
+        { "nome": "data_atualizacao", "tipo": "date", "obrigatorio": true },
+        { "nome": "observacoes", "tipo": "string", "obrigatorio": false }
+      ]
+    },
+    "concurso": {
+      "descricao": "Concurso público",
+      "campos": [
+        { "nome": "concurso_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "nome", "tipo": "string", "obrigatorio": true },
+        { "nome": "orgao", "tipo": "string", "obrigatorio": true },
+        { "nome": "ano_edital", "tipo": "integer", "obrigatorio": true },
+        { "nome": "banca_organizadora", "tipo": "string", "obrigatorio": true },
+        { "nome": "escolaridade", "tipo": "string", "obrigatorio": true },
+        { "nome": "remuneração_prevista", "tipo": "string", "obrigatorio": false },
+        { "nome": "etapas", "tipo": "array[string]", "obrigatorio": true },
+        { "nome": "possui_prova_discursiva", "tipo": "boolean", "obrigatorio": true },
+        { "nome": "possui_redacao", "tipo": "boolean", "obrigatorio": true },
+        { "nome": "possui_avaliacao_titulos", "tipo": "boolean", "obrigatorio": true },
+        { "nome": "critérios_aprovação", "tipo": "string", "obrigatorio": false },
+        { "nome": "conteudo_programatico_completo", "tipo": "string", "obrigatorio": false },
+        { "nome": "url_edital_oficial", "tipo": "string", "obrigatorio": true },
+        { "nome": "fonte_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "data_consulta", "tipo": "date", "obrigatorio": true },
+        { "nome": "data_atualizacao", "tipo": "date", "obrigatorio": true }
+      ]
+    },
+    "cargo": {
+      "descricao": "Cargo dentro de um concurso",
+      "campos": [
+        { "nome": "cargo_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "concurso_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "nome", "tipo": "string", "obrigatorio": true },
+        { "nome": "area_atuacao", "tipo": "string", "obrigatorio": false },
+        { "nome": "vagas", "tipo": "integer", "obrigatorio": false },
+        { "nome": "fonte_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "data_consulta", "tipo": "date", "obrigatorio": true },
+        { "nome": "data_atualizacao", "tipo": "date", "obrigatorio": true }
+      ]
+    },
+    "disciplina": {
+      "descricao": "Disciplina cobrada no cargo",
+      "campos": [
+        { "nome": "disciplina_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "cargo_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "nome", "tipo": "string", "obrigatorio": true },
+        { "nome": "peso_no_edital", "tipo": "string", "obrigatorio": false },
+        { "nome": "quantidade_questoes", "tipo": "integer", "obrigatorio": false },
+        { "nome": "fonte_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "data_consulta", "tipo": "date", "obrigatorio": true },
+        { "nome": "data_atualizacao", "tipo": "date", "obrigatorio": true }
+      ]
+    },
+    "assunto": {
+      "descricao": "Assunto dentro de uma disciplina",
+      "campos": [
+        { "nome": "assunto_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "disciplina_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "nome", "tipo": "string", "obrigatorio": true },
+        { "nome": "fonte_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "data_consulta", "tipo": "date", "obrigatorio": true },
+        { "nome": "data_atualizacao", "tipo": "date", "obrigatorio": true }
+      ]
+    },
+    "subassunto": {
+      "descricao": "Subassunto dentro de um assunto",
+      "campos": [
+        { "nome": "subassunto_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "assunto_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "nome", "tipo": "string", "obrigatorio": true },
+        { "nome": "nivel_dificuldade", "tipo": "enum[basico,intermediario,avancado]", "obrigatorio": false },
+        { "nome": "prioridade", "tipo": "enum[alta,media,complementar]", "obrigatorio": false },
+        { "nome": "frequencia_historica", "tipo": "string", "obrigatorio": false },
+        { "nome": "importancia_estrategica", "tipo": "string", "obrigatorio": false },
+        { "nome": "fonte_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "data_consulta", "tipo": "date", "obrigatorio": true },
+        { "nome": "data_atualizacao", "tipo": "date", "obrigatorio": true }
+      ]
+    },
+    "conteudo_subassunto": {
+      "descricao": "Conteúdo teórico, material, legislação, questões, resumos, revisões e referências de um subassunto",
+      "campos": [
+        { "nome": "conteudo_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "subassunto_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "tipo", "tipo": "enum[teoria,material,legislacao,questoes,resumos,revisoes,referencias]", "obrigatorio": true },
+        { "nome": "titulo", "tipo": "string", "obrigatorio": true },
+        { "nome": "descricao", "tipo": "string", "obrigatorio": false },
+        { "nome": "caminho_arquivo", "tipo": "string", "obrigatorio": false },
+        { "nome": "fonte_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "data_consulta", "tipo": "date", "obrigatorio": true },
+        { "nome": "data_atualizacao", "tipo": "date", "obrigatorio": true }
+      ]
+    },
+    "material_didatico": {
+      "descricao": "Material de estudo catálogo central",
+      "campos": [
+        { "nome": "material_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "titulo", "tipo": "string", "obrigatorio": true },
+        { "nome": "autor_ou_instituicao", "tipo": "string", "obrigatorio": true },
+        { "nome": "disciplina", "tipo": "string", "obrigatorio": true },
+        { "nome": "assunto", "tipo": "string", "obrigatorio": true },
+        { "nome": "data_publicacao", "tipo": "date", "obrigatorio": false },
+        { "nome": "data_atualizacao", "tipo": "date", "obrigatorio": false },
+        { "nome": "url_original", "tipo": "string", "obrigatorio": true },
+        { "nome": "formato", "tipo": "string", "obrigatorio": true },
+        { "nome": "gratuito", "tipo": "boolean", "obrigatorio": true },
+        { "nome": "nivel_confiabilidade", "tipo": "enum[1,2,3]", "obrigatorio": true },
+        { "nome": "observacoes", "tipo": "string", "obrigatorio": false },
+        { "nome": "fonte_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "data_consulta", "tipo": "date", "obrigatorio": true },
+        { "nome": "data_atualizacao", "tipo": "date", "obrigatorio": true }
+      ]
+    },
+    "questao": {
+      "descricao": "Questão de prova (metadados referenciados ou questão original de treinamento)",
+      "campos": [
+        { "nome": "questao_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "concurso_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "cargo_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "banca", "tipo": "string", "obrigatorio": true },
+        { "nome": "ano", "tipo": "integer", "obrigatorio": true },
+        { "nome": "disciplina", "tipo": "string", "obrigatorio": true },
+        { "nome": "assunto", "tipo": "string", "obrigatorio": true },
+        { "nome": "dificuldade", "tipo": "enum[basico,intermediario,avancado]", "obrigatorio": false },
+        { "nome": "gabarito", "tipo": "string", "obrigatorio": false },
+        { "nome": "comentario", "tipo": "string", "obrigatorio": false },
+        { "nome": "fonte_original", "tipo": "string", "obrigatorio": true },
+        { "nome": "url_fonte", "tipo": "string", "obrigatorio": false },
+        { "nome": "reproducao_autorizada", "tipo": "boolean", "obrigatorio": true },
+        { "nome": "questao_original_treinamento", "tipo": "boolean", "obrigatorio": true },
+        { "nome": "fonte_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "data_consulta", "tipo": "date", "obrigatorio": true },
+        { "nome": "data_atualizacao", "tipo": "date", "obrigatorio": true }
+      ]
+    },
+    "banca": {
+      "descricao": "Análise estratégica de uma banca organizadora",
+      "campos": [
+        { "nome": "banca_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "nome", "tipo": "string", "obrigatorio": true },
+        { "nome": "estilo_enunciado", "tipo": "string", "obrigatorio": false },
+        { "nome": "nivel_profundidade", "tipo": "string", "obrigatorio": false },
+        { "nome": "disciplinas_mais_frequentes", "tipo": "array[string]", "obrigatorio": false },
+        { "nome": "interpretacao_textos", "tipo": "string", "obrigatorio": false },
+        { "nome": "cobranca_legislacao", "tipo": "string", "obrigatorio": false },
+        { "nome": "questoes_conceituais", "tipo": "string", "obrigatorio": false },
+        { "nome": "questoes_matematicas", "tipo": "string", "obrigatorio": false },
+        { "nome": "pegadinhas_recorrentes", "tipo": "string", "obrigatorio": false },
+        { "nome": "criterios_correcao", "tipo": "string", "obrigatorio": false },
+        { "nome": "caracteristicas_prova_discursiva", "tipo": "string", "obrigatorio": false },
+        { "nome": "fonte_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "data_consulta", "tipo": "date", "obrigatorio": true },
+        { "nome": "data_atualizacao", "tipo": "date", "obrigatorio": true }
+      ]
+    },
+    "prioridade": {
+      "descricao": "Classificação de prioridade de um conteúdo",
+      "campos": [
+        { "nome": "prioridade_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "subassunto_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "categoria", "tipo": "enum[alta,media,complementar]", "obrigatorio": true },
+        { "nome": "justificativa", "tipo": "string", "obrigatorio": true },
+        { "nome": "criterios", "tipo": "array[string]", "obrigatorio": true },
+        { "nome": "previsao_cobrança", "tipo": "boolean", "obrigatorio": true, "descricao": "Sempre false - não apresentar previsões como certezas" },
+        { "nome": "fonte_id", "tipo": "string", "obrigatorio": true },
+        { "nome": "data_consulta", "tipo": "date", "obrigatorio": true },
+        { "nome": "data_atualizacao", "tipo": "date", "obrigatorio": true }
+      ]
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "versao": "1.0.0",
+  "descricao": "Catálogo de concursos - Secretaria de Estado da Fazenda de Minas Gerais (SEFAZ-MG)",
+  "criado_em": "2026-12-22",
+  "atualizado_em": "2026-12-22",
+  "concursos": [
+    {
+      "concurso_id": "conc_sefazmg_2022",
+      "nome": "Concurso Público SEFAZ-MG 2022 - Auditor Fiscal da Receita Estadual",
+      "orgao": "Secretaria de Estado da Fazenda de Minas Gerais",
+      "ano_edital": 2022,
+      "banca_organizadora": "FGV (Fundação Getulio Vargas)",
+      "escolaridade": "Nível Superior",
+      "remuneracao_prevista": "Vencimento Básico: R$ 5.711,35 + GEPI até R$ 19.580,00",
+      "total_vagas": 431,
+      "etapas": [
+        "Prova Escrita Objetiva I - Conhecimentos Gerais (eliminatório e classificatório)",
+        "Prova Escrita Objetiva II - Conhecimentos Específicos (eliminatório e classificatório)",
+        "Prova Escrita Discursiva (eliminatório e classificatório)"
+      ],
+      "possui_prova_discursiva": true,
+      "possui_redacao": false,
+      "possui_avaliacao_titulos": false,
+      "criterios_aprovacao_prova_objetiva": [
+        "Não obter nota zero em qualquer disciplina",
+        "Acertar no mínimo 32 questões em Conhecimentos Gerais",
+        "Acertar no mínimo 25 questões em Conhecimentos Específicos"
+      ],
+      "conteudo_programatico_completo": "Anexo II do Edital 01/2022 SEFAZ-MG",
+      "url_edital_oficial": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1-retificado-em-16.02.2023-assinado.pdf",
+      "url_inscricao": "https://conhecimento.fgv.br/concursos/sefmg22",
+      "data_publicacao_edital": "2022-06-30",
+      "periodo_inscricao": "06/09/2022 a 05/10/2022",
+      "fonte_id": "fonte_sefazmg_edital_2022",
+      "data_consulta": "2026-12-22",
+      "data_atualizacao": "2026-12-22",
+      "status": "Concurso realizado, homologado",
+      "cargos": [
+        {
+          "cargo_id": "cargo_sefazmg_2022_afre",
+          "concurso_id": "conc_sefazmg_2022",
+          "nome": "Auditor Fiscal da Receita Estadual (AFRE)",
+          "area_atuacao": "Fazenda Estadual",
+          "vagas": 431,
+          "remuneracao_inicial": "R$ 5.711,35 + GEPI",
+          "requisito_escolaridade": "Nível Superior",
+          "fonte_id": "fonte_sefazmg_edital_2022",
+          "data_consulta": "2026-12-22",
+          "data_atualizacao": "2026-12-22",
+          "areas_conhecimento": [
+            "Auditoria e Fiscalização - 301 vagas",
+            "Tributação - 40 vagas",
+            "Tecnologia da Informação - 90 vagas"
+          ]
+        }
+      ],
+      "prova_objetiva": {
+        "total_questoes": 130,
+        "prova_i_conhecimentos_gerais": { "quantidade": 80, "pontos": 80 },
+        "prova_ii_conhecimentos_especificos": { "quantidade": 50, "pontos": 100 },
+        "total_pontos": 180,
+        "tipo": "Múltipla escolha, 5 alternativas, 1 correta"
+      },
+      "prova_discursiva": {
+        "quantidade_questoes": 4,
+        "pontos_cada": 20,
+        "total_pontos": 80,
+        "linhas_maximo": 30,
+        "tipo": "Manuscrita, caneta azul ou preta transparente"
+      },
+      "disciplinas_conhecimentos_gerais": {
+        "Língua Portuguesa": 8,
+        "Raciocínio Lógico-Matemático": 8,
+        "Direito Administrativo e Legislação Específica": 12,
+        "Direito Constitucional e Direitos Humanos": 8,
+        "Direito Civil I e Direito Empresarial I": 10,
+        "Direito Penal": 6,
+        "Direito Tributário I": 10,
+        "Contabilidade Geral": 10,
+        "Economia e Matemática Financeira": 8
+      },
+      "disciplinas_auditoria_fiscalizacao": {
+        "Auditoria Contábil": 10,
+        "Contabilidade Avançada e Contabilidade de Custos": 12,
+        "Estatística": 6,
+        "Direito Tributário II": 12,
+        "Legislação Tributária do Estado de Minas Gerais": 10
+      },
+      "disciplinas_tributacao": {
+        "Direito Civil II, Processual Civil e Empresarial II": 18,
+        "Direito Tributário II": 12,
+        "Direito Processual Tributário": 10,
+        "Legislação Tributária do Estado de Minas Gerais": 10
+      },
+      "disciplinas_tecnologia_informacao": {
+        "Língua Inglesa": 6,
+        "Ciências de Dados": 10,
+        "Desenvolvimento de Sistemas": 8,
+        "Banco de Dados": 6,
+        "Infraestrutura Tecnológica": 6,
+        "Segurança da Informação": 6,
+        "Legislação Tributária do Estado de Minas Gerais": 8
+      },
+      "fontes": [
+        {
+          "fonte_id": "fonte_sefazmg_edital_2022",
+          "nivel": 1,
+          "tipo": "edital",
+          "titulo": "Edital 01/2022 - Concurso Público para Auditor Fiscal da Receita Estadual - SEFAZ-MG",
+          "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1-retificado-em-16.02.2023-assinado.pdf",
+          "orgao_ou_autor": "Secretaria de Estado da Fazenda de Minas Gerais / FGV",
+          "data_publicacao": "2022-06-30",
+          "data_consulta": "2026-12-22",
+          "data_atualizacao": "2026-12-22",
+          "observacoes": "Edital retificado em 16/02/2023. 50 páginas. Conteúdo programático completo extraído."
+        },
+        {
+          "fonte_id": "fonte_sefazmg_concurso_pagina",
+          "nivel": 1,
+          "tipo": "site_oficial",
+          "titulo": "Concurso Público SEFAZ-MG 2022 - FGV Conhecimento",
+          "url": "https://conhecimento.fgv.br/concursos/sefmg22",
+          "orgao_ou_autor": "Fundação Getulio Vargas (FGV)",
+          "data_consulta": "2026-12-22",
+          "data_atualizacao": "2026-12-22",
+          "observacoes": "Página oficial da banca FGV com todos os arquivos do concurso SEFAZ-MG 2022."
+        }
+      ],
+      "observacao": "Dados extraídos do Edital 01/2022 SEFAZ-MG, publicado em 30/06/2022, banca FGV. Fonte oficial verificada via Agent Browser."
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "versao": "1.0.0",
+  "descricao": "Catálogo de concursos - Banco do Brasil",
+  "criado_em": "2026-12-22",
+  "atualizado_em": "2026-12-22",
+  "concursos": [
+    {
+      "concurso_id": "conc_bb_escriturario",
+      "nome": "Concurso Banco do Brasil - Escriturário",
+      "orgao": "Banco do Brasil",
+      "ano_edital": "Não disponível",
+      "banca_organizadora": "Não disponível",
+      "escolaridade": "Ensino Médio",
+      "remuneracao_prevista": "Não disponível",
+      "total_vagas": "Não disponível",
+      "etapas": [],
+      "possui_prova_discursiva": null,
+      "possui_redacao": null,
+      "possui_avaliacao_titulos": null,
+      "conteudo_programatico_completo": "Não disponível",
+      "url_edital_oficial": null,
+      "url_inscricao": null,
+      "data_publicacao_edital": null,
+      "periodo_inscricao": null,
+      "fonte_id": "fonte_bb_pendente",
+      "data_consulta": "2026-12-22",
+      "data_atualizacao": "2026-12-22",
+      "status": "Site oficial bloqueado por Cloudflare - não foi possível acessar",
+      "cargos": [
+        {
+          "cargo_id": "cargo_bb_escriturario",
+          "concurso_id": "conc_bb_escriturario",
+          "nome": "Escriturário",
+          "area_atuacao": "Bancário",
+          "vagas": null,
+          "remuneracao_inicial": null,
+          "requisito_escolaridade": "Ensino Médio",
+          "fonte_id": "fonte_bb_pendente",
+          "data_consulta": "2026-12-22",
+          "data_atualizacao": "2026-12-22"
+        },
+        {
+          "cargo_id": "cargo_bb_agente_comercial",
+          "concurso_id": "conc_bb_escriturario",
+          "nome": "Agente Comercial",
+          "area_atuacao": "Bancário",
+          "vagas": null,
+          "remuneracao_inicial": null,
+          "requisito_escolaridade": "Ensino Médio",
+          "fonte_id": "fonte_bb_pendente",
+          "data_consulta": "2026-12-22",
+          "data_atualizacao": "2026-12-22"
+        },
+        {
+          "cargo_id": "cargo_bb_agente_tecnologia",
+          "concurso_id": "conc_bb_escriturario",
+          "nome": "Agente de Tecnologia",
+          "area_atuacao": "Tecnologia da Informação",
+          "vagas": null,
+          "remuneracao_inicial": null,
+          "requisito_escolaridade": "Ensino Superior",
+          "fonte_id": "fonte_bb_pendente",
+          "data_consulta": "2026-12-22",
+          "data_atualizacao": "2026-12-22"
+        }
+      ],
+      "observacao": "Não foi possível acessar o site oficial do Banco do Brasil (bb.com.br) devido a proteção Cloudflare. Necessário buscar informações através de fontes alternativas."
+  ],
+  "observacao_geral": "Banco do Brasil - cargos bancários (Escriturário, Agente Comercial) e TI (Agente de Tecnologia). Não confundir com cargos de auditoria fiscal."
+}

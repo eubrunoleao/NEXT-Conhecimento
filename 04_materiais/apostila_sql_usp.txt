@@ -1,0 +1,1408 @@
+
+===== PÁGINA 1 =====
+Introdução à linguagem
+SQL
+Prof. Edberto Ferneda
+===== PÁGINA 2 =====
+11
+Banco de Dados
+Banco de Dados é um conjunto de informações organizadas
+que podem estar em um sistema manual ou em um sistema
+computadorizado.
+Em um sistema manual, as informações são armazenadas
+em arquivos, dentro de gavetas, e a recuperação e consulta
+destas informações é bastante trabalhosa, pois exige uma
+pesquisa manual.
+Em um sistema de computador, as informações são
+armazenadas em meios magnéticos, e a recuperação das
+informações é feita através de softwares específicos.
+Vantagens no uso de computador:
+Além disso, um SGBD deve proporcionar a segurança das
+♦ Recuperação e atualização rápida das informações; informações armazenadas no banco de dados, mesmo em
+♦ Informação ocupa menos espaço (meios magnéticos); caso de queda no sistema ou de tentativas de acessos não
+autorizados.
+♦ Vários usuários podem compartilhar as informações;
+Os dados em um SGBD podem ser compartilhados entre
+♦ Inexistência dados redundantes;
+diversos usuários. Para isso, um SGBD deve possuir formas
+♦ Inexistência de valores inconsistentes;
+de compartilhamento do banco de dados.
+♦ Definição de regras de segurança no acesso aos dados
+Devido à importância da informação na maioria das
+Sistema Gerenciador de Banco de organizações, o banco de dados é um recurso valioso. Isso
+Dados tem levado ao desenvolvimento de uma larga gama de
+Um sistema de gerenciamento de banco de dados (SGBD) conceitos e técnicas para o gerenciamento eficiente dos
+consiste de uma coleção de dados inter-relacionados e um dados.
+conjunto de programas (software) para acessar esses dados.
+Componentes de um SGBD
+A coleção de dados é comumente chamada de banco de
+Basicamente, um SGBD nada mais é do que um sistema de
+dados. O principal objetivo de um SGBD é proporcionar
+armazenamento de dados baseado em computador; isto é,
+um ambiente conveniente e eficiente para recuperar e
+um sistema cujo objetivo global é registrar e manter
+armazenar informações no banco de dados.
+informações.
+Os SGBDs são concebidos para gerenciar grandes
+Um SGBD é composto de quatro componentes básicos:
+quantidades de informação. O gerenciamento dos dados
+hardware, dados, software e usuários.
+envolve tanto a definição de estruturas para armazenamento
+Hardware
+das informações como a implementação de mecanismos
+Consiste dos meios de armazenamentos de dados – discos,
+para a manipulação dessas informações.
+fitas, etc. – nos quais reside o banco de dados, juntamente
+com os dispositivos associados a esses meios.
+Dados
+Os dados armazenados no sistema são repartidos em um ou
+mais banco de dados. Um banco de dados é um depósito de
+===== PÁGINA 3 =====
+Banco de dados
+dados armazenados. Geralmente ele é integrado e exatamente quais informações devem ser mantidas. Deve
+compartilhado. identificar as entidades que interessam à empresa e as
+Por “integrado” quer-se dizer que o banco de dados pode informações a serem registradas sobre essas entidades.
+ser imaginado como sendo a unificação de diversos É função do DBA servir como elemento de ligação com os
+arquivos, eliminando total ou parcialmente qualquer usuários, para garantir a disponibilidade dos dados que eles
+redundância entre estes arquivos. necessitam. Ele é responsável também pela organização e
+Por “compartilhado” quer-se dizer que partes individuais desempenho do sistema tendo em vista “o melhor para a
+dos dados podem ser acessadas por diversos usuários empresa”.
+diferentes. O compartilhamento é na realidade uma
+Por que Banco de Dados?
+conseqüência do banco de dados ser integrado. O termo
+Um Banco de Dados proporciona à empresa um controle
+“compartilhado” é freqüentemente expandido para cobrir
+centralizado de seus dados operacionais, um de seus ativos
+também o compartilhamento concorrente; isto é, a
+mais valiosos.
+capacidade de que diversos usuários diferentes estejam
+Dentre as diversas vantagens de um SGBD, pode-se
+tendo acesso ao banco de dados ao mesmo tempo.
+destacar as seguintes:
+Software
+♦ Eliminação de redundâncias de dados armazenados;
+Entre o banco de dados físico (isto é, os dados
+♦ Evitar inconsistência de dados;
+armazenados) e os usuários do sistema encontra-se uma
+camada de software que é propriamente o sistema de ♦ Os dados podem ser compartilhados;
+gerenciamento de banco de dados. Todas as solicitações dos ♦ Fácil utilização de padrões;
+usuários para acessar o banco de dados são manipulados
+♦ Restrições de segurança;
+pelo SGBD.
+♦ Manutenção da integridade dos dados.
+Uma função geral provida pelo SGBD é isolar os usuário
+Independência de Dados
+do banco de dados dos níveis de detalhes de hardware. Em
+outras palavras, o SGBD fornece uma visão do banco de Dizemos que uma aplicação é dependente de dados quando
+dados acima do nível de hardware. for impossível mudar a estrutura de armazenamento ou a
+estratégia de acesso sem afetar a aplicação.
+Usuários
+A independência de dados é um objetivo maior dos
+Pode-se identificar três classes de usuários. Primeiramente
+sistemas de banco de dados. Podemos definir
+temos o programador de aplicações, responsável por
+independência de dados como a imunidade das aplicações a
+escrever programas de aplicação que utilizam o banco de
+mudanças na estrutura de armazenamento ou na estratégia
+dados. Estes programadores operam com os dados de todas
+de acesso.
+as formas usuais: recuperando informações, criando novas
+informações, retirando ou alterando informações existentes. Independência física
+A segunda classe de usuários é o usuário final, que tem É a capacidade de modificar o esquema físico sem afetar os
+acesso ao banco de dados a partir de um terminal. Um componentes do Banco de Dados. Por exemplo, criar um
+usuário final pode utilizar uma linguagem de consulta novo índice em uma tabela.
+fornecida como parte integrante do sistema (SQL, por
+Independência lógica
+exemplo), ou pode executar uma aplicação escrita pelo
+É a capacidade de modificar o esquema conceitual sem
+programador de aplicações.
+necessidade de reescrever os programas aplicativos. Por
+A terceira classe de usuário é o administrador de banco de
+exemplo, criar um novo atributo em uma tabela.
+dados (DBA). É parte do trabalho do DBA decidir
+Pagina 2
+===== PÁGINA 4 =====
+Banco de dados
+Níveis de Abstração armazenadas. Pelo contrário, os usuários necessitam apenas
+de uma parte do banco de dados para realizarem seu
+Sistema gerenciador de banco de dados é uma coleção de
+trabalho. Para simplificar a interação desses usuários com o
+arquivos inter-relacionados e um conjunto de programas
+sistema existe o nível externo, também chamado nível de
+que permitem a diversos usuários acessar e modificar esses
+visão. Pode haver diferentes visões para um mesmo banco
+arquivos. Um propósito central de um sistema de banco de
+de dados.
+dados é proporcionar aos usuários uma visão abstrata dos
+dados. Isto é, o sistema esconde certos detalhes de como os
+dados são armazenados ou mantidos. Porém, para que o
+sistema seja utilizável, os dados precisam ser recuperados
+eficientemente.
+A preocupação com a eficiência leva a concepção de
+estruturas de dados complexas para a representação dos
+dados no banco de dados. Porém, uma vez que sistemas de
+banco de dados são freqüentemente usados por pessoal sem
+Linguagem de Definição de Dados
+treinamento na área de informática, esta complexidade
+Um esquema de banco de dados é especificado por um
+precisa ser escondida dos usuários do sistema. Isto é
+conjunto de definições que são expressas em uma
+conseguido definindo-se diversos níveis de abstração pelos
+linguagem especial chamada linguagem de definição de
+quais o banco de dados pode ser visto.
+dados (DDL). O resultado da execução de instruções DDL
+Nível físico ou interno é um conjunto de tabelas que são armazenadas num arquivo
+Este é o nível mais baixo de abstração, no qual se descreve especial chamado dicionário de dados (ou diretório de
+como os dados são armazenados. Neste nível, estruturas dados).
+complexas, de baixo nível, são descritas em detalhe. Um diretório de dados é um arquivo que contém
+metadados; isto é, “dados acerca dos dados”. Este arquivo é
+Nível conceitual
+consultado antes que os dados reais sejam lidos ou
+Este nível é onde se descreve quais dados são armazenados
+modificados no sistema de banco de dados.
+e quais os relacionamentos existentes entre eles. Este nível
+descreve o banco de dados como um pequeno número de Linguagem de Manipulação de
+estruturas relativamente simples. Muito embora a Dados
+implementação de estruturas simples possa envolver
+Entenda-se por manipulação de dados:
+estruturas complexas no nível físico, o usuário do nível
+♦ A recuperação de informação armazenada no banco de
+conceitual não necessita estar ciente disso. O nível
+dados;
+conceitual é usado pelos administradores do banco de
+♦ A inserção de novas informações no banco de dados;
+dados, que devem decidir qual informação deve ser mantida
+no banco de dados. ♦ A remoção de informações do banco de dados
+No nível físico, precisamos definir algoritmos que
+Nível externo
+permitam o acesso aos dados de forma eficiente. Em níveis
+Este é o nível mais alto de abstração, no qual se expõe
+mais altos de abstração a ênfase está na facilidade de uso. O
+apenas parte do banco de dados. Apesar do nível conceitual
+objetivo principal é proporcionar uma eficiente interação
+utilizar estruturas mais simples, há ainda um tipo de
+humana com o sistema.
+complexidade resultante do grande tamanho do banco de
+dados. Muitos dos usuários do sistema de banco de dados
+não estarão preocupados com todas as informações
+Pagina 3
+===== PÁGINA 5 =====
+Banco de dados
+Uma linguagem de manipulação de dados (DML) é uma Cliente_conta Conta
+linguagem que permite aos usuários acessar ou manipular Cód_cli Cód_cc Cod_CC Saldo
+01 900 900 55,00
+dados organizados por um modelo de dados apropriado.
+02 556 556 100000,00
+Modelo de Dados 02 647 647 105366,00
+03 647 801 10533,00
+Modelo de dados é uma coleção de ferramentas conceituais
+03 801
+para descrição dos dados, relacionamentos entre os dados,
+semântica e restrição dos dados. Diversos modelos de dados Modelo de rede
+foram propostos, e estão divididos em três grupos: Os dados no modelo de rede são representados por coleções
+♦ Modelos baseados em objetos; de registros e os relacionamentos entre os dados são
+representados por ligações que podem ser vistas como
+♦ Modelos baseados em registros;
+apontadores. Os registros no banco de dados são
+♦ Modelos físicos.
+organizados como coleções de grafos.
+Os modelos que iremos nos concentrar são os modelos
+baseados em registros.
+Modelos Baseados em Registros
+Modelos lógicos baseados em registros são usados na
+descrição de dados nos níveis conceitual e externo (visão).
+Modelo Hierárquico
+Esses modelos são usados para especificar tanto a estrutura
+O modelo hierárquico é similar ao modelo de rede no
+lógica global do banco de dados como uma descrição em
+sentido em que dados e relacionamento são representados
+alto nível de implementação.
+por registros e ligações, respectivamente. O modelo
+hierárquico difere do modelo em rede porque os registros
+são organizados como coleções de árvores em vez de
+grafos.
+Modelo Relacional
+No modelo relacional os dados e os relacionamentos entre
+os dados são representados por uma coleção de tabelas,
+cada qual com um número de colunas. Para ilustrar isto,
+considere um banco de dados composto de clientes e
+contas.
+Cliente
+Banco de Dados Cliente/Servidor
+Cod_Cli Nome Rua Cidade
+01 José Pio XI São Paulo Na arquitetura Cliente/Servidor o banco de dados fica
+02 Maria São Francisco Recife
+residente em um computador chamado servidor e suas
+03 Gabriela do Sol Maceió
+informações são compartilhadas por diversos usuários que
+executam aplicações em seus computadores locais
+(clientes). Essa arquitetura propicia uma maior integridade
+dos dados, pois todos os usuários estarão trabalhando com a
+mesma informação. A arquitetura Cliente/Servidor reduz
+Pagina 4
+===== PÁGINA 6 =====
+Banco de dados
+consideravelmente o tráfego de rede, pois retorna ao mas ainda assim disponível (via rede de comunicação) aos
+usuário apenas os dados solicitados. Por exemplo, uma base usuários de outros locais. As vantagens dessa distribuição
+de dados com cem mil registros, se for feita uma pesquisa são claras: combinam a eficiência do processamento local
+que encontre apenas três registros, somente esses três (sem sobrecarga de comunicações) na maioria das
+registros serão enviados pela rede para a máquina cliente. operações, com todas as vantagens inerentes aos bancos de
+dados. Mas, naturalmente, também há desvantagens: podem
+Bancos de Dados Distribuídos
+ocorrer sobrecargas de comunicação, além de dificuldades
+Um banco de dados distribuído é aquele que não é
+técnicas significativas para se implementar esse sistema.
+inteiramente armazenado em uma única localização física,
+O objetivo principal em um sistema distribuído é o de que
+estando disperso através de uma rede de computadores
+ele pareça ser, ao usuário, um sistema centralizado. Isto é,
+geograficamente afastados e conectados por elos de
+normalmente o usuário não precisará saber onde se
+comunicação. Como um exemplo bastante simplificado,
+encontra fisicamente armazenada determinada porção dos
+consideremos o sistema de um banco no qual o banco de
+dados. Portanto, o fato de ser o banco de dados distribuído
+dados das contas dos clientes esteja distribuído pelas
+só deve ser relevante ao nível interno, e não aos níveis
+agências desse banco, de tal forma que cada registro
+externo e conceitual.
+individual de conta de cliente se encontre armazenado na
+agência local do cliente. Em outras palavras, o dado esteja
+armazenado no local no qual é mais freqüentemente usado,
+Pagina 5
+===== PÁGINA 7 =====
+22
+O Modelo Relacional
+Os primeiros sistemas de banco de dados se baseavam no
+Cliente ⇒ Relação ou tabela
+modelo hierárquico ou no modelo em rede. Em junho de
+Código Nome Endereco ⇒ Atributo, coluna ou campo
+1970 o Dr. E.F. Codd escreveu no artigo “Um Modelo 123 João Rua Pio XI
+567 Maria Rua S. Francisco
+Relacional de Dados para banco de dados compartilhados”
+678 Joana Av. Liberdade ⇒ Tupla, linha ou registros
+o que foi considerado o primeiro projeto de um modelo
+876 Gabriela Av. Jatiúca
+relacional para sistema de banco de dados. 976 Ana Júlia Av. São Paulo
+O modelo de dados relacional representa o banco de dados
+O conjunto formado pelos atributos de uma relação é
+como uma coleção de tabelas. Muito embora “tabelas”
+também chamado de Domínio.
+envolvam noções simples e intuitivas, há uma
+Álgebra Relacional
+correspondência direta entre o conceito de tabela e o
+conceito matemático de relação. A álgebra relacional é um conjunto de operações realizadas
+sobre relações. Cada operação usa uma ou mais relações
+Nos anos seguintes à introdução do modelo relacional, uma
+como seus operandos, e produz outra relação como
+teoria substancial foi desenvolvida para os bancos de dados
+resultado.
+relacionais. Esta teoria auxilia na concepção de banco de
+dados relacionais e no processamento eficiente das As operações tradicionalmente usadas na teoria dos
+requisições de informação feitas pelos usuários do banco de conjuntos (união, interseção, diferença e produto
+dados. cartesiano) podem também ser definidas em termos de
+relação. Em todas, com exceção do produto cartesiano, as
+Relação
+duas relações do operando têm que ser união-compatíveis,
+Como o próprio nome diz, uma relação é a “matéria prima”
+isto é, elas devem possuir a mesma estrutura.
+para a construção de toda a teoria do modelo relacional e,
+A união de duas relações A e B é o conjunto de todas as
+por conseqüência, é o alicerce teórico de todo sistema de
+tuplas que pertencem a A ou B.
+banco de dados baseado no modelo relacional.
+A interseção de duas relações A e B é o conjunto de todas
+Nos sistema de banco de dados relacionais as relações são
+as tuplas que pertencem a A e B.
+representadas através de tabelas. Uma tabela é geralmente
+A diferença entre duas relações A e B (nessa ordem) é o
+uma entidade identificada no processo de análise do sistema
+conjunto de todas as tuplas que pertencem a A mas não a B.
+que se está implementando.
+O produto cartesiano de duas relações A e B é o conjunto
+Uma tabela é constituída de linhas e colunas. Toda tabela
+de todas as tuplas t tais que t é a concatenação de uma tupla
+deve possuir um nome e um conjunto de atributos (ou
+a de A com uma tupla b pertencente a B.
+campos). As colunas que representam os atributos da tabela
+devem também possuir um nome, juntamente com o tipo de
+dado que será armazenado na coluna.
+Cada conjunto de atributos forma uma linha (ou registro)
+que pode ser chamado também de tupla.
+===== PÁGINA 8 =====
+O Modelo Relacional
+tuplas (linhas) dentro da relação dada que satisfaz a uma
+condição especificada.
+O operador projeção produz um subconjunto “vertical” de
+uma dada relação. Isto é, o subconjunto obtido pela seleção
+de atributos (colunas) especificados.
+O operador algébrico de seleção produz um subconjunto
+“horizontal” de uma dada relação. Isto é, o subconjunto de
+Pagina 7
+===== PÁGINA 9 =====
+33
+A Linguagem SQL
+Embora se fale que a linguagem SQL é uma linguagem de
+Data Control Language (DCL)
+consulta, essa linguagem possui outras capacidades além de
+É o conjunto de comandos que fazem o cadastramento de
+realizar consultas em um banco de dados. A linguagem
+usuários e determina seu nível de privilégio para os objetos
+SQL possui recursos para definição da estrutura de dados,
+do banco de dados. Os principais comandos são: GRANT,
+para modificar dados no banco de dados e recursos para
+REVOKE.
+especificar restrições de segurança e integridade.
+Transactions control.
+A versão original da linguagem SQL foi desenvolvida no
+A SQL inclui comandos para especificação do início e fim
+laboratório de pesquisa da IBM. Esta linguagem,
+das transações. Diversas implementações permitem o
+originalmente chamada SEQUEL, foi implementada como
+trancamento explícito de dados para o controle de
+parte do projeto System R no início dos anos 70. A
+concorrência. (COMMIT, ROLLBACK, SAVEPOINT)
+linguagem SEQUEL evoluiu e seu nome foi mudado para
+SQL (Strutured Query Language). A SQL estabeleceu-se
+Tipos de Dados
+como a linguagem padrão de consultas a banco de dados
+Os tipos de dados existentes na linguagem SQL variam de
+relacional. Vários Sistemas Gerenciadores de Banco de
+acordo com a versão e fabricante. A primeira versão,
+Dados suportam a linguagem SQL.. Embora existam
+surgida por volta de 1970, não possuía tipos de dados para
+diversas versões, com algumas diferenças entre elas, a
+armazenamento de informações multimídia como som,
+estrutura da SQL se mantém inalterada desde a sua criação.
+imagem, vídeo; tão comuns nos dias de hoje. A maioria dos
+Um comitê foi criado para padronizar a linguagem na
+Sistemas Gerenciadoras de Banco de Dados incorporou
+tentativa de torna-la independente de plataforma. O padrão
+esses novos tipos de dados às suas versões da linguagem
+SQL é definido pelo ANSI (Amarican National Standards
+SQL. Os tipos apresentados abaixo fazem parte do conjunto
+Institute).
+de tipos do padrão ANSI 92 da linguagem SQL.
+As partes da linguagem SQL Armazena caracteres alfanuméricos de
+CHAR(n)
+tamanho fixo n.
+A linguagem SQL pode ser dividida em diversas partes.
+Cadeia de caracteres de comprimento
+VARCHAR(n)
+variável e tamanho máximo de n caracteres.
+Algumas dessas partes serão apresentadas a seguir.
+INTEGER Dado numérico inteiro de tamanho fixo.
+Data Definition Language (DDL) Dado numérico de tamanho variável, sendo
+DECIMAL(n, m)
+n o número total de dígitos e m o número de
+A SQL DDL fornece comandos para definição e NUMERIC(n,m)
+casas decimais.
+modificação de esquemas de relação, remoção de relações e BIT(n) Seqüência n de bits.
+criação de índices. Os principais comandos que fazem parte TIME Hora de tamanho fixo.
+DATE Data de tamanho fixo.
+da DDL são: CREATE, ALTER, DROP.
+Data Manipulation Language (DML)
+A SQL DML inclui uma linguagem de consulta baseada na
+álgebra relacional e no cálculo relacional. Compreende
+também comandos para inserir, remover e modificar
+informações em um banco de dados. Os comandos básicos
+da DML são: SELECT, INSERT, UPDATE, DELETE.
+===== PÁGINA 10 =====
+44
+A Linguagem de
+Definição de Dados
+Departamento prevenindo a entrada de informações inválidas pelos
+Código Decimal(5) usuários desse sistema. Para isso, o Sistema de Banco de
+Nome Char(20) Dados deve possibilitar a definição de regras de integridade
+Funcionario a fim de evitar a inconsistência dos dados que nele serão
+Matricula Decimal(5) armazenados.
+Nome Char(30)
+Chave Primária
+RG Decimal(9)
+Sexo Char(1) A função da chave primária é identificar univocamente
+Depto Decimal(5) cada registro da tabela. Toda tabela deve possuir uma chave
+Endereco Varchar(50)
+primária, que deve ser composta por um ou mais campos.
+Cidade Char(20)
+Salário Decimal(10,2) create table departamento
+(Codigo decimal(5) NOT NULL PRIMARY KEY,
+A Linguagem de Definição de Dados (DDL) é um conjunto
+Nome char(20) )
+específico de instruções SQL que fornece meios para a
+create table funcionario
+criação, alteração e exclusão de tabelas e índices. (matricula decimal(5) NOT NULL PRIMARY KEY,
+nome char(30),
+Criando tabelas rg decimal(9),
+sexo char(1),
+Uma tabela é definida usando o comando CREATE
+depto decimal(5),
+TABLE. endereço varchar(40),
+cidade varchar(20),
+create table T (A1 D1, A2 D2,...) salário decimal(10,2) )
+onde T é o nome da tabela, Ai é o nome do campo da tabela T e
+Di é o tipo do campo Ai. Observação:
+No Interbase é obrigatória a utilização da cláusula NOT
+create table departamento
+NULL para o(s) campo(s) da chave primária.
+(Codigo decimal(5),
+Nome char(20) )
+Opcionalmente pode-se definir a chave primária após a
+create table funcionario especificação de todos os atributos da tabela.
+(matricula decimal(5),
+create table funcionario
+nome char(30),
+(matricula decimal(5) NOT NULL,
+rg decimal(9),
+nome char(30),
+sexo char(1),
+rg decimal(9),
+depto decimal(5),
+sexo char(1),
+endereco varchar(40),
+depto decimal(5),
+cidade varchar(20),
+endereço varchar(40),
+salário decimal(10,2) )
+cidade varchar(20),
+Uma tabela é criada inicialmente vazia, sem registros. O salario decimal(10,2),
+PRIMARY KEY (matricula) )
+comando INSERT, que será visto posteriormente, é usado
+para carregar os dados para a relação. Quando uma tabela possui uma chave primaria composta
+por mais de um campo esta forma é obrigatória.
+Restrições de Integridade
+As restrições de integridade servem para garantir as regras
+inerentes ao sistema que está sendo implementado,
+===== PÁGINA 11 =====
+A Linguagem de Definição de Dados DDL
+Evitando valores nulos Definindo valores default
+É muito comum definirmos campos que não podem conter Pode-se definir um valor padrão para um campo
+valores nulos. Isto é, o seu preenchimento do campo é acrescentando à sua definição a cláusula DEFAULT. Esta
+obrigatório para que se mantenha a integridade dos dados cláusula permite substituir automaticamente os valores
+no sistema. nulos por um valor inicial desejado.
+Para evitar que em algum momento um campo de uma create table funcionario
+(matricula decimal(5) NOT NULL PRIMARY KEY,
+tabela possa conter valor nulo (null) deve-se utilizar a
+nome char(30) NOT NULL,
+cláusula NOT NULL após a definição do campo. rg decimal(9) NOT NULL UNIQUE,
+sexo char(1),
+create table funcionario
+depto decimal(5),
+(matricula decimal(5) NOT NULL PRIMARY KEY,
+endereço varchar(40),
+nome char(30) NOT NULL,
+cidade varchar(20) DEFAULT ‘São Paulo’,
+rg decimal(9),
+salario decimal(10,2) )
+sexo char(1),
+depto decimal(5),
+Evitando valores inválidos
+endereço varchar(40),
+cidade varchar(20), Existem situações onde um campo pode receber apenas
+salario decimal(10,2) )
+alguns determinados valores. Para que o valor de um campo
+No exemplo acima, o preenchimento do campo nome será fique restrito a um determinado conjunto de valores, utiliza-
+obrigatório. Caso o usuário se esqueça de preenche-lo, o se a cláusula CHECK.
+SGBD apresentará uma mensagem de erro.
+create table funcionario
+(matricula decimal(5) NOT NULL PRIMARY KEY,
+Evitando valores duplicados
+nome char(30) NOT NULL,
+Podem existir situações onde o valor armazenado em um rg decimal(9) UNIQUE,
+sexo char(1) CHECK( sexo in (‘M’, ‘F’) ),
+campo de um registro deve ser único em relação a todos os
+depto decimal(5),
+registros da tabela. Isto é, não pode haver dois registros endereco varchar(40),
+cidade varchar(20) DEFAULT ‘São Paulo’,
+com o mesmo valor para um determinado campo.
+salario decimal(10,2) CHECK(salario>350) )
+Para implementar esta restrição de integridade deve-se
+Integridade referencial
+utilizar a cláusula UNIQUE após a especificação de uma
+Freqüentemente desejamos que o valor armazenado em um
+coluna.
+determinado campo de uma tabela esteja presente na chave
+create table funcionario
+(matricula decimal(5) NOT NULL PRIMARY KEY, primária de outra tabela. Este atributo é chamado chave
+nome char(30) NOT NULL,
+estrangeira (FOREIGN KEY). Por exemplo, o campo
+rg decimal(9) NOT NULL UNIQUE,
+sexo char(1), depto da tabela funcionario deve conter o código de um
+depto decimal(5), departamento anteriormente cadastrado na tabela
+endereço varchar(40),
+departamento. Para que essa restrição seja sempre
+cidade varchar(20),
+salario decimal(10,2) ) observada, utiliza-se a cláusula REFERENCES na
+definição do campo depto da tabela funcionario.
+No exemplo acima, caso o usuário atribua ao campo RG um
+valor já existente em outro registro desta mesma tabela, o O campo depto da tabela funcionario é portanto uma chave
+SGBD apresentará uma mensagem de erro. estrangeira e só será permitido armazenar valores que
+estejam previamente cadastrado no campo codigo da tabela
+Observação:
+departamento.
+No Interbase é obrigatória a utilização da cláusula NOT
+NULL juntamente com a cláusula UNIQUE.
+Pagina 10
+===== PÁGINA 12 =====
+A Linguagem de Definição de Dados DDL
+create table funcioário alter table T
+(matricula decimal(5) NOT NULL PRIMARY KEY, drop A1,
+nome char(30) NOT NULL, drop A2,
+. . .
+rg decimal(9) NOT NULL UNIQUE,
+sexo char(1) CHECK( sexo in (‘M’, ‘F’), onde T é o nome de uma tabela e Ai é uma lista dos atributos a
+serem removidos.
+depto decimal(5) REFERENCES departamento(codigo),
+endereco varchar(40), Para alterar o nome de um atributo de uma tabela utiliza-se
+cidade varchar(20) DEFAULT ‘São Paulo’,
+a cláusula alter...to.
+salario decimal(10,2) CHECK(salario>350) )
+alter table T
+Assim como na definição da chave primária, pode-se alter A1 to nA1,
+alter A2 to nA2,
+definir a chave estrangeira após a especificação de todos os
+. . .
+campos da tabela. onde T é o nome de uma tabela, A é o nome do atributo a ter o
+seu nome alterado para nA.
+create table cliente
+(matricula decimal(5) NOT NULL,
+Exemplo:
+nome char(30) NOT NULL,
+Alter table departamento
+rg decimal(9) NOT NULL UNIQUE,
+Alter Codigo to dep_Codigo,
+sexo char(1) CHECK(sexo in (‘M’, ‘F’)),
+Alter Nome to dep_Nome
+depto decimal(5),
+endereco varchar(40),
+Para alterar o tipo de um atributo utiliza-se a cláusula
+cidade varchar(20) DEFAULT ‘Sao Paulo’,
+primary key (matricula), alter...type.
+FOREIGN KEY (depto) REFERENCES
+departamento(codigo) ) alter table T
+alter A1 type t1,
+Removendo uma tabela alter A2 type t2,
+. . .
+Para remover uma relação de um banco de dados SQL, usa-
+onde T é o nome de uma tabela, A é o nome do atributo a ter o
+se o comando DROP TABLE. O comando DROP TABLE seu tipo alterado para D.
+remove todas as informações sobre a relação.
+Exemplo:
+drop table T Alter table departamento
+Alter nome type char(30)
+onde T é o nome de uma tabela do banco de dados
+Índices
+Alterando uma Tabela
+Os índices são componentes do banco de dados destinados
+O comando ALTER TABLE é usado para adicionar, excluir
+a agilizar o acesso aos dados. Um índice pode ser associado
+ou alterar atributos em uma tabela.
+a uma coluna ou a uma combinação de várias colunas.
+Incluir campos
+Uma vez criado um índice, todas as alterações feitas à
+Para inserir um novo atributo em uma tabela é usada a
+tabela são automaticamente refletidas no índice. Pode-se
+cláusula add. O novo campo terá valor null para todos os
+criar vários índices para uma tabela.
+registros da tabela.
+As únicas instruções SQL que tratam de índices são
+alter table T
+CREATE INDEX e DROP INDEX.
+add A1 D1,
+add A2 D2,
+. . . Criando índices
+onde T é o nome de uma tabela e Ai Di é uma lista contendo
+A instrução CREATE INDEX exige que se defina um nome
+nome do atributo (Ai) a ser adicionado e o tipo desse atributo
+(Di). para o índice a ser criado, seguido do nome da tabela e por
+Excluir campos fim, uma lista contendo o nome dos atributos que compõem
+Para excluir colunas de uma tabela utiliza-se a cláusula o índice.
+drop.
+Pagina 11
+===== PÁGINA 13 =====
+A Linguagem de Definição de Dados DDL
+create index i on T(A1, A2, ...) create UNIQUE index RG_Funcionario
+on funcionario(RG)
+Onde i é o nome do índice, T é o nome da tabela que se deseja
+indexar e Ai são os atributos de indexação.
+O uso de índices pode aumentar a velocidade das consultas,
+create index RG_Funcionário ON funcionario(RG) porém deve-se ter cautela na criação desses índices. Não há
+limites em relação a quantidade de índices criados. No
+Existem duas razões principais para se usar índices:
+entanto sabe-se que eles ocupam espaço em disco e nem
+♦ Evita dados duplicados, aumentando a garantia de
+sempre otimizam as consultas, pois não se tem o controle
+integridade no banco de dados com o uso da cláusula
+sobre a maneira pela qual os dados serão acessados.
+UNIQUE;
+Removendo índices
+♦ Aumenta a rapidez do banco de dados, criando índices
+Para remover índices utiliza-se a instrução DROP INDEX
+que sejam convenientes às consultas mais comuns e
+freqüentes no banco de dados. drop index i
+onde i é o nome do índice que se deseja excluir
+A cláusula UNIQUE, quando utilizada, não permite que
+duas linhas da tabela assumam o mesmo valor no atributo
+ou no conjunto de atributos indexados.
+Pagina 12
+===== PÁGINA 14 =====
+55
+Linguagem de
+Manipulação de Dados
+Aluno “Remover todos os alunos da terceira série A”
+RA Nome Serie Turma Endereço
+delete from aluno
+112121 Maria Pereira 2 A Rua Pio XII, 23
+where serie = 3
+123251 José da Silva 3 B Rua Direita, 45 and turma = ‘A’
+321233 Rui Barros 1 B Rua Edson, 32
+Alteração de registros
+453627 Ivo Pitanga 3 A Praça Redonda, 34
+Para alterar o valor de um campo de um determinado
+Inserção de registros
+registro ou de registros que obedecem a determinada
+Para inserir dados em uma tabela utiliza-se o comando
+condição utiliza-se a instrução UPDATE.
+INSERT INTO onde são especificados os valores de cada
+Suponha que o aluno José da Silva (ra=123251) será
+campo do novo registro.
+transferido para a quarta série.
+Suponha que desejamos inserir um aluno com os seguintes
+update aluno
+dados: set serie = 4
+where ra = 123251
+RA 123251
+Nome José da Silva
+Suponhamos agora que todos os alunos da terceira série B
+Serie 3
+serão transferidos para a quarta série.
+Turma B
+Endereco Rua Direita, 45
+update aluno
+set serie = 4
+insert into aluno
+where serie = 3
+values (123251, ‘José da Silva’, 3, ‘B’,
+and turma = ‘B’
+‘Rua Direita, 45’)
+Consultando os dados
+No exemplo acima, os valores são especificados na ordem
+O principal comando da Linguagem de Manipulação de
+na qual os campos foram definidos na tabela.
+dados (DML) é o comando SELECT-FROM-WHERE.
+Caso o usuário não se lembrar da ordem dos atributos, é
+♦ A cláusula SELECT corresponde à projeção da álgebra
+permitido que os atributos sejam especificados como parte
+relacional. É usada para listar os campos desejados no
+da instrução INSERT.
+resultado de uma consulta.
+insert into aluno(nome,ra,serie,endereco,turma)
+values (‘José da Silva’, 123251, 3, ♦ A cláusula FROM corresponde ao produto cartesiano
+‘Rua Direita, 45’, ‘B’)
+da álgebra relacional. Na cláusula FROM são listadas
+Remoção de registros
+todas as tabelas a serem utilizadas na consulta.
+A remoção de registros de uma tabela é feita através da
+♦ A cláusula WHERE corresponde à seleção da álgebra
+instrução DELETE.
+relacional. Consiste em um predicado (condição)
+delete from T envolvendo atributos das tabelas que aparecem na
+where P
+cláusula FROM.
+onde P representa um predicado (condição) e T representa uma
+tabela.
+Uma típica consulta SQL tem a forma:
+select A1, A2, A3, ...
+“Excluir todos os alunos”
+from T1, T2, ...
+where P
+delete from alunos
+onde Ai representa os atributos, Ti as tabelas envolvidas na
+consulta e P um predicado ou condição.
+===== PÁGINA 15 =====
+Linguagem de Manipulação de Dados
+“Apresentar os alunos da terceira série” através da utilização da palavra DISTINCT após a cláusula
+select Ra, Nome SELECT.
+from aluno
+select serie select DISTINCT serie
+where serie = 3
+from aluno from aluno
+123251 José da Silva
+2 2
+453627 Ivo Pitanga
+3 3
+1 1
+A condição (ou predicado) que segue a cláusula WHERE 3
+pode conter operadores de comparação
+A SQL permite o uso da palavra ALL para especificar
+= Igual > maior < Menor
+explicitamente que não queremos que as duplicações sejam
+<> diferente >= maior ou igual <= menor ou igual
+removidas.
+e os operadores booleanos AND, OR e NOT.
+select ALL serie
+“Apresentar o RA e o Nome from aluno
+dos alunos da terceira série B”
+2
+3
+select ra, nome
+1
+from aluno
+3
+where serie = 3
+and turma = ‘B’ Uma vez que a duplicação dos registros resultantes é o
+123251 José da Silva
+padrão, a utilização da cláusula ALL torna-se opcional.
+A cláusula WHERE pode ser omitida e a lista de atributos
+Ordenando o resultado de uma consulta
+(A1, A2, ...) pode ser substituída por um asterisco (*) para
+A linguagem SQL oferece uma maneira de controlar a
+selecionar todos os campos de todas as tabelas presentes na
+ordem que a resposta de uma consulta será apresentada. A
+cláusula FROM.
+cláusula ORDER BY permite ordenar o resultado de uma
+“Apresentar todos os dados dos alunos” consulta.
+select * SELECT A1, A2, ...
+from aluno FROM r1, r2, ...
+WHERE P
+112121 Maria Pereira 2 A Rua Pio XII, 23
+ORDER BY A1 [ASC/DESC],
+123251 José da Silva 3 B Rua Direita, 45
+A2 [ASC/DESC],
+321233 Rui Barros 1 B Rua Edson, 32
+...
+453627 Ivo Pitanga 3 A Praça Redonda, 34
+Onde Ai, após a cláusula ORDER BY, são nomes de atributos
+que servirão de parâmetros para o ordenamento do resultado da
+“Apresentar todos os dados dos alunos da terceira série” consulta.
+select * A cláusula ORDER BY permite ordenar as linhas do
+from aluno
+resultado da consulta em ordem crescentes ou decrescentes.
+where serie = 3
+Quanto utilizada, a cláusula ORDER BY sempre deve
+123251 José da Silva 3 B Rua Direita, 45
+453627 Ivo Pitanga 3 A Praça Redonda, 34 aparecer na última linha da consulta.
+As palavras ASC e DESC determinam se a ordenação será
+Eliminando resultados duplicados
+ascendente ou descendente, respectivamente. Caso nada
+Linguagens de consultas formais são baseadas em noções
+seja especificado, é assumida a ordenação ascendente
+matemáticas de relação. Assim, nunca deveriam aparecer
+(ASC).
+registros duplicados nos resultados das consultas. Porém,
+select distinct serie
+como padrão, a linguagem SQL não elimina os registros
+from aluno
+duplicados que possam aparecer no resultado de uma ORDER BY serie
+consulta. Todavia, é possível eliminar tais duplicações 1
+2
+3
+Pagina 14
+===== PÁGINA 16 =====
+Linguagem de Manipulação de Dados
+“Apresentar a série e o nome do aluno em ordem select nome, serie, turma
+decrescente da série e em ordem crescente de nome” from aluno
+where serie = 3
+select serie, nome
+INTERSECT
+from aluno
+select nome, serie, turma
+order by serie DESC, nome ASC
+from aluno
+3 Ivo Pitanga where turma = ‘B’
+3 José da Silva
+2 Maria Pereira José da Silva 3 B
+1 Rui Barros
+Para achar todos os alunos que cursam a segunda ou a
+Operações de Conjunto terceira série:
+A SQL inclui as operações UNION, INTERSECT e select nome, serie, turma
+from aluno
+MINUS.
+where serie = 2
+UNION
+“Apresentar o nome dos aluno
+select nome, serie, turma
+que cursam a terceira série”
+from aluno
+select nome where serie = 3
+from aluno
+Maria Pereira 2 A
+where serie = 3
+José da Silva 3 B
+Ivo Pitanga 3 A
+“Apresentar o nome dos alunos
+que estejam na turma B” Como padrão, a operação UNION elimina as linhas
+select nome duplicadas. Para reter duplicações precisamos escrever
+from aluno UNION ALL no lugar de UNION.
+where turma = ‘B’
+Para encontrar todos os alunos que fazem a terceira série
+Para achar todos os alunos que cursam a terceira série ou
+mas não são da turma B podemos escrever:
+que estejam na turma B podemos utilizar o seguinte
+select nome
+comando: from aluno
+where serie = 3
+select nome, serie, turma
+minus
+from aluno
+select nome
+where serie = 3
+from aluno
+UNION
+where turma = ‘B’
+select nome, serie, turma
+from aluno Ivo Pitanga 3 A
+where turma = ‘B’
+As operações INTERSECT e MINUS eram parte da SQL
+José da Silva 3 B
+Ivo Pitanga 3 A original mas não estão incluídas na versão padrão pois é
+Rui Barros 1 B
+possível expressar estas operações de uma outra forma.
+Para achar todos os alunos que cursam a terceira série e que
+são da turma B pode-se fazer:
+Pagina 15
+===== PÁGINA 17 =====
+66
+Predicados
+Cliente select nome, cidade
+from emprestimo, cliente
+Codigo Decimal(5)
+where cliente=cliente.codigo
+Nome char(30)
+and agencia = ‘Ipiranga’
+Endereco char(40)
+A linguagem SQL utiliza conectivos lógicos and, or e not.
+Cidade char(20)
+Além disso, uma expressão aritmética pode envolver
+Conta
+qualquer um dos operadores +, -, * e /.
+Numero Decimal(7)
+Agencia Decimal(4) A SQL inclui ainda um operador de comparação between
+Cliente Decimal(5)
+para simplificar as cláusulas where que especificam que
+Saldo decimal(16,2)
+um valor seja menor ou igual a um determinado valor e
+Emprestimo
+maior ou igual a um outro valor. Se desejarmos achar o
+Agencia decimal(4)
+número das contas com saldo entre 90.000 e 100.000,
+Numero decimal(7)
+podemos usar a cláusula BETWEEN:
+Cliente decimal(5)
+select numero
+Valor decimal(16,2)
+from conta
+Agencia where saldo between 90000 and 100000
+Código decimal(4)
+ao invés de
+Cidade char(20)
+select numero
+Ativos decimal(16,2)
+from conta
+where saldo >= 90000 and saldo <= 100000
+“Apresentar o número da(s) conta(s) e o respectivo saldo
+dos clientes que possuem empréstimo”
+Da mesma forma, pode-se usar o operador de comparação
+select conta.numero, saldo NOT BETWEEN.
+from emprestimos, conta
+where emprestimo.cliente = conta.cliente A SQL inclui um operador de substituição de cadeia para
+comparações em cadeias de caracteres. Os padrões são
+Note que a SQL usa a notação relação.atributo para evitar
+descritos usando dois caracteres especiais:
+ambigüidade nos casos em que um atributo aparece no
+esquema de mais de uma relação. Poderia ter sido escrito ♦ % (por cento) Substitui qualquer subcadeia
+conta.saldo em vez de saldo na cláusula SELECT. No ♦ _ (sublinhado) Substitui qualquer caracter
+entanto, uma vez que o atributo saldo aparece em apenas
+Os padrões são sensíveis à forma; isto é, os caracteres
+uma das relações referenciadas na cláusula FROM, não há
+maiúsculos não substituem os caracteres minúsculos, ou
+ambigüidade quando escrevemos apenas saldo.
+vice-versa. Para ilustrar a substituição de padrão, considere
+Vamos entender a consulta anterior e considerar um caso os seguintes exemplos:
+mais complicado no qual queremos também os clientes com
+♦ ‘Jose%’ substitui qualquer cadeia começando com
+empréstimos na agência Ipiranga:
+“Jose”;
+“Apresentar o nome e a cidade dos clientes com ♦ ‘%ari%’ substitui qualquer cadeia contendo “ari” como
+empréstimo na agência Ipiranga”
+uma subcadeia, por exemplo, “Maria”, “Mariana”,
+Para escrever esta consulta, devemos utilizar duas restrições
+“Itaparica”;
+na cláusula WHERE, conectadas pelo operador lógico
+♦ ‘_ _ _’ substitui qualquer cadeia com exatamente três
+AND.
+caracteres;
+===== PÁGINA 18 =====
+Predicados
+♦ ‘_ _ _ %’ substitui qualquer cadeia com pelo menos três select cliente
+from emprestimo
+caracteres.
+where agencia = 38
+Os padrões são expressos em SQL usando o operador de and cliente in
+(select cliente
+comparação LIKE. Considere a consulta:
+from conta
+where agencia = 38 )
+“Apresentar os nomes de todos os clientes cujas ruas
+possuem a subcadeia ‘Lima’ “
+É possível escrever a mesma consulta de diversas formas
+select nome
+em SQL. Isto é benéfico, uma vez que permite a um usuário
+from cliente
+where endereco like “%Lima%” pensar sobre a consulta no modo que lhe aparenta ser mais
+natural.
+Para que os padrões possam incluir os caracteres especiais
+No exemplo anterior, testamos membros de uma relação de
+% e _, a linguagem SQL permite a especificação de um
+um atributo. É possível testar um membro em uma relação
+caractere de escape, representado por um caracter definido
+arbitrária.
+pelo usuário, por exemplo “\” (barra invertida). Assim, o
+caracter após “\” é interpretado como um literal, não como select cliente
+from emprestimo
+um caracter especial. Por exemplo:
+where agencia = 38
+and agencia, cliente in
+Like ‘ab\%cd%’ escape ‘\’ Cadeias de caracteres que
+começam com “ab%cd”; (select agencia, cliente
+from conta)
+Like ‘ab\\%cd%’ escape ‘\’ Cadeias de caracteres que
+começam com “ab\cd”.
+Ilustramos agora o uso de NOT numa construção.
+A SQL permite a procura por não-substituição em vez de
+substituição usando o operador de comparação NOT LIKE. “Apresentar todos os clientes que têm uma conta na
+agência 38, mas NÃO possuem um empréstimo nessa
+Membros de Conjuntos mesma agência”
+select cliente
+O conectivo IN testa os membros de conjunto, onde o
+from conta
+conjunto é uma coleção de valores produzidos por uma
+where agencia = 38
+cláusula SELECT. O conectivo NOT IN testa a ausência and cliente not in
+(select cliente
+dos membros de um conjunto.
+from emprestimo
+where agencia = 38)
+“Apresentar os clientes que possuem conta e empréstimo
+na agência 38”
+Variáveis Tupla
+Começamos localizando todos os possuidores de conta na
+Uma variável tupla na linguagem SQL precisa estar
+agencia 38:
+associada à uma relação particular. As variáveis tupla são
+select cliente
+from conta definidas na cláusula FROM.
+where agencia = 38
+“Apresentar o nome e a cidade dos clientes que possuem
+Precisamos então encontrar aqueles clientes que são empréstimo”
+solicitadores de empréstimo da agência 38 e que aparece na select C.nome, C.cidade
+from emprestimo E, cliente C
+lista de possuidores de contas da agência 38. Fazemos isso
+where E.cliente = C.codigo
+embutindo a subconsulta acima em outro SELECT.
+Uma variável tupla é definida na cláusula FROM depois do
+nome da relação à qual está associada, separada por um ou
+mais espaços.
+Variáveis tupla definidas em uma consulta são válidas
+também nas subconsultas de nível inferior. Variáveis tupla
+Página 17
+===== PÁGINA 19 =====
+Predicados
+definidas em uma subconsulta não são “enxergadas” por “Quais os clientes que possuem conta em alguma agência
+onde o cliente de código 12345 tem conta”
+subconsultas de nível superior. Se uma variável tupla é
+select distinct C.cliente
+definida tanto localmente em uma subconsulta quanto
+from conta C, conta T
+globalmente em uma consulta, a definição local prevalece.
+where C.cliente = 12345
+Isto é análogo às regras usuais de alcance usadas para and C.agencia = T.agencia
+variáveis em linguagens de programação. Quando
+Observe que não podemos usar a notação contas.agencia,
+escrevemos expressões da forma relação.atributo, o nome
+uma vez que não estaria claro qual referência a contas é a
+da relação é, de fato, uma variável tupla definida
+desejada.
+implicitamente.
+Um modo alternativo para expressar esta consulta é
+As variáveis tupla são mais úteis para comparação de duas
+select distinct cliente
+tuplas na mesma relação. from conta
+where agencia in
+(select agencia
+from conta
+where cliente = 12345)
+Página 18
+===== PÁGINA 20 =====
+77
+Comparação de Conjuntos
+“Apresentar os nomes das agências que possuem ativos select nome
+maior do que alguma agência localizada em São Paulo” from agencia
+where ativos >all
+select distinct T.nome
+(select ativos
+from agencia T, agencia S
+from agencia
+where T.ativos > S.ativos and
+where cidade = “Sao Paulo”)
+S.cidade = ‘Sao Paulo’
+Como na cláusula some, a SQL permite comparações <all,
+Uma vez que isto é uma comparação “maior que”, não
+<=all, >=all, =all e <>all.
+podemos escrever a expressão usando a construção in.
+As construções in, >some, >all, etc; nos permitem testar um
+A SQL oferece um estilo alternativo para escrever a
+valor simples contra membros de um conjunto. Uma vez
+consulta acima. A frase “maior do que algum” é
+que SELECT gera um conjunto de tuplas, podemos querer
+representado na SQL por >some. Esta construção permite
+comparar conjuntos para determinar se um conjunto contém
+reescrever a consulta em uma forma que se assemelha
+todos os membros de algum outro conjunto. Tais
+intimamente à fórmula da nossa consulta em português.
+comparações são feitas na SQL usando as construções
+select nome
+from agencia contains e not contains.
+where ativos >some
+(select ativos “Apresentar o código dos clientes que possuem conta em
+todas as agências localizadas em São Paulo”.
+from agencia
+where cidade = ‘Sao Paulo’) Para cada cliente, precisamos ver se o conjunto de todas as
+agências na qual um cliente possui uma conta contém o
+A subconsulta
+conjunto de todas as agências em São Paulo.
+(select ativos
+from agencia select distinct S.cliente
+where cidade = ‘Sao Paulo’) from conta S
+where (select T.agencia
+gera o conjunto de todos valores de ativos das agências em
+from conta T
+São Paulo: A comparação >some na cláusula WHERE do where S.cliente = T.cliente)
+contains
+SELECT externo é verdadeira se o valor do atributo ativos
+(select agencia
+da tupla for maior do que pelo menos um membro do from agencia
+where cidade = ‘Sao Paulo’)
+conjunto de todos os valores de ativos das agências de Sao
+Paulo. A subconsulta
+A SQL também permite comparações <some, <=some, (select agencia
+from agencia
+>=some, =some e <>some. Observe que =some é idêntico
+where cidade = ‘Sao Paulo’)
+a in. Uma cláusula similar à cláusula some é a cláusula any,
+encontra todas as agências em São Paulo.
+que possui também todas as variações existentes na
+cláusula some: <any, <=any, >=any, >any, =any, <>any. A subconsulta
+(select T.agencia
+“Apresentar os nomes das agências que possuem ativos
+from conta T
+maiores do que qualquer (todas) uma das agências de São
+where S.cliente = T.cliente)
+Paulo”
+A construção >all corresponde à frase “maior do que encontra todas as agências nas quais o cliente
+todos”. Usando esta construção, escrevemos a consulta S.nome_cliente tem uma conta. Assim, o SELECT externo
+como segue: pega cada cliente e testa se o conjunto das agências onde
+===== PÁGINA 21 =====
+Comparação de Conjuntos
+ele possui conta contém o conjunto de todas as agências em “Apresentar os clientes que possuem conta em todas as
+agências localizadas em São Paulo”
+São Paulo.
+Usando uma construção minus, podemos escrever a
+A construção contains não aparece no padrão ANSI. Uma
+consulta da seguinte forma:
+boa razão para isso é que o processamento da construção
+select distinct S.nome_cliente
+contains é extremamente custoso.
+from contas S
+where not exists ( ( select nome_agencia
+Testando Relações Vazias
+from agencias
+where cidade = ‘Sao Paulo’)
+A SQL inclui um recurso para testar se uma subconsulta
+minus
+tem alguma tupla em seus resultados. A construção exists
+( select T.agencia
+retorna o valor true se o resultado da subconsulta não é from contas T
+where S.nome_cliente =
+vazio.
+T.nome_cliente ) )
+“Apresentar os clientes que possuem uma conta e um
+A subconsulta
+empréstimo na agência 17”
+( ( select nome_agencia
+select nome
+from agencias
+from cliente
+where cidade = ‘Sao Paulo’)
+where exists (select *
+from conta
+encontra todas as agências em São Paulo.
+where conta.cliente = cliente.codigo
+and agencia = 17) A subconsulta
+and exists (select *
+( select T.agencia
+from emprestimo
+from contas T
+where emprestimos.cliente =
+where S.nome_cliente =
+clientes.código
+T.nome_cliente ) )
+and agencia = 17)
+encontra todas as agências na qual S.nome_cliente possui
+A primeira subconsulta exists testa se o cliente tem uma
+uma conta. Assim, o SELECT externo pega cada cliente e
+conta na agência Ipiranga. A segunda subconsulta exists
+testa se o conjunto de todas as agências de São Paulo menos
+testa se o cliente tem um empréstimo na agência Ipiranga.
+o conjunto de todas as agências nas quais o cliente tem uma
+A não-existência de tuplas em uma subconsulta pode ser
+conta, é vazio.
+testada usando a construção not exists.
+“Apresentar os clientes que possuem conta na agência
+Ipiranga mas não possuem empréstimo nesta agência”
+select nome_cliente
+from clientes
+where exists (select *
+from contas
+where contas.nome_cliente =
+clientes.nome_cliente and
+nome_agencia = ‘Ipiranga’)
+and not exists (select *
+from emprestimos
+where emprestimos.nome_cliente =
+clientes.nome_cliente and
+nome_agencia = ‘Ipiranga’)
+Página 20
+===== PÁGINA 22 =====
+88
+Funções Agregadas
+Clientes “Apresentar o saldo médio de conta em cada agência”
+Nome_cliente char(30)
+select nome_agencia, avg(saldo)
+Endereco char(40) from contas
+Cidade char(20) group by agencia
+Contas A retenção de duplicatas é importante na computação da
+Numero_conta decimal(7) média. Suponha que os saldos de conta na agência Ipiranga
+Nome_agencia char(20)
+sejam 1.000, 2.000, 3.000 e 1.000. O saldo médio é 7.000/4
+Nome_cliente char(30)
+= 1.666,67. Se as duplicações fossem eliminadas, teríamos
+Saldo decimal(16,2)
+uma resposta errada (6.000/3 = 2.000).
+Emprestimos
+A cláusula group by conceitualmente rearranja a tabela
+Nome_agencia char(20)
+Numero decimal(7) especificada após a cláusula FROM em partições ou
+Nome_cliente char(30) grupos, de tal forma que dentro de qualquer dos grupos
+Valor decimal(16,2)
+todas as linhas tenham o mesmo valor do atributo
+Agencias especificado no group by.
+Nome_agencia char(20)
+Existem casos nos quais as duplicações precisam ser
+Cidade char(20)
+eliminadas antes de uma função agregada ser computada.
+Ativos decimal(16,2)
+Se desejarmos eliminar duplicações, usamos a palavra
+chave distinct na expressão agregada.
+A SQL oferece a habilidade para computar funções em
+grupos de registros usando a cláusula group by. O atributo “Encontre o número de correntistas de cada agência”
+ou atributos utilizados na cláusula group by são usados Neste caso, um correntista é contado uma só vez,
+para formar grupos. Registros com o mesmo valor em todos independentemente do número de contas que ele possa ter.
+os atributos na cláusula group by são colocados em um select nome_agencia,count(distinct nome_cliente)
+from contas
+grupo. A SQL inclui funções para computar:
+group by agencia
+A linguagem SQL possui algumas funções específicas para
+Às vezes é útil definir uma condição que se aplique a
+cálculos em grupos de tuplas:
+grupos em vez de registros. Por exemplo, podemos estar
+♦ média: avg
+interessados apenas em agências nas quais a média dos
+♦ mínimo: min
+saldos é maior do que 1.200. Esta condição não se aplica a
+♦ máximo: max registros simples, mas sim a cada grupo construído pela
+cláusula group by. Para expressar tal consulta usamos a
+♦ total: sum
+cláusula having. Os predicados na cláusula having são
+♦ contar: count
+aplicados depois da formação dos grupos, para que funções
+As operações como a avg são chamadas funções agregadas
+agregadas possam ser usadas.
+porque operam em agregações de tuplas. O resultado de
+select nome_agencia, avg(saldo)
+uma função agregada é um valor único. Para ilustrar,
+from contas
+considere a consulta: group by agencia
+having avg(saldo) > 1200
+===== PÁGINA 23 =====
+Funções Agregadas
+As funções agregadas não podem ser compostas em SQL. “Apresentar a média dos saldos dos correntistas que
+vivem em São Paulo e possuem pelo menos três contas”
+Isto significa que qualquer tentativa de usar max(avg(...))
+select avg(saldo)
+não será permitida. Por outro lado, nossa estratégia é achar
+from contas, clientes
+aquelas filiais para as quais a média de saldo é maior ou
+where contas.nome_cliente =
+clientes.nome_cliente
+igual a todas as médias de saldo.
+and cidade = ‘Sao Paulo’
+group by contas.nome_cliente
+“Apresentar o nome das agências com a maior média de
+having count(distinct numero_conta) >= 3
+saldos”
+select nome_agencia A versão ANSI da SQL requer que count seja usada apenas
+from contas
+como count(*) ou count(distinct...). É válido usar distinct
+group by agencia
+having avg(saldo) >=all (select avg(saldo) com max e min mesmo que o resultado não se altere. A
+from contas
+palavra-chave all pode ser usada no lugar de distinct para
+group by agencia)
+permitir duplicações, mas, uma vez que all é o default, não
+Às vezes desejamos tratar a relação inteira como um grupo
+existe necessidade de utilizá-lo.
+simples. Em tais casos, não usamos a cláusula group by.
+A SQL inclui as operações da álgebra relacional
+“Apresentar a média dos saldos” fundamental. O produto cartesiano é representado pela
+select avg(saldo) cláusula FROM. A projeção é executada na cláusula
+from contas SELECT. Os predicados de seleção da álgebra relacional
+A função agregada count é usada freqüentemente para são representados nas cláusulas WHERE. A álgebra
+contar o número de tuplas numa relação. A notação para relacional e a SQL incluem a união e a diferença. A SQL
+isto é count(*). Assim para achar o número de tuplas da permite resultados intermediários para ser guardados em
+relação cliente, escrevemos: relações temporárias. Assim, podemos codificar qualquer
+expressão da álgebra relacional na SQL.
+select count(*)
+from clientes
+A SQL oferece uma rica coleção de recursos, abrangendo
+Se uma cláusula WHERE e uma cláusula having aparecem funções agregadas, ordenação de tuplas e outras
+em uma mesma consulta, o predicado na cláusula WHERE capacidades não incluídas nas linguagens formais de
+é aplicado primeiro. As tuplas que satisfazem o predicado consulta. Assim, a SQL é mais poderosa do que a álgebra
+WHERE são então agrupadas po uma cláusula group by. A relacional.
+cláusula having é então aplicada a cada grupo. Os grupos Muitas versões da SQL permitem que consultas SQL sejam
+que satisfazem o predicado da cláusula having são usados submetidas a partir de um programa escrito em uma
+pela cláusula SELECT para gerar tuplas do resultado da linguagem de uso genérico como Pascal, PL/I, Fortran, C
+consulta. Se não houver uma cláusula having, todo o ou Cobol. Esta forma da SQL estende ainda mais a
+conjunto de tuplas que satisfazem a cláusula WHERE é habilidade do programador de manipular o banco de dados.
+tratado como um grupo simples.
+Página 22
+===== PÁGINA 24 =====
+99
+Visões
+Uma visão (view) é uma tabela virtual cujo conteúdo é
+definido por uma consulta ao banco de dados. A visão não é create view todos_clientes as
+(select nome_agencia, nome_cliente
+uma tabela física, mas um conjunto de instruções que
+from contas)
+retorna um conjunto de dados. Uma visão pode ser union
+(select nome_agencia, nome_cliente
+composta por algumas colunas de uma única tabela ou por
+from emprestimos)
+colunas de várias tabelas.
+Nomes de visões aparecem em qualquer lugar que um nome
+O uso de visões é particularmente útil quando se deseja dar
+de relação possa aparecer. Usando a visão todos_clientes,
+foco a um determinado tipo de informação mantida pelo
+podemos achar todos os clientes da agência Ipiranga:
+banco de dados. Imagine um banco de dados corporativo
+select nome_cliente
+que é acessado por usuários de vários departamentos. As
+from todos_clientes
+informações que a equipe de vendas manipula certamente where nome_agencia = ‘Ipiranga’
+são diferentes daquelas do departamento de faturamento.
+Uma vez que a SQL permite a um nome de visão aparecer
+Por meio de visões é possível oferecer ao usuário apenas as
+em qualquer lugar em que o nome de uma relação aparece,
+informações que necessita, não importando se elas são
+podemos escrever:
+oriundas de uma ou várias tabelas do banco de dados.
+create view emprestimos_info as
+As visões permitem que diferentes usuários vejas as select nome_agencia, numero, nome_cliente
+from emprestimos
+mesmas informações sob um ponto de vista diferente. As
+visões permitem que informações sejam combinadas par insert into emprestimos_info
+values (‘Ipiranga’, 17, ‘Paulo Farias’)
+atender a um determinado usuário e até mesmo serem
+exportadas para outros aplicativos. Esta inserção é na verdade uma inserção na relação
+Uma das maiores vantagens de se criar uma visão é facilitar empréstimo, uma vez que empréstimo é a relação a partir da
+as consultas dos usuários que só utilizam determinadas qual a visão emprestimo_info foi construída. Devemos,
+informações, diminuindo assim o tamanho e a entretanto, ter algum valor para quantia. Este valor é um
+complexidade dos comandos SELECT. valor nulo. Assim, o insert acima resulta na inserção da
+tupla
+Uma outra vantagem de utilizar visões é quanto a
+segurança, pois evita que usuários possam acessar dados de (‘Ipiranga’, 17, ‘Paulo Farias’)
+uma tabela que podem ser confidenciais. na relação emprestimos.
+Uma visão é definida na SQL usando o comando CREATE
+VIEW. Para definir uma visão precisamos dar à visão um
+nome e definir a consulta que a processa. A forma do
+comando CREATE VIEW é:
+create view v as <expressão de consulta>
+<expressão de consulta> é qualquer expressão de consulta
+válida. O nome da visão é definido por v.
+===== PÁGINA 25 =====
+1100
+Permissões
+Uma importante tarefa que deve ser realizada pelo
+Atribuindo Privilégios
+administrador de banco de dados é a criação de contas de
+O comando GRANT permite atribuir privilégios a um
+usuários. Qualquer pessoa que quiser acessar um banco de
+usuário (ou grupo de usuários). Os privilégios podem ser:
+dados precisa ser previamente cadastrada como usuário do
+SELECT, INSERT, UPDATE, DELETE ou ALL
+banco de dados e ter estabelecido para ela privilégios com
+PRIVILEGES. Os objetos que geralmente se concedem
+relação às tarefas que poderão ser executadas no banco de
+privilégios são tabelas e visões.
+dados.
+Controlar o aceso ao banco de dados é uma das principais GRANT privilégio/ALL PRIVILEGES
+ON objeto
+tarefas que um administrador tem. Para realizar esse TO usuário1, usuário2,... /PUBLIC
+[WITH GRANT OPTION]
+controle, os bancos de dados contam com um mecanismo
+privilégio nome do privilégio
+que permite cadastrar um usuário. Cada usuário cadastrado
+ALL PRIVILEGES todos os privilégios
+recebe uma senha de aceso que precisa ser fornecida em
+Objeto Geralmente tabela ou visão
+diversas situações.
+Usuário um determinado usuário
+Privilégios PUBLIC todos os usuários
+WITH GRANT OPTION parâmetro opcional que permite
+Um privilégio é uma autorização para que o usuário acesse
+que o usuário que recebe o privilégio possa concede-lo a outros
+e manipule um objeto de banco de dados de uma certa usuários
+forma. Por exemplo, um usuário pode ter o privilégio de
+Revogando um Privilégio
+selecionar tabelas, porém não pode modifica-las. Outro
+Assim como você concedeu um privilégio, também pode
+usuário pode tanto ler como alterar os dados ou até mesmo
+retirá-lo. O comando SQL responsável por essa tarefa é o
+a estrutura das tabelas e outros objetos.
+comando REVOKE.
+Existem dois tipos de privilégio: os privilégios de sistema e
+os privilégios de objetos.
+REVOKE [GRANT OPTION FOR] privilégio
+ON objeto
+Um privilégio de sistema é o direito ou permissão de
+FROM usuário1, usuário2,.../PUBLIC
+executar uma ação em um tipo específico de objeto de GRANT OPTION FOR parâmetro opcional que retirar a
+permissão de repassar o privilégio
+banco de dados.
+privilégio nome do privilégio
+O privilégio de objeto é o direito de executar uma
+ALL PRIVILEGES todos os privilégios
+determinada ação em um objeto específico, como o direito
+Objeto Geralmente tabela ou visão
+de incluir um registro em uma determinada tabela. Os
+Usuário um determinado usuário
+privilégios de objeto não se aplicam a todos os objetos de
+PUBLIC Todos os usuários
+banco de dados.
+Quando um usuário cria um objeto como uma tabela, ela só
+pode ser visualizada pelo próprio usuário que a criou. Para
+que outro usuário tenha acesso a ela, é necessário que o
+proprietário da tabela conceda privilégios para o usuário
+que irá acessar a tabela.
+===== PÁGINA 26 =====
+1111
+A Sintaxe da linguagem SQL

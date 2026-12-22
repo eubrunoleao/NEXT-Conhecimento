@@ -1,0 +1,84 @@
+{
+  "versao": "1.0.0",
+  "descricao": "Matriz comparativa de disciplinas por concurso/cargo - Receita Federal 2026",
+  "criado_em": "2026-12-22",
+  "atualizado_em": "2026-12-22",
+  "disciplinas_mapeadas": [
+    "Língua Portuguesa",
+    "Língua Inglesa",
+    "Raciocínio Lógico-Matemático e Estatística",
+    "Direito Constitucional",
+    "Direito Administrativo",
+    "Economia e Finanças Públicas",
+    "Administração Geral e Pública",
+    "Fluência em Dados",
+    "Contabilidade Geral e Avançada",
+    "Auditoria",
+    "Direito Tributário",
+    "Direito Previdenciário",
+    "Legislação Tributária",
+    "Comércio Internacional",
+    "Legislação Aduaneira"
+  ],
+  "matriz": [
+    {
+      "concurso_id": "conc_rfb_2026",
+      "cargo_id": "cargo_rfb_2026_af",
+      "cargo": "Auditor-Fiscal",
+      "modulo": "MÓDULO I - CONHECIMENTOS BÁSICOS",
+      "disciplinas": {
+        "Língua Portuguesa": { "questoes": 10, "peso": 1 },
+        "Língua Inglesa": { "questoes": 6, "peso": 1 },
+        "Raciocínio Lógico-Matemático e Estatística": { "questoes": 6, "peso": 1 },
+        "Direito Constitucional": { "questoes": 8, "peso": 1 },
+        "Direito Administrativo": { "questoes": 8, "peso": 1 },
+        "Economia e Finanças Públicas": { "questoes": 6, "peso": 1 },
+        "Administração Geral e Pública": { "questoes": 6, "peso": 1 },
+        "Fluência em Dados": { "questoes": 10, "peso": 1 }
+      },
+      "modulo_ii": {
+        "contabilidade_geral_e_avancada": { "questoes": 12, "peso": 2 },
+        "auditoria": { "questoes": 10, "peso": 2 },
+        "direito_tributario": { "questoes": 12, "peso": 2 },
+        "direito_previdenciario": { "questoes": 10, "peso": 2 },
+        "legislacao_tributaria": { "questoes": 12, "peso": 2 },
+        "comercio_internacional": { "questoes": 12, "peso": 2 },
+        "legislacao_aduanera": { "questoes": 12, "peso": 2 }
+      },
+      "prova_discursiva": {
+        "quantidade_questoes": 2,
+        "disciplinas": ["Direito Tributário", "Legislação Aduaneira"],
+        "pontos_cada": 30,
+        "linhas": "20 a 30"
+      }
+    },
+    {
+      "concurso_id": "conc_rfb_2026",
+      "cargo_id": "cargo_rfb_2026_at",
+      "cargo": "Analista-Tributário",
+      "modulo": "MÓDULO I - CONHECIMENTOS BÁSICOS",
+      "disciplinas": {
+        "Língua Portuguesa": { "questoes": 10, "peso": 1 },
+        "Língua Inglesa": { "questoes": 8, "peso": 1 },
+        "Raciocínio Lógico-Matemático e Estatística": { "questoes": 8, "peso": 1 },
+        "Direito Constitucional": { "questoes": 8, "peso": 1 },
+        "Direito Administrativo": { "questoes": 8, "peso": 1 },
+        "Administração Geral e Pública e Finanças Públicas": { "questoes": 8, "peso": 1 },
+        "Fluência em Dados": { "questoes": 10, "peso": 1 }
+      },
+      "modulo_ii": {
+        "contabilidade_geral": { "questoes": 16, "peso": 2 },
+        "direito_tributario_e_previdenciario": { "questoes": 20, "peso": 2 },
+        "legislacao_tributaria": { "questoes": 22, "peso": 2 },
+        "legislacao_aduanera": { "questoes": 22, "peso": 2 }
+      },
+      "prova_discursiva": {
+        "quantidade_questoes": 1,
+        "disciplinas": ["Direito Tributário e Previdenciário"],
+        "pontos_cada": 30,
+        "linhas": "20 a 30"
+      }
+    }
+  ],
+  "observacao": "Dados extraídos do Edital Nº 1/2026 da Receita Federal, publicado em 18/12/2026, banca FGV. Fonte oficial verificada via Agent Browser."
+}

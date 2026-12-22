@@ -1,0 +1,37 @@
+# Ignorar arquivos temporários e de sistema
+*.tmp
+*.temp
+*.log
+Thumbs.db
+.DS_Store
+ehthumbs.db
+Desktop.ini
+
+# Ignorar arquivos de backup
+*.bak
+*~
+*.backup
+
+# Ignorar pastas de ambiente virtual
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+
+# Ignorar arquivos grandes não versionados (se houver)
+# *.pdf  # COMENTADO: PDFs SÃO versionados neste projeto
+
+# Ignorar configurações de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignorar credenciais e segredos
+*.key
+*.pem
+*.crt
+secrets.*
+.env
+.env.local
